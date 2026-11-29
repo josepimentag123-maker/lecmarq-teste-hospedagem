@@ -17,7 +17,18 @@
 <main>
   <h1>Página não encontrada</h1>
   <p>O endereço acessado não existe no site do LECMARQ — Laboratório de Estudos em Cultura Material e Arqueologia, UFRN — CERES.</p>
-  <p><a href="./">Voltar para o início</a></p>
+  <p><a id="inicio" href="./">Voltar para o início</a></p>
 </main>
+<script>
+// O endereço do site ainda não está definido: sobe pasta por pasta até achar um arquivo que só existe na raiz.
+(async () => {
+  const pastas = location.pathname.split('/').slice(1, -1);
+  for (let n = pastas.length; n >= 0; n--) {
+    const raiz = '/' + pastas.slice(0, n).map(p => p + '/').join('');
+    const achou = await fetch(raiz + 'compartilhar.png', { method: 'HEAD' }).then(r => r.ok, () => false);
+    if (achou) { document.getElementById('inicio').href = raiz; return; }
+  }
+})();
+</script>
 </body>
 </html>
