@@ -1,0 +1,91 @@
+/* Componente compartilhado. Modificadores reutilizam a paleta institucional. */
+.lec-card {
+  --card-accent: var(--terra);
+  --card-status-bg: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  min-width: 0;
+  padding: 20px;
+  border: 1px solid var(--gray-light);
+  border-left: 4px solid var(--card-accent);
+  border-radius: 3px;
+  background: #fff;
+  color: var(--gray-dark);
+  font: 400 15px/1.65 var(--font-body);
+  text-align: left;
+  text-decoration: none;
+}
+.lec-card--green { --card-accent: var(--teal); --card-status-bg: var(--teal-light); }
+.lec-card--blue { --card-accent: var(--blue); --card-status-bg: var(--blue-light); }
+.lec-card--interactive {
+  width: 100%;
+  min-height: 44px;
+  cursor: pointer;
+  transition: box-shadow 200ms ease-out, background-color 200ms ease-out;
+}
+.lec-card--interactive:hover {
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(28,26,24,.09);
+}
+.lec-card--interactive:active { background: rgba(107,45,26,.035); }
+.lec-card--interactive:focus-visible {
+  outline: 3px solid var(--terra);
+  outline-offset: 3px;
+  box-shadow: none;
+}
+.lec-card .lec-card__title {
+  display: block;
+  margin: 0;
+  color: var(--terra);
+  font: 500 23px/1.25 var(--font-display);
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+.lec-card .lec-card__description {
+  display: block;
+  margin: 0;
+  color: var(--gray-mid);
+  font: 400 15px/1.65 var(--font-body);
+  overflow-wrap: break-word;
+}
+.lec-card__content { display: grid; gap: 8px; min-width: 0; }
+.lec-card__heading { display: flex; align-items: flex-start; gap: 12px; justify-content: space-between; }
+.lec-card__action {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-top: auto;
+  color: var(--terra);
+  font: 600 15px/1.5 var(--font-body);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.lec-card__arrow { display: inline-block; transition: transform 200ms ease-out; }
+.lec-card--interactive:is(:hover,:focus-visible) .lec-card__arrow { transform: translateX(4px); }
+.lec-status {
+  flex: 0 0 auto;
+  align-self: flex-start;
+  padding: 4px 8px;
+  border: 1px solid var(--card-accent, var(--terra));
+  border-radius: 2px;
+  background: var(--card-status-bg, #fff);
+  color: var(--card-accent, var(--terra));
+  font: 700 11px/1.3 var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  white-space: nowrap;
+}
+.lec-card--compact { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 12px 16px; padding: 14px 16px; }
+.lec-card--compact .lec-card__title { font-size: 19px; }
+.lec-card--compact .lec-card__action { grid-column: 1/-1; font-size: 13px; }
+@media (max-width: 640px) {
+  .lec-card { padding: 16px; }
+  .lec-card__heading { flex-wrap: wrap; }
+  .lec-card--compact { padding: 14px 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lec-card--interactive,.lec-card__arrow { transition: none; }
+  .lec-card--interactive:is(:hover,:focus-visible) .lec-card__arrow { transform: none; }
+}

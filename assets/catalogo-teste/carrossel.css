@@ -1,0 +1,66 @@
+/* Carrossel do Início (página inicial). Reaproveita os tokens do site e as classes .hero-*.
+   Todos os slides ocupam a mesma célula da grade: a altura é a do maior slide, sem salto de layout. */
+.hero.news-carousel { position: relative; display: block; height: auto; min-height: 0; overflow: hidden; background: var(--terra); }
+.nc-track { display: grid; }
+.nc-slide {
+  grid-area: 1 / 1; display: flex; align-items: flex-end; min-width: 0;
+  min-height: clamp(300px, 30vw, 340px);
+  visibility: hidden; opacity: 0;
+  transition: opacity .5s ease, visibility 0s linear .5s;
+  touch-action: pan-y;
+}
+.nc-slide.is-active { visibility: visible; opacity: 1; transition-delay: 0s; }
+.nc-slide--terra { background: linear-gradient(125deg, #2A0E05 0%, var(--terra) 58%, #A04520 100%); }
+/* Slide com foto: a imagem cobre o fundo e o degradê mantém o contraste do texto. */
+.nc-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 82%; }
+.nc-slide--foto { position: relative; overflow: hidden; }
+.nc-slide--foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(42,14,5,.94) 0%, rgba(42,14,5,.84) 40%, rgba(42,14,5,.30) 70%, rgba(42,14,5,.10) 100%); }
+.nc-slide--foto .hero-content { position: relative; z-index: 1; }
+@media (max-width: 640px) { .nc-slide--foto::after { background: linear-gradient(180deg, rgba(42,14,5,.78) 0%, rgba(42,14,5,.90) 100%); } }
+.nc-slide--teal  { background: linear-gradient(125deg, #0E2A22 0%, #1F5646 55%, #26604F 100%); }
+.nc-slide--dark  { background: linear-gradient(125deg, #1C1A18 0%, #3B1D12 58%, #6B2D1A 100%); }
+
+.nc-slide .hero-content { width: 100%; max-width: 640px; padding: 40px 24px 88px; }
+.nc-slide.is-active .hero-content { animation: ncRise .5s ease both; }
+@keyframes ncRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+
+.nc-kicker { margin: 0 0 10px; color: #F0C7AF; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.nc-slide .hero-title { margin-bottom: 12px; font-size: clamp(27px, 3.4vw, 38px); }
+.nc-slide .hero-sub { max-width: 56ch; color: rgba(255,255,255,.94); font-size: clamp(15px, 1.4vw, 17px); line-height: 1.6; }
+.nc-date { display: block; margin-top: 10px; color: rgba(255,255,255,.88); font-size: 14px; }
+.nc-slide a.btn-hero { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; text-decoration: none; }
+.nc-slide .hero-ctas { margin-top: 18px; }
+
+/* Controles: sobrepostos ao rodapé do hero, com área reservada pelo padding dos slides. */
+.nc-controls {
+  position: absolute; z-index: 3; left: 24px; right: 24px; bottom: 14px;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+}
+.nc-controls[hidden] { display: none; }
+.nc-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; padding: 0; cursor: pointer;
+  background: rgba(255,255,255,.14); color: #fff;
+  border: 1px solid rgba(255,255,255,.45); border-radius: 3px;
+  font-size: 18px; transition: background .15s;
+}
+.nc-btn:hover { background: rgba(255,255,255,.26); }
+.nc-dots { display: flex; align-items: center; margin-left: 4px; }
+.nc-dot { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 44px; padding: 0; background: transparent; border: 0; cursor: pointer; }
+.nc-dot span { display: block; width: 10px; height: 10px; border: 2px solid #fff; border-radius: 50%; background: transparent; transition: background .15s, transform .15s; }
+.nc-dot[aria-current="true"] span { background: #fff; transform: scale(1.15); }
+.nc-dot:hover span { background: rgba(255,255,255,.55); }
+
+@media (max-width: 640px) {
+  .nc-slide { min-height: 320px; }
+  .nc-slide .hero-content { padding: 32px 16px 88px; }
+  .nc-controls { left: 16px; right: 16px; }
+  .nc-slide .hero-title { font-size: 26px; line-height: 1.2; }
+  .nc-slide .hero-sub { font-size: 15px; }
+  .nc-slide .btn-hero { font-size: 12px; padding: 8px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nc-slide, .nc-slide.is-active { transition: none; }
+  .nc-slide.is-active .hero-content { animation: none; }
+  .nc-dot span { transition: none; }
+}

@@ -1,0 +1,62 @@
+/* Ajustes editoriais preservando os cartões e a composição anteriores. */
+#equipe .coord-grid, #equipe .team-grid { align-items:stretch; grid-auto-rows:1fr; }
+#equipe .coord-card, #equipe .team-card { padding:24px; min-width:0; }
+#equipe .coord-card { align-items:flex-start; }
+#equipe .coord-card > div:last-child { min-width:0; }
+#equipe .team-card { justify-content:space-between; }
+#equipe .team-name, #equipe .coord-name { margin-top:0; overflow-wrap:break-word; }
+#equipe .team-role, #equipe .coord-role {
+  display:block; overflow:visible;
+  color:var(--gray-mid);
+}
+#equipe .team-role { flex-grow:0; line-height:1.65; }
+#equipe .tag-links { flex-wrap:wrap; }
+#equipe .team-badge { max-width:100%; }
+#equipe .team-card:not([role="button"]):hover { transform:none; box-shadow:none; }
+#bioModal .modal-body { padding:24px; }
+#bioModal .modal-profile > div:last-child { min-width:0; }
+#bioModal .modal-bio {
+  color:var(--gray-dark); font:400 16px/1.7 var(--font-body);
+  text-transform:none; letter-spacing:0; text-align:justify; text-justify:inter-word;
+  hyphens:auto; -webkit-hyphens:auto; text-wrap:pretty; overflow-wrap:break-word; word-break:normal;
+}
+#bioModal .modal-bio p { margin:0 0 1em; }
+#bioModal .modal-bio p:last-child { margin-bottom:0; }
+#publicacoes .pub-layout { grid-template-columns:minmax(0,1fr) 260px; }
+#publicacoes .pub-layout > * { min-width:0; }
+#publicacoes .pub-reference {
+  color:var(--gray-dark); font:400 15px/1.65 var(--font-body);
+  text-align:justify; text-justify:inter-word; text-indent:0;
+  hyphens:auto; -webkit-hyphens:auto; text-wrap:pretty; overflow-wrap:break-word; margin:12px 0;
+}
+#publicacoes .pub-title { margin-top:0; }
+#publicacoes .pub-meta { margin:0; }
+#publicacoes .pub-meta .doi { display:inline-flex; align-items:center; min-height:44px; }
+.pub-consult { min-height:44px; overflow-wrap:anywhere; hyphens:none; }
+.pub-detail-btn { display:block; min-height:44px; }
+.pub-event-type { display:inline-block; padding:4px 8px; background:#fff; border:1px solid var(--gray-light); color:var(--gray-mid); font:600 12px/1.5 var(--font-body); }
+.pub-details-fields { color:var(--gray-mid); font:400 15px/1.7 var(--font-body); margin:0 0 10px; }
+.pub-details-fields p { margin:0; }
+.pub-details-fields strong { color:var(--gray-dark); }
+.pub-keywords { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; }
+#pubModal .pub-meta-tag { white-space:normal; overflow:visible; text-overflow:clip; }
+@media(max-width:860px) {
+  #publicacoes .pub-layout { grid-template-columns:minmax(0,1fr); }
+}
+@media(max-width:640px) {
+  #bioModal .modal-bio { font-size:15px; }
+}
+
+/* Busca e filtros do catálogo de Publicações */
+.pub-search { display:grid; gap:12px; margin:4px 0 18px; padding:16px; border:1px solid var(--gray-light); border-radius:3px; background:#fff; }
+.pub-search label { display:grid; gap:6px; color:var(--gray-dark); font:600 13px/1.3 var(--font-body); }
+.pub-search input, .pub-search select { width:100%; min-height:44px; padding:8px 12px; border:1px solid var(--gray-light); border-radius:3px; background:#fff; color:var(--gray-dark); font:400 15px/1.4 var(--font-body); }
+.pub-search input:focus-visible, .pub-search select:focus-visible { outline:2px solid var(--terra); outline-offset:1px; border-color:var(--terra); }
+.pub-help { margin:0; color:var(--gray-mid); font:400 13px/1.5 var(--font-body); }
+.pub-help strong { white-space:nowrap; }
+.pub-filter-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr)); gap:10px; }
+.pub-clear { justify-self:start; min-height:44px; padding:8px 14px; border:1px solid var(--terra-border); border-radius:3px; background:transparent; color:var(--terra); font:600 13px/1.3 var(--font-body); cursor:pointer; }
+.pub-clear:hover { background:var(--terra-pale); }
+.pub-clear:focus-visible { outline:2px solid var(--terra); outline-offset:2px; }
+.pub-subjects { margin:6px 0 0; color:var(--gray-mid); font:400 13px/1.5 var(--font-body); }
+.pub-resumo-note { margin:10px 0 0; color:var(--gray-mid); font:italic 400 13px/1.5 var(--font-body); }

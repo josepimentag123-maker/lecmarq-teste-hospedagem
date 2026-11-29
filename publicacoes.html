@@ -1,0 +1,2150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Referências bibliográficas do LECMARQ, com busca e filtros.">
+<meta name="theme-color" content="#6B2D1A">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LECMARQ">
+<meta property="og:title" content="Publicações — LECMARQ — UFRN — CERES">
+<meta property="og:description" content="Referências bibliográficas do LECMARQ, com busca e filtros.">
+<title>Publicações — LECMARQ — UFRN — CERES</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ResearchOrganization","name":"Laboratório de Estudos em Cultura Material e Arqueologia","alternateName":"LECMARQ","parentOrganization":{"@type":"CollegeOrUniversity","name":"Centro de Ensino Superior do Seridó - CERES","parentOrganization":{"@type":"CollegeOrUniversity","name":"Universidade Federal do Rio Grande do Norte - UFRN"}},"location":{"@type":"Place","name":"Museu do Seridó","address":{"@type":"PostalAddress","addressLocality":"Caicó","addressRegion":"RN","addressCountry":"BR"}}}</script>
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.49.0/dist/tabler-icons.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Source+Sans+3:wght@300;400;500;600&amp;family=Source+Serif+4:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --terra:        #6B2D1A;
+  --terra-mid:    #8B3A20;
+  --terra-light:  #C4703A;
+  --terra-pale:   #F5EDE6;
+  --terra-border: #D4956A;
+  --off-white:    #FAF6F2;
+  --gray-dark:    #1C1A18;
+  --gray-mid:     #5C5754;
+  --gray-muted:   #6A6460;
+  --gray-light:   #D6D0CB;
+  --gray-bg:      #EFEBE6;
+  --teal:         #2A6B58;
+  --teal-light:   #E0F0EA;
+  --blue:         #185FA5;
+  --blue-light:   #E6F1FB;
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body:    'Source Sans 3', system-ui, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: #DDD9D3;
+  color: var(--gray-dark);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+::selection { background: var(--terra-border); color: var(--gray-dark); }
+html { scrollbar-color: var(--terra-border) var(--gray-bg); }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+:where(a, button, input, select, textarea, [role="button"]):focus-visible {
+  outline: 3px solid #E2A16F;
+  outline-offset: 3px;
+}
+
+/* ── SKIP LINK ── */
+.skip-link {
+  position: absolute; top: -40px; left: 0;
+  background: var(--terra); color: #fff;
+  padding: 8px 16px; z-index: 100;
+  font-size: 12px; text-decoration: none;
+  border-radius: 0 0 4px 0;
+}
+.skip-link:focus { top: 0; }
+
+/* ── SITE SHELL ── */
+.site {
+  max-width: 1100px; margin: 0 auto;
+  background: var(--off-white);
+  border-radius: 10px; overflow: clip;
+  border: 0.5px solid var(--gray-light);
+  min-height: 100vh; min-height: 100dvh;
+  display: flex; flex-direction: column;
+  box-shadow: 0 4px 32px rgba(0,0,0,0.12);
+  width: 100%;
+}
+
+/* ════════════════════════════════════════
+   HEADER
+════════════════════════════════════════ */
+.header {
+  background: var(--off-white);
+  padding: 8px 16px;
+  display: flex; align-items: center;
+  justify-content: space-between; gap: 16px;
+  border-bottom: 1px solid var(--gray-light);
+  position: static;
+  flex-wrap: nowrap;
+}
+.logo-block { display: flex; align-items: center; gap: 16px; min-width: 0; min-height: 44px; text-decoration: none; }
+.logo-img {
+  height: 54px;
+  width: auto;
+  flex-shrink: 0;
+  border-radius: 3px;
+  display: block;
+}
+.institution-lockup {
+  min-width: 0; padding-left: 14px; border-left: 1px solid var(--terra-border);
+  display: flex; align-items: center; gap: 12px; line-height: 1.15;
+}
+.institution-acronym {
+  flex-shrink: 0; color: var(--terra); font-family: var(--font-display);
+  font-size: 27px; font-weight: 600; letter-spacing: -.02em;
+}
+.institution-details {
+  min-width: 0; height: 31px;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.institution-name {
+  color: var(--gray-dark); font-size: 12px; font-weight: 600;
+  line-height: 1.1; white-space: nowrap;
+}
+.institution-unit {
+  color: var(--terra); font-size: 11px; font-weight: 600;
+  line-height: 1.1; letter-spacing: .035em; white-space: nowrap;
+}
+.header-right { display: flex; align-items: center; gap: 6px; }
+.header-icons { display: flex; gap: 4px; }
+.h-icon {
+  width: 30px; height: 30px; background: var(--terra);
+  border-radius: 3px; display: flex; align-items: center; justify-content: center;
+  cursor: pointer; border: none; transition: background .15s;
+}
+.h-icon:hover { background: var(--terra-mid); }
+.h-icon:disabled { opacity: .5; cursor: not-allowed; }
+.menu-toggle {
+  display: none; background: var(--terra); border: none;
+  border-radius: 3px; width: 32px; height: 32px;
+  color: #fff; cursor: pointer;
+  align-items: center; justify-content: center;
+}
+
+/* ════════════════════════════════════════
+   NAV
+════════════════════════════════════════ */
+nav.nav {
+  background: var(--terra);
+  display: flex; align-items: stretch;
+  overflow-x: auto; scrollbar-width: none;
+  border-bottom: 1px solid rgba(0,0,0,.15);
+}
+nav.nav::-webkit-scrollbar { display: none; }
+.nav-link {
+  color: rgba(255,255,255,.78); font-size: 11px; font-weight: 600;
+  padding: 11px 14px; cursor: pointer;
+  letter-spacing: .06em; text-transform: uppercase;
+  border-right: 1px solid rgba(255,255,255,.08);
+  transition: background .15s, color .15s;
+  background: transparent; border-top: none;
+  border-bottom: 3px solid transparent; border-left: none;
+  white-space: nowrap; font-family: var(--font-body);
+}
+.nav-link:hover { background: rgba(0,0,0,.18); color: #fff; }
+.nav-link.active { background: rgba(0,0,0,.22); color: #fff; border-bottom-color: #fff; }
+.nav-link:focus-visible { outline: 2px solid var(--terra-light); outline-offset: -2px; }
+.nav-link[data-page="sobre"] { margin-left: auto; border-left: 1px solid rgba(255,255,255,.16); }
+.nav-link[data-page="contato"] { border-right: 0; }
+
+/* ════════════════════════════════════════
+   HERO SLIDESHOW
+════════════════════════════════════════ */
+.hero {
+  position: relative; height: 240px;
+  background: linear-gradient(125deg, #2A0E05 0%, var(--terra) 58%, #A04520 100%);
+  overflow: hidden;
+  display: flex; align-items: flex-end;
+}
+.hero-content { position: relative; padding: 0 18px 32px; z-index: 2; max-width: 560px; }
+.hero-title {
+  color: #fff; font-family: var(--font-display);
+  font-size: 28px; font-weight: 500;
+  line-height: 1.12; margin-bottom: 10px;
+  letter-spacing: -.02em; text-wrap: balance;
+}
+.hero-title em { color: #F0C7AF; font-style: italic; }
+.hero-sub { color: rgba(255,255,255,.84); font-size: 11px; line-height: 1.65; }
+.hero-ctas { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.btn-hero {
+  font-size: 10px; font-weight: 600; text-transform: uppercase;
+  letter-spacing: .08em; padding: 7px 14px; border-radius: 2px;
+  cursor: pointer; border: none; font-family: var(--font-body);
+  transition: background .15s;
+}
+.btn-hero.prim { background: #F0C7AF; color: #4B1F11; }
+.btn-hero.prim:hover { background: #fff; }
+.btn-hero.sec { background: rgba(255,255,255,.12); color: rgba(255,255,255,.85); border: 1px solid rgba(255,255,255,.2); }
+.btn-hero.sec:hover { background: rgba(255,255,255,.22); color: #fff; }
+
+
+/* ════════════════════════════════════════
+   PAGES
+════════════════════════════════════════ */
+.page { display: none; animation: fadeIn .22s ease; flex: 1; }
+.page.active { display: block; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: none; } }
+
+/* ════════════════════════════════════════
+   PAGE HEADER INTERNO
+════════════════════════════════════════ */
+.page-header {
+  background: var(--terra); padding: 20px 20px;
+  position: relative; overflow: hidden;
+}
+.page-header::after {
+  content: ''; position: absolute;
+  right: -50px; top: -50px;
+  width: 200px; height: 200px;
+  border: 40px solid rgba(255,255,255,.04);
+  border-radius: 50%; pointer-events: none;
+}
+.page-header.teal { background: var(--teal); }
+.page-header.dark { background: var(--gray-dark); }
+.page-header-title { font-family: var(--font-display); font-size: 26px; font-weight: 500; color: #fff; letter-spacing: -.02em; text-wrap: balance; }
+
+/* ════════════════════════════════════════
+   TIPOGRAFIA UTILITÁRIA
+════════════════════════════════════════ */
+.sec-title {
+  font-size: 10px; font-weight: 700; color: var(--terra);
+  text-transform: uppercase; letter-spacing: .1em;
+  padding-bottom: 7px; border-bottom: 2px solid var(--terra);
+  margin-bottom: 14px; display: inline-block;
+}
+.full-pad { padding: 18px 20px; }
+.three-col { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; padding: 18px 20px; }
+
+/* ════════════════════════════════════════
+   HOME - CARDS
+════════════════════════════════════════ */
+.sec-col { display: flex; flex-direction: column; height: 100%; gap: 16px; }
+.card-item { cursor: default; display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.card-item:focus-visible { outline: 2px solid var(--terra-light); outline-offset: 3px; border-radius: 3px; }
+.card-img {
+  height: 96px; background: var(--gray-bg);
+  border-radius: 3px; overflow: hidden;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 8px; border: 1px solid var(--gray-light);
+  position: relative; flex-shrink: 0;
+}
+.card-img .img-ph { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+.card-label { font-size: 9px; font-weight: 700; color: var(--terra); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 4px; flex-shrink: 0; }
+.card-title { font-family: var(--font-display); font-size: 15px; font-weight: 500; color: var(--gray-dark); line-height: 1.35; margin-bottom: 5px; flex-shrink: 0; }
+.card-desc { font-size: 12px; color: var(--gray-mid); line-height: 1.65; margin-bottom: 12px; flex-grow: 1; }
+.read-more { font-size: 10px; color: var(--terra); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; cursor: pointer; text-decoration: none; transition: color .15s; margin-top: auto; display: inline-block; flex-shrink: 0; }
+.card-item > a.read-more, button.read-more { min-height: 44px; display: inline-flex; align-items: center; width: fit-content; }
+.read-more:hover { color: var(--terra-mid); }
+.read-more:focus-visible { outline: 2px solid var(--terra-light); outline-offset: 4px; border-radius: 2px; }
+.read-more-muted { color: var(--gray-muted); cursor: default; opacity: 1; }
+.read-more-muted:hover { color: var(--gray-mid); }
+.empty-state {
+  min-height: 196px; display: flex; flex-direction: column; align-items: flex-start;
+  justify-content: center; gap: 8px; padding: 24px;
+  border: 1px dashed var(--terra-border); border-radius: 6px;
+  background: #F8F1EB;
+  background: color-mix(in srgb, var(--terra-pale) 62%, #fff);
+  color: var(--gray-mid);
+}
+.empty-state > i { font-size: 28px; color: var(--terra); }
+.empty-state h2, .empty-state h3 {
+  font-family: var(--font-display); font-size: 21px; font-weight: 600;
+  line-height: 1.2; color: var(--gray-dark); text-wrap: balance;
+}
+.empty-state p { max-width: 62ch; font-size: 15px; line-height: 1.65; }
+.empty-state.compact { min-height: 0; padding: 20px; margin-bottom: 24px; }
+.empty-state.acervo-empty { min-height: 280px; align-items: center; text-align: center; }
+/* ════════════════════════════════════════
+   EIXOS STRIP (home)
+════════════════════════════════════════ */
+.eixos-strip { background: var(--gray-dark); padding: 28px 20px; }
+.eixos-inner { display: grid; grid-template-columns: auto 1fr 1fr; gap: 32px; align-items: center; }
+.eixos-label {
+  font-size: 9px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .14em; color: var(--terra-light);
+  writing-mode: vertical-rl; transform: rotate(180deg);
+}
+.eixo-box {
+  border: 1px solid rgba(255,255,255,.1); padding: 18px 20px;
+  border-radius: 2px; cursor: pointer; width: 100%;
+  background: transparent; color: inherit; font: inherit; text-align: left;
+  transition: border-color .2s, background .2s;
+}
+.eixo-box:hover { border-color: rgba(255,255,255,.28); background: rgba(255,255,255,.03); }
+.eixo-tag { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 6px; display: block; }
+.eixo-box.sertao .eixo-tag { color: #6EC9A8; }
+.eixo-box.med .eixo-tag { color: #7ab3e8; }
+.eixo-title { display: block; font-family: var(--font-display); font-size: 19px; font-weight: 500; color: #fff; margin-bottom: 7px; }
+.eixo-desc { display: block; font-size: 12px; color: rgba(255,255,255,.78); line-height: 1.7; }
+
+/* ════════════════════════════════════════
+   SOBRE
+════════════════════════════════════════ */
+.sobre-layout { display: grid; grid-template-columns: 2fr 1fr; gap: 20px; padding: 20px; }
+.sobre-block {
+  background: #fff; border: 1px solid var(--gray-light);
+  padding: 16px 18px; margin-bottom: 12px; border-radius: 3px;
+}
+.sobre-block:last-child { margin-bottom: 0; }
+.sobre-head {
+  font-size: 10px; font-weight: 700; color: var(--terra);
+  text-transform: uppercase; letter-spacing: .08em;
+  margin-bottom: 10px; padding-bottom: 7px;
+  border-bottom: 1px solid var(--gray-light);
+  display: flex; align-items: center; gap: 6px;
+}
+.sobre-text { font-size: 13px; color: var(--gray-mid); line-height: 1.8; }
+.inst-badge {
+  display: inline-block; font-size: 11px; font-weight: 600;
+  background: var(--terra-pale); color: var(--terra);
+  padding: 4px 11px; border-radius: 2px; margin: 3px;
+  border: 1px solid var(--terra-border);
+}
+.sidebar-block {
+  background: #fff; border: 1px solid var(--gray-light);
+  border-radius: 3px; padding: 16px; margin-bottom: 12px;
+}
+.sidebar-block:last-child { margin-bottom: 0; }
+.sidebar-block-title {
+  font-size: 10px; font-weight: 700; color: var(--terra);
+  text-transform: uppercase; letter-spacing: .08em;
+  margin-bottom: 10px; padding-bottom: 7px;
+  border-bottom: 1px solid var(--gray-light);
+}
+.sidebar-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  padding: 7px 0; border-bottom: 1px solid var(--gray-bg);
+  font-size: 12px; color: var(--gray-mid);
+}
+.sidebar-item:last-child { border-bottom: none; }
+.sidebar-item i { color: var(--terra-light); font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+.parceiro-grid { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
+.parceiro-item {
+  font-size: 10px; font-weight: 600; background: var(--gray-bg);
+  color: var(--gray-mid); padding: 4px 9px; border-radius: 2px;
+  border: 1px solid var(--gray-light);
+}
+
+/* ════════════════════════════════════════
+   EQUIPE
+════════════════════════════════════════ */
+.coord-card {
+  background: #fff; border: 1px solid var(--gray-light);
+  border-left: 4px solid var(--terra); border-radius: 0 3px 3px 0;
+  padding: 16px 18px; display: flex; gap: 16px; align-items: center;
+  margin-bottom: 24px; cursor: default;
+  transition: border-left-color .15s, box-shadow .15s;
+}
+.coord-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px; }
+.coord-grid .coord-card { margin-bottom: 0; }
+.coord-card:hover { border-left-color: var(--terra-light); box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+.coord-card .tag-links { justify-content: flex-start; }
+.coord-name { font-family: var(--font-display); font-size: 19px; font-weight: 500; color: var(--gray-dark); margin-bottom: 3px; }
+.coord-role { font-size: 12px; color: var(--gray-mid); margin-bottom: 9px; }
+.team-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-bottom: 28px; }
+.team-card {
+  background: #fff; border: 1px solid var(--gray-light);
+  border-radius: 3px; padding: 16px; text-align: center;
+  cursor: pointer; transition: box-shadow .15s, transform .15s;
+  display: flex; flex-direction: column; align-items: center; justify-content: flex-start;
+  height: 100%;
+}
+.team-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.07); transform: translateY(-1px); }
+.team-card:focus-visible { outline: 2px solid var(--terra-light); outline-offset: 2px; }
+.avatar {
+  width: 42px; height: 42px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display); font-size: 16px; font-weight: 600;
+  margin: 0 auto 10px;
+}
+.avatar-photo {
+  object-fit: cover; background: var(--gray-bg);
+  border: 2px solid var(--terra-border);
+}
+.photo-kayann { object-position: 38% 30%; }
+.photo-hozana { object-position: 56% 24%; }
+.photo-maria-clara { object-position: 50% 28%; }
+.photo-juscelino { object-position: 58% 22%; }
+.photo-jose { object-position: 62% 38%; }
+.team-name { font-family: var(--font-display); font-size: 15px; font-weight: 500; color: var(--gray-dark); margin-bottom: 3px; }
+.team-role { font-size: 11px; color: var(--gray-mid); margin-bottom: 8px; line-height: 1.45; flex-grow: 1; }
+.team-badge { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 3px 8px; border-radius: 2px; display: inline-block; margin-top: auto; }
+.tag-links { display: flex; justify-content: center; gap: 5px; margin-top: 8px; }
+.tag-link { font-family: var(--font-body); font-size: 9px; font-weight: 600; padding: 2px 7px; border-radius: 2px; background: var(--gray-bg); color: var(--gray-mid); border: 1px solid var(--gray-light); cursor: pointer; text-decoration: none; transition: background .15s; }
+.tag-link:hover { background: var(--terra-pale); color: var(--terra); }
+
+/* ════════════════════════════════════════
+   MODAL BIOGRAFIA
+════════════════════════════════════════ */
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(28,26,24,.65);
+  z-index: 200; display: none;
+  align-items: center; justify-content: center;
+  padding: 18px; backdrop-filter: blur(2px);
+}
+.modal-overlay.open { display: flex; }
+.modal-box {
+  background: var(--off-white); border-radius: 6px;
+  max-width: 640px; width: 100%; max-height: 86vh;
+  overflow-y: auto; border: 1px solid var(--gray-light);
+  box-shadow: 0 16px 48px rgba(0,0,0,.2);
+  animation: modalIn .2s ease;
+}
+@keyframes modalIn { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: scale(1); } }
+.modal-header {
+  background: var(--terra); padding: 14px 18px;
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  position: static;
+}
+.modal-header h2 { min-width: 0; color: #fff; font-family: var(--font-display); font-size: 16px; font-weight: 500; line-height: 1.2; overflow-wrap: anywhere; }
+.modal-close {
+  background: rgba(255,255,255,.15); border: none; color: #fff;
+  width: 28px; height: 28px; border-radius: 3px;
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+  flex-shrink: 0;
+}
+.modal-close:hover { background: rgba(255,255,255,.28); }
+.modal-body { padding: 28px 32px; max-width:100%; box-sizing:border-box; }
+.modal-profile { display: flex; gap: 14px; align-items: flex-start; }
+.modal-avatar { width: 56px; height: 56px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 600; font-size: 20px; flex-shrink: 0; }
+.modal-role { font-size: 10px; color: var(--gray-mid); text-transform: uppercase; letter-spacing: .06em; margin-bottom: 12px; }
+.modal-bio { font-size: 13px; color: var(--gray-mid); line-height: 1.8; margin-bottom: 14px; text-align: left; }
+.modal-links { display: flex; gap: 6px; flex-wrap: wrap; }
+.modal-link { font-size: 10px; font-weight: 600; padding: 4px 10px; border-radius: 2px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+.modal-divider { height: 1px; background: var(--gray-light); margin: 14px 0; }
+.modal-proj-title { font-size: 10px; font-weight: 700; color: var(--terra); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 8px; }
+.modal-proj-item { font-size: 12px; color: var(--gray-mid); padding: 5px 0; border-bottom: 1px solid var(--gray-bg); line-height: 1.5; }
+.modal-proj-item:last-child { border-bottom: none; }
+
+/* ════════════════════════════════════════
+   PESQUISA
+════════════════════════════════════════ */
+.projeto-row {
+  background: #fff; border: 1px solid var(--gray-light);
+  border-radius: 0 3px 3px 0; padding: 14px 16px;
+  margin-bottom: 8px; display: flex;
+  justify-content: space-between; align-items: flex-start;
+  gap: 10px; transition: box-shadow .15s;
+}
+.projeto-row:hover { box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+.projeto-row.ativo  { border-left: 4px solid var(--teal); }
+.projeto-row.med    { border-left: 4px solid var(--blue); }
+.projeto-row.concluido { border-left: 4px solid var(--gray-light); }
+.proj-title { font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--gray-dark); margin-bottom: 4px; }
+.proj-title.muted { color: var(--gray-muted); }
+.proj-meta { font-size: 11px; color: var(--gray-muted); }
+.status-badge {
+  font-size: 9px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .07em; padding: 3px 8px; border-radius: 2px;
+  white-space: nowrap; flex-shrink: 0;
+}
+.sb-ativo { background: var(--teal-light); color: var(--teal); border: 1px solid #8BCAB7; }
+.sb-med { background: var(--blue-light); color: var(--blue); border: 1px solid #85B7EB; }
+.sb-conc { background: var(--gray-bg); color: var(--gray-muted); border: 1px solid var(--gray-light); }
+
+/* ════════════════════════════════════════
+   PUBLICAÇÕES
+════════════════════════════════════════ */
+.pub-layout { display: grid; grid-template-columns: 1fr 260px; gap: 24px; padding: 20px; }
+.pub-filters { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 20px; }
+.pub-chip {
+  font-size: 10px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: .07em; padding: 6px 12px; border-radius: 2px;
+  border: 1px solid var(--gray-light); background: #fff;
+  color: var(--gray-mid); cursor: pointer;
+  transition: all .15s; font-family: var(--font-body);
+}
+.pub-chip:hover { border-color: var(--terra-border); color: var(--terra); }
+.pub-chip.on { background: var(--terra); border-color: var(--terra); color: #fff; }
+.pub-row {
+  background: #fff; border: 1px solid var(--gray-light);
+  border-left: 4px solid var(--terra); border-radius: 0 3px 3px 0;
+  padding: 14px 16px; margin-bottom: 9px;
+  transition: box-shadow .15s;
+}
+.pub-row:hover { box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+.pub-row.rel  { border-left-color: var(--teal); }
+.pub-row.tese { border-left-color: var(--gray-light); }
+.pub-row.cap  { border-left-color: var(--blue); }
+.pub-row.tcc  { border-left-color: #6B4C9A; }
+.pub-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 7px; }
+.pub-type-badge { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: 3px 8px; border-radius: 2px; }
+.pt-art  { background: var(--terra-pale); color: var(--terra); border: 1px solid var(--terra-border); }
+.pt-rel  { background: var(--teal-light); color: var(--teal); border: 1px solid #8BCAB7; }
+.pt-tese { background: var(--gray-bg); color: var(--gray-mid); border: 1px solid var(--gray-light); }
+.pt-cap  { background: var(--blue-light); color: var(--blue); border: 1px solid #85B7EB; }
+.pt-tcc { background: #E8E0F0; color: #6B4C9A; border: 1px solid #B8A8D8; }
+.pub-year { font-size: 11px; color: var(--gray-muted); }
+.pub-title { font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--gray-dark); line-height: 1.35; margin-bottom: 6px; }
+.pub-meta { font-size: 11px; color: var(--gray-muted); }
+.pub-meta .journal { color: var(--terra-mid); }
+.pub-meta .doi { color: var(--blue); cursor: pointer; text-decoration: none; }
+.pub-detail-btn { margin-top: 12px; padding: 8px 0; border: 0; background: transparent; font-family: var(--font-body); }
+
+.pub-sidebar-block { background: #fff; border: 1px solid var(--gray-light); border-radius: 3px; padding: 16px; margin-bottom: 12px; }
+.pub-sidebar-block:last-child { margin-bottom: 0; }
+.pub-sidebar-title { font-size: 10px; font-weight: 700; color: var(--terra); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); }
+.pub-stat { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--gray-bg); font-size: 12px; color: var(--gray-mid); }
+.pub-stat:last-child { border-bottom: none; }
+.pub-stat strong { font-family: var(--font-display); font-size: 20px; color: var(--terra); }
+
+/* ════════════════════════════════════════
+   CONTATO
+════════════════════════════════════════ */
+.contato-layout { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(280px, .65fr); gap: 28px; padding: 28px 24px 34px; align-items: start; }
+.contact-main { min-width: 0; }
+.contact-lead { max-width: 68ch; margin-bottom: 22px; }
+.contact-meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+.contact-meta-grid.single { grid-template-columns: 1fr; }
+.contato-block { background: #fff; border: 1px solid var(--gray-light); border-radius: 3px; padding: 18px 20px; }
+.contato-block-title { font-size: 10px; font-weight: 700; color: var(--terra); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); display: flex; align-items: center; gap: 6px; }
+.contato-text { font-size: 13px; color: var(--gray-mid); line-height: 1.8; }
+.contato-text a { color: var(--blue); text-decoration: none; }
+.contact-map {
+  overflow: hidden; margin-top: 14px; background: var(--gray-bg);
+  border: 1px solid var(--gray-light); border-radius: 3px;
+}
+.contact-map iframe { display: block; width: 100%; height: 240px; border: 0; background: var(--gray-bg); }
+.contact-map-link {
+  min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 7px;
+  padding: 10px 14px; border-top: 1px solid var(--gray-light); background: #fff;
+  color: var(--terra); font-size: 12px; font-weight: 700; text-decoration: none;
+  text-transform: uppercase; letter-spacing: .05em;
+}
+.contact-map-link:hover { background: var(--terra-pale); color: var(--terra-mid); }
+.contact-map-link:focus-visible { outline: 2px solid var(--terra-light); outline-offset: -3px; }
+.contact-panel {
+  background: var(--terra); color: #fff; border-radius: 3px;
+  padding: 26px 24px; align-self: start;
+  box-shadow: 0 12px 30px rgba(77, 28, 13, .16);
+}
+.contact-panel h2 {
+  font-family: var(--font-display); font-size: 28px; font-weight: 500;
+  line-height: 1.1; letter-spacing: -.02em; text-wrap: balance;
+}
+.contact-panel-intro { margin-top: 10px; color: rgba(255,255,255,.84); font-size: 15px; line-height: 1.65; }
+.contact-topics { list-style: none; margin: 22px 0; border-top: 1px solid rgba(255,255,255,.18); }
+.contact-topics li {
+  display: flex; align-items: flex-start; gap: 10px; padding: 12px 0;
+  border-bottom: 1px solid rgba(255,255,255,.18); font-size: 14px; line-height: 1.45;
+}
+.contact-topics i { margin-top: 2px; color: #F0C7AF; font-size: 17px; }
+.contact-primary-link {
+  min-height: 48px; width: 100%; padding: 11px 16px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  background: var(--off-white); color: var(--terra); border: 1px solid rgba(255,255,255,.55);
+  border-radius: 2px; font-size: 13px; font-weight: 700; text-decoration: none;
+  transition: background .15s, color .15s;
+}
+.contact-primary-link:hover { background: #fff; color: var(--terra-mid); }
+.contact-note { margin-top: 14px; color: rgba(255,255,255,.76); font-size: 13px; line-height: 1.55; }
+
+/* O artigo de notícia utiliza assets/news.css. */
+.btn-terra {
+  background: var(--terra); color: #fff;
+  font-size: 10px; font-weight: 700;
+  padding: 10px 18px; border-radius: 2px;
+  cursor: pointer; text-transform: uppercase;
+  letter-spacing: .08em; display: inline-flex;
+  align-items: center; gap: 6px;
+  border: none; font-family: var(--font-body);
+  transition: background .15s; width: 100%; justify-content: center;
+  margin-top: 4px;
+}
+.btn-terra:hover { background: var(--terra-mid); }
+.btn-terra:disabled { opacity: .6; cursor: not-allowed; }
+
+/* ════════════════════════════════════════
+   FOOTER
+════════════════════════════════════════ */
+footer.footer {
+  background: var(--terra); padding: 0;
+  margin-top: auto;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(360px, 2fr) repeat(3, minmax(155px, 1fr));
+  gap: 28px; padding: 32px 24px;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+.footer-brand, .footer-section { min-width: 0; }
+.footer-logo { font-family: var(--font-display); font-size: 22px; font-weight: 600; color: #fff; margin-bottom: 10px; }
+.footer-identification { display: flex; flex-direction: column; gap: 3px; margin-bottom: 16px; }
+.footer-id-line { margin: 0; color: rgba(255,255,255,.84); font-size: 13px; line-height: 1.45; letter-spacing: -.01em; white-space: nowrap; }
+.footer-soc { display: flex; gap: 5px; }
+.footer-soc-btn { width: 28px; height: 28px; background: rgba(255,255,255,.12); border-radius: 2px; display: flex; align-items: center; justify-content: center; border: none; color: #fff; cursor: pointer; transition: background .15s; }
+.footer-soc-btn:hover { background: rgba(255,255,255,.22); }
+.footer-col-title { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #F0C7AF; margin-bottom: 12px; }
+.footer-list { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
+.footer-link, .footer-meta { display: inline-flex; align-items: center; width: fit-content; min-height: 32px; padding: 4px 0; border: 0; background: transparent; font: inherit; font-size: 13px; line-height: 1.35; color: rgba(255,255,255,.84); margin: 0; text-decoration: none; text-align: left; }
+.footer-link { cursor: pointer; transition: color .15s; }
+.footer-link:hover { color: #fff; }
+.footer-bottom {
+  padding: 14px 24px; display: flex; gap: 16px;
+  justify-content: space-between; align-items: center;
+}
+.footer-copy { font-size: 10px; color: rgba(255,255,255,.76); }
+
+/* ════════════════════════════════════════
+   RESPONSIVE
+════════════════════════════════════════ */
+@media (max-width: 980px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 28px 36px; }
+}
+@media (max-width: 860px) {
+  .three-col { grid-template-columns: 1fr 1fr; }
+  .sobre-layout { grid-template-columns: 1fr; }
+  .pub-layout { grid-template-columns: 1fr; }
+  .eixos-inner { grid-template-columns: 1fr; }
+  .eixos-label { writing-mode: horizontal-tb; transform: none; }
+  .coord-grid { grid-template-columns: 1fr; }
+  .contato-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  /* HEADER mobile - layout em linha, texto reduzido para caber */
+  .header { padding: 6px 8px; flex-wrap: nowrap; }
+  .site { border-radius: 0; border-left: 0; border-right: 0; }
+  .logo-block { gap: 10px; flex: 1; min-width: 0; }
+  .logo-img { height: 40px; width: auto; }
+  .institution-lockup { padding-left: 10px; }
+  .institution-acronym { font-size: 23px; }
+  .institution-details { display: none; }
+  .header-right { gap: 3px; flex-shrink: 0; }
+  .h-icon { width: 24px; height: 24px; }
+  .menu-toggle { width: 26px; height: 26px; }
+
+  .menu-toggle { display: flex; }
+  nav.nav { display: none; flex-direction: column; }
+  nav.nav.open { display: flex; }
+  .nav-link { border-right: none; border-bottom: 1px solid rgba(255,255,255,.08); padding: 12px 18px; font-size: 12px; }
+  .three-col { grid-template-columns: 1fr; padding: 14px; }
+  .full-pad { padding: 18px 16px; }
+  .contato-layout { padding: 20px 16px 28px; gap: 18px; }
+  .contact-meta-grid { grid-template-columns: 1fr; }
+  .contact-map iframe { height: 210px; }
+  .footer-bottom { align-items: flex-start; flex-direction: column; gap: 6px; padding-bottom: max(16px, env(safe-area-inset-bottom)); }
+  /* HERO mobile fixes */
+  .hero { height: auto; min-height: 260px; padding-bottom: 0; }
+  .hero-content { padding: 38px 16px 30px; max-width: 100%; }
+  .hero-title { font-size: 18px; line-height: 1.3; margin-bottom: 10px; }
+  .hero-sub { font-size: 10px; line-height: 1.55; margin-bottom: 4px; }
+  .hero-ctas { gap: 6px; margin-top: 14px; }
+  .btn-hero { padding: 6px 10px; font-size: 9px; letter-spacing: .06em; }
+
+  /* EQUIPE mobile fixes */
+  .team-grid { grid-template-columns: 1fr; gap: 8px; }
+  .coord-card { gap: 12px; padding: 14px; align-items: flex-start; }
+  .coord-card > div:first-child { width: 42px; height: 42px; margin: 0; }
+  .coord-card > div:nth-child(2) { min-width: 0; }
+  .coord-name { font-size: 16px; }
+  .coord-role { font-size: 11px; }
+  .team-card { padding: 12px; }
+  .avatar { width: 36px; height: 36px; font-size: 14px; }
+  .team-name { font-size: 14px; }
+  .team-role { font-size: 10px; }
+  .tag-links { flex-wrap: wrap; gap: 4px; }
+  .tag-link { font-size: 8px; padding: 2px 5px; }
+
+  /* PUBLICACOES mobile fixes */
+  .pub-layout { grid-template-columns: 1fr; gap: 16px; padding: 14px; }
+  .pub-row { padding: 12px 14px; }
+  .pub-title { font-size: 14px; }
+
+  /* SOBRE mobile fixes */
+  .sobre-layout { padding: 14px; gap: 14px; }
+  .sobre-block { padding: 12px 14px; }
+
+  /* EIXOS mobile */
+  .eixos-inner { gap: 16px; padding: 0; }
+  .eixo-box { padding: 14px 16px; }
+  .eixo-title { font-size: 16px; }
+  .eixo-desc { font-size: 11px; }
+}
+
+@media (max-width: 700px) {
+  .institution-details { display: none; }
+  .footer-grid { grid-template-columns: 1fr; gap: 24px; padding: 24px 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .page, .modal-box { animation: none; }
+  .team-card, .coord-card, .pub-row, .eixo-box, .nav-link, .h-icon,
+  .btn-hero, .btn-terra, .tag-link, .pub-chip, .footer-link { transition: none; }
+  .team-card:hover { transform: none; }
+}
+/* Modal publicação */
+.pub-meta-row { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; max-width:100%; }
+.pub-meta-tag { font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; padding:3px 8px; border-radius:2px; background:var(--gray-bg); color:var(--gray-mid); border:1px solid var(--gray-light); white-space:nowrap; max-width:100%; overflow:hidden; text-overflow:ellipsis; }
+.pub-meta-tag.ano { background:var(--terra-pale); color:var(--terra); border-color:var(--terra-border); }
+.pub-meta-tag.tipo { background:var(--teal-light); color:var(--teal); border-color:#8BCAB7; }
+.pub-resumo { font-size:13px; color:var(--gray-mid); line-height:1.85; margin:14px 0; text-align:left; }
+.pub-resumo-label { font-size:10px; font-weight:700; color:var(--terra); text-transform:uppercase; letter-spacing:.08em; margin-bottom:6px; }
+.pub-citation { font-size:13px; color:var(--gray-mid); line-height:1.65; margin:0 0 14px; }
+.pub-link-row { margin-top:12px; }
+.pub-link-row a { font-size:11px; font-weight:600; color:var(--blue); text-decoration:none; display:inline-flex; align-items:center; gap:5px; }
+.pub-link-row a:hover { text-decoration:underline; }
+
+/* Escala tipográfica ampliada para leitura e acessibilidade */
+body { font-size: 15px; }
+.skip-link { font-size: 14px; }
+.nav-link { font-size: 13px; padding: 13px 15px; }
+.hero { height: 280px; }
+.card-label,
+.eixos-label, .eixo-tag, .team-badge, .status-badge,
+  .pub-type-badge,
+.footer-col-title, .pub-meta-tag { font-size: 11px; }
+.hero-title { font-size: 36px; }
+.hero-sub, .card-desc, .eixo-desc, .sobre-text, .modal-bio,
+.contato-text, .pub-resumo { font-size: 15px; }
+.btn-hero, .read-more, .sec-title, .sobre-head, .sidebar-block-title,
+.tag-link, .modal-link, .modal-proj-title, .pub-chip,
+.pub-sidebar-title, .contato-block-title, .btn-terra,
+.pub-resumo-label { font-size: 12px; }
+.page-header-title { font-size: 32px; }
+.card-title, .team-name, .proj-title,
+.pub-title { font-size: 19px; }
+.eixo-title, .coord-name { font-size: 23px; }
+.inst-badge, .parceiro-item, .modal-role, .modal-proj-item,
+  .proj-meta, .pub-year, .pub-meta,
+  .footer-id-line, .footer-link, .footer-meta, .footer-copy,
+.pub-link-row a { font-size: 13px; }
+  .sidebar-item, .coord-role, .team-role, .pub-stat { font-size: 14px; }
+.modal-header h2 { font-size: 20px; }
+.footer-logo { font-size: 28px; }
+.h-icon, .menu-toggle, .modal-close, .footer-soc-btn {
+  width: 44px; height: 44px; min-width: 44px; min-height: 44px;
+  text-decoration: none;
+}
+.nav-link, .btn-hero, .btn-terra, .news-back, .contact-map-link,
+  .tag-link, .modal-link, .pub-chip {
+  min-height: 44px;
+}
+  .tag-link, .modal-link, .pub-chip, .footer-link {
+  display: inline-flex; align-items: center;
+}
+.footer-link { min-height: 32px; }
+@media (pointer: coarse) { .footer-link { min-height: 44px; } }
+:where(a, button, input, select, textarea, [role="button"]):focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 5px var(--blue);
+}
+.nav-link:focus-visible, .contact-map-link:focus-visible {
+  outline-offset: -4px;
+  box-shadow: inset 0 0 0 3px #fff;
+}
+
+@media (max-width: 860px) {
+  .header { flex-wrap: nowrap; }
+  .logo-block { flex: 1; min-width: 0; }
+  .logo-img { height: 46px; }
+  .institution-lockup { padding-left: 12px; }
+  .institution-acronym { font-size: 24px; }
+  .menu-toggle { display: flex; }
+  nav.nav { display: none; flex-direction: column; }
+  nav.nav.open { display: flex; }
+  .nav-link {
+    width: 100%;
+    margin-left: 0;
+    border-right: none;
+    border-left: none;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    font-size: 13px;
+    padding: 14px 18px;
+    text-align: center;
+  }
+  .nav-link[data-page="sobre"] { margin-left: 0; border-left: none; }
+}
+
+@media (max-width: 640px) {
+  .logo-img { height: 40px; }
+  .footer-id-line { font-size: clamp(11px, 3.45vw, 13px); }
+  .nav-link { font-size: 13px; padding: 14px 18px; }
+  .hero { min-height: 290px; }
+  .hero-title { font-size: 27px; }
+  .hero-sub { font-size: 14px; }
+  .btn-hero { font-size: 11px; padding: 8px 12px; }
+  .coord-name, .eixo-title { font-size: 21px; }
+  .coord-role, .team-role, .eixo-desc { font-size: 14px; }
+  .team-name, .pub-title { font-size: 18px; }
+  .tag-link { font-size: 11px; padding: 4px 7px; }
+  .h-icon, .menu-toggle { width: 44px; height: 44px; }
+  .modal-body { padding: 22px 20px; }
+  .modal-profile { flex-direction: column; }
+  .modal-avatar { margin: 0 auto; }
+  .modal-bio, .pub-resumo { text-align: left; }
+}
+
+@media (max-width: 420px) {
+  .institution-lockup { display: none; }
+}
+
+@media (max-width: 360px) {
+  .logo-img { height: 32px; }
+  .h-icon { width: 44px; height: 44px; }
+}
+
+/* Fase 1 de publicação: links reais no menu, projetos no Início e materiais em preparação */
+a.nav-link { display: inline-flex; align-items: center; text-decoration: none; }
+@media (max-width: 860px) { a.nav-link { justify-content: center; } }
+a.footer-link { text-decoration: none; }
+a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+#home .three-col .empty-state { min-height: 0; padding: 20px; }
+.home-projects { list-style: none; margin: 0 0 6px; padding: 0; }
+.home-projects .projeto-row { text-decoration: none; color: inherit; }
+.home-projects .projeto-row:focus-visible { outline: 2px solid var(--terra-light); outline-offset: 2px; }
+.home-projects .proj-title, .home-projects .proj-meta { display: block; }
+.materiais-consulta { margin-top: 28px; }
+.materiais-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 14px; }
+.materiais-card { flex-direction: row; align-items: flex-start; gap: 16px; }
+.materiais-icon { width: 32px; height: 40px; color: var(--terra); flex-shrink: 0; }
+.materiais-card .status-badge { justify-self: start; margin-top: 4px; }
+.sb-preparo { background: var(--gray-bg); color: var(--gray-mid); border: 1px solid var(--gray-light); }
+</style>
+<link rel="stylesheet" href="assets/catalogo-teste/cartoes.css">
+<link rel="stylesheet" href="assets/catalogo-teste/catalogo.css">
+<link rel="stylesheet" href="assets/catalogo-teste/carrossel.css">
+<link rel="stylesheet" href="assets/news.css">
+<link rel="stylesheet" href="assets/editorial.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Pular para o conteúdo principal</a>
+
+<!-- ═══ MODAL BIOGRAFIA ═══ -->
+<div class="modal-overlay" id="bioModal" role="dialog" aria-modal="true" aria-labelledby="modalName" aria-describedby="modalBio" aria-hidden="true">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2 id="modalName" style="font-family:'Cormorant Garamond',serif;"></h2>
+      <button class="modal-close" onclick="closeModal()" aria-label="Fechar"><i class="ti ti-x" style="font-size:14px;"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-profile">
+        <div class="modal-avatar" id="modalAvatar" aria-hidden="true">AB</div>
+        <div style="flex:1;">
+          <div class="modal-bio" id="modalBio"></div>
+          <div class="modal-links" id="modalLinks"></div>
+        </div>
+      </div>
+      <div class="modal-divider"></div>
+      <div class="modal-proj-title">Projetos vinculados</div>
+      <div id="modalProjs"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MODAL DETALHES PUBLICAÇÃO ═══ -->
+<div class="modal-overlay" id="pubModal" role="dialog" aria-modal="true" aria-labelledby="pubModalTitle" aria-hidden="true">
+  <div class="modal-box" style="max-width:640px;">
+    <div class="modal-header" style="background:var(--gray-dark);">
+      <h2 id="pubModalTitle" style="font-family:'Cormorant Garamond',serif;font-size:22px;"></h2>
+      <button class="modal-close" onclick="closePubModal()" aria-label="Fechar"><i class="ti ti-x" style="font-size:14px;"></i></button>
+    </div>
+    <div class="modal-body" id="pubModalBody">
+      <!-- preenchido via JS -->
+    </div>
+  </div>
+</div>
+
+<div class="site">
+
+<!-- ═══ HEADER ═══ -->
+<header class="header" role="banner">
+  <a class="logo-block" href="index.html" onclick="go('home',navFor('home'));return false;" aria-label="Ir para o início, página inicial do LECMARQ">
+    <picture><source srcset="assets/logo-lecmarq.webp" type="image/webp"><img src="logo.png" alt="LECMARQ - Laboratório de Estudos em Cultura Material e Arqueologia" class="logo-img" width="1059" height="227" decoding="async"></picture>
+    <div class="institution-lockup">
+      <span class="institution-acronym">UFRN</span>
+      <span class="institution-details">
+        <span class="institution-name">Universidade Federal do Rio Grande do Norte</span>
+        <span class="institution-unit">Centro de Ensino Superior do Seridó</span>
+      </span>
+    </div>
+  </a>
+  <div class="header-right">
+    <div class="header-icons">
+      <a class="h-icon" href="https://www.instagram.com/lecmarq_ufrn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do LECMARQ (abre em nova aba)"><i class="ti ti-brand-instagram" style="font-size:13px;color:#fff;" aria-hidden="true"></i></a>
+    </div>
+    <button class="menu-toggle" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
+      <i class="ti ti-menu-2" style="font-size:16px;"></i>
+    </button>
+  </div>
+</header>
+
+<!-- ═══ NAV ═══ -->
+<nav class="nav" id="navMenu" role="navigation" aria-label="Navegação principal">
+  <a class="nav-link active" href="index.html" data-page="home" onclick="return navClick(event,'home')" aria-current="page">Início</a>
+  <a class="nav-link" href="equipe.html" data-page="equipe" onclick="return navClick(event,'equipe')">Equipe</a>
+  <a class="nav-link" href="pesquisa.html" data-page="pesquisa" onclick="return navClick(event,'pesquisa')">Pesquisa</a>
+  <a class="nav-link" href="colecoes.html" data-page="acervo" onclick="return navClick(event,'acervo')">Coleções</a>
+  <a class="nav-link" href="publicacoes.html" data-page="publicacoes" onclick="return navClick(event,'publicacoes')">Publicações</a>
+  <a class="nav-link" href="sobre.html" data-page="sobre" onclick="return navClick(event,'sobre')">Sobre</a>
+  <a class="nav-link" href="contato.html" data-page="contato" onclick="return navClick(event,'contato')">Contato</a>
+</nav>
+
+<main id="main" tabindex="-1">
+
+<!-- ════════════════════════════════════════
+     HOME
+════════════════════════════════════════ -->
+<template data-secao><div id="home" class="page">
+
+  <h1 class="sr-only">Início</h1>
+
+  <!-- CARROSSEL DO INÍCIO: cada .nc-slide é uma novidade; recomenda-se no máximo 5 slides. -->
+  <section class="hero news-carousel" id="newsCarousel" aria-roledescription="carrossel" aria-label="Novidades do laboratório">
+    <div class="nc-track">
+      <div class="nc-slide nc-slide--terra nc-slide--foto is-active" role="group" aria-roledescription="slide">
+        <img class="nc-foto" src="assets/news/apresentacao-capa.webp" alt="">
+        <div class="hero-content">
+          <p class="nc-kicker">Institucional</p>
+          <h2 class="hero-title">Apresentação do <em>LECMARQ</em></h2>
+          <p class="hero-sub">Conheça a equipe, as linhas de pesquisa e as coleções do laboratório.</p>
+          <time class="nc-date" datetime="2026-08-16">16 de agosto de 2026</time>
+          <div class="hero-ctas">
+            <a class="btn-hero prim" href="noticia-apresentacao-do-lecmarq.html" data-go="news-detalhe">Ler a notícia</a>
+            <a class="btn-hero sec" href="equipe.html" data-go="equipe">Conhecer a equipe</a>
+          </div>
+        </div>
+      </div>
+      <div class="nc-slide nc-slide--dark" role="group" aria-roledescription="slide">
+        <div class="hero-content">
+          <p class="nc-kicker">Pesquisa</p>
+          <h2 class="hero-title">Projetos ativos</h2>
+          <p class="hero-sub">Conheça as pesquisas em andamento: Casa Forte do Cuó, Epigrafia latina - Lusitânia romana e Timbaúba dos Gorgônios.</p>
+          <div class="hero-ctas">
+            <a class="btn-hero prim" href="pesquisa.html" data-go="pesquisa">Ver pesquisa</a>
+          </div>
+        </div>
+      </div>
+      <div class="nc-slide nc-slide--terra" role="group" aria-roledescription="slide">
+        <div class="hero-content">
+          <p class="nc-kicker">Publicações</p>
+          <h2 class="hero-title">Produção da equipe</h2>
+          <p class="hero-sub">Artigos, livros, trabalhos em anais, monografias, dissertações e teses, com busca por assunto, membro e ano.</p>
+          <div class="hero-ctas">
+            <a class="btn-hero prim" href="publicacoes.html" data-go="publicacoes">Ver publicações</a>
+          </div>
+        </div>
+      </div>
+      <div class="nc-slide nc-slide--teal" role="group" aria-roledescription="slide">
+        <div class="hero-content">
+          <p class="nc-kicker">Materiais de consulta</p>
+          <h2 class="hero-title">Catálogos de referência</h2>
+          <p class="hero-sub">Cerâmicas, louças brancas, grés, vidros, metais e líticos: catálogos para observar, descrever e comparar as cadeias materiais, em preparação.</p>
+          <div class="hero-ctas">
+            <a class="btn-hero prim" href="pesquisa.html" data-cat-view="materials">Conhecer os materiais</a>
+          </div>
+        </div>
+      </div>
+      <div class="nc-slide nc-slide--dark" role="group" aria-roledescription="slide">
+        <div class="hero-content">
+          <p class="nc-kicker">Coleções</p>
+          <h2 class="hero-title">Coleções dos projetos</h2>
+          <p class="hero-sub">Coleções vinculadas aos projetos do LECMARQ, em estruturação. Os registros serão disponibilizados gradualmente, após a conferência das informações.</p>
+          <div class="hero-ctas">
+            <a class="btn-hero prim" href="colecoes.html" data-go="acervo">Ver coleções</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="nc-controls" role="group" aria-label="Controles do carrossel" hidden>
+      <button type="button" class="nc-btn" data-nc="prev" aria-label="Slide anterior"><i class="ti ti-chevron-left" aria-hidden="true"></i></button>
+      <button type="button" class="nc-btn" data-nc="next" aria-label="Próximo slide"><i class="ti ti-chevron-right" aria-hidden="true"></i></button>
+      <div class="nc-dots"></div>
+    </div>
+    <div class="sr-only nc-live" aria-live="polite" aria-atomic="true"></div>
+  </section>
+
+  <!-- 3 COLUNAS -->
+  <div class="three-col">
+    <section class="sec-col" aria-labelledby="tit-destaques"><h2 class="sec-title" id="tit-destaques">Destaques</h2>
+<div class="news-stack"><a class="card-item news-card" href="noticia-apresentacao-do-lecmarq.html" onclick="go('news-detalhe',navFor('home'));return false;"><div class="card-img" style="background:var(--terra-pale);border-color:var(--terra-border);"><img src="assets/news/apresentacao-capa.webp" alt="" loading="lazy"></div><div class="card-label">Institucional</div><h3 class="card-title">Apresentação do LECMARQ</h3><p class="card-desc">Conheça as atividades e a equipe do novo laboratório de arqueologia da UFRN.</p></a>
+<div class="empty-state news-slot"><i class="ti ti-news" aria-hidden="true"></i><h3>Próximas notícias</h3><p>Novas notícias do laboratório serão divulgadas neste espaço.</p></div>
+</div>
+<a class="read-more" href="noticias.html" onclick="return navClick(event,'noticias')">Ver todas as notícias →</a>
+</section>
+
+    <section class="sec-col" aria-labelledby="tit-pesq-home">
+      <h2 class="sec-title" id="tit-pesq-home">Pesquisa</h2>
+      <ul class="home-projects" role="list">
+        <li><a class="projeto-row ativo" href="pesquisa.html" onclick="return navClick(event,'pesquisa')"><span><span class="proj-title">Projeto Casa Forte do Cuó</span><span class="proj-meta">Coordenação: Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva</span></span><span class="status-badge sb-ativo">Ativo</span></a></li>
+        <li><a class="projeto-row med" href="pesquisa.html" onclick="return navClick(event,'pesquisa')"><span><span class="proj-title">Epigrafia latina - Lusitânia romana</span><span class="proj-meta">Coordenação: Profa. Dra. Airan dos Santos Borges de Oliveira</span></span><span class="status-badge sb-med">Ativo</span></a></li>
+        <li><a class="projeto-row ativo" href="pesquisa.html" onclick="return navClick(event,'pesquisa')"><span><span class="proj-title">Projeto Timbaúba dos Gorgônios</span><span class="proj-meta">Coordenação: Profa. Ma. Hozana Danize Lopes de Souza</span></span><span class="status-badge sb-ativo">Ativo</span></a></li>
+      </ul>
+      <a class="read-more" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Ver pesquisa →</a>
+    </section>
+
+    <section class="sec-col" aria-labelledby="tit-eventos">
+      <h2 class="sec-title" id="tit-eventos">Eventos</h2>
+      <div class="empty-state">
+        <i class="ti ti-calendar-event" aria-hidden="true"></i>
+        <h3>Agenda em preparação</h3>
+        <p>Os próximos eventos e atividades serão divulgados neste espaço.</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- EIXOS -->
+  <div class="eixos-strip" aria-label="Linhas de pesquisa">
+    <div class="eixos-inner">
+      <div class="eixos-label" aria-hidden="true">Linhas de pesquisa</div>
+      <button type="button" class="eixo-box sertao" onclick="go('pesquisa',navFor('pesquisa'))" aria-label="Ver linha de pesquisa Arqueologia do Seridó e Sertão Nordestino">
+        <span class="eixo-tag">Eixo regional</span>
+        <span class="eixo-title">Arqueologia do Seridó e Sertão Nordestino</span>
+        <span class="eixo-desc">Arte rupestre, cerâmica, lítico e patrimônio arqueológico do semiárido. Pesquisa de campo em sítios do Seridó potiguar e paraibano.</span>
+      </button>
+      <button type="button" class="eixo-box med" onclick="go('pesquisa',navFor('pesquisa'))" aria-label="Ver linha de pesquisa Materialidade Mediterrânica Euro-Afro-Asiática">
+        <span class="eixo-tag">Eixo internacional</span>
+        <span class="eixo-title">Materialidade Mediterrânica Euro-Afro-Asiática</span>
+        <span class="eixo-desc">Estudos histórico-arqueológicos das culturas do Mediterrâneo antigo, com atenção às Idades do Bronze e do Ferro e às conexões com outros sistemas regionais.</span>
+      </button>
+    </div>
+  </div>
+
+</div>
+
+<!-- ════════════════════════════════════════
+     NOTÍCIA: LEITURA INTEGRAL
+════════════════════════════════════════ -->
+</template>
+<template data-secao><div id="news-detalhe" class="page" aria-labelledby="newsArticleTitle"><div class="page-header"><p class="page-header-title">Notícias</p></div><div class="news-article-wrap"><button class="news-back" type="button" onclick="go('home',navFor('home'))">Voltar para o início</button><article class="news-article"><header class="news-article-header"><div class="news-article-kicker">Institucional</div><h1 class="news-article-title" id="newsArticleTitle" tabindex="-1">Apresentação do LECMARQ</h1><p class="news-article-summary">Conheça as atividades e a equipe do novo laboratório de arqueologia da UFRN.</p><time class="news-article-date" datetime="2026-08-16">16 de agosto de 2026</time><figure class="news-article-cover"><img src="assets/news/apresentacao-capa.webp" alt="Aluno do curso de Arqueologia, de costas, com camiseta com a inscrição Arqueologia UFRN, diante de uma apresentação"><figcaption>Aluno do curso de Arqueologia acompanha uma apresentação.</figcaption></figure></header><div class="news-article-body"><p>É com satisfação que apresentamos o <strong>Laboratório de Estudos em Cultura Material e Arqueologia (LECMARQ)</strong>.</p>
+<p>O laboratório encontra-se vinculado ao Bacharelado em Arqueologia da Universidade Federal do Rio Grande do Norte, no Campus CERES, e atua de forma integrada ao setor de pesquisa do Museu do Seridó.</p>
+<figure><img src="assets/news/apresentacao-mesa.webp" alt="As professoras Hozana e Airan sentadas à mesa, uma delas ao microfone, diante de uma tela de projeção" loading="lazy"><figcaption>Profa. Ma. Hozana Danize Lopes de Souza e Profa. Dra. Airan dos Santos Borges de Oliveira, coordenadora do LECMARQ, diante de uma apresentação.</figcaption></figure>
+<p>Nossa equipe é composta por docentes do Departamento de História, discentes de graduação dos cursos de Arqueologia e História, além de colaboradores. O trabalho coletivo contribui para o desenvolvimento científico regional.</p>
+<figure><img src="assets/news/apresentacao-explicando.webp" alt="Professora Hozana em pé, gesticulando, ao lado de uma bancada com peças" loading="lazy"><figcaption>Profa. Ma. Hozana Danize Lopes de Souza explica sobre a cerâmica de sua pesquisa na Timbaúba dos Gorgônios.</figcaption></figure>
+<p>As investigações conduzidas no âmbito do LECMARQ concentram-se principalmente nas áreas de <strong>Arqueologia Histórica</strong> e <strong>Educação Patrimonial</strong>, com estudos dedicados a diferentes contextos e temporalidades.</p>
+<figure><img src="assets/news/apresentacao-fala.webp" alt="Professora Hozana sentada à mesa, falando ao microfone" loading="lazy"><figcaption>Profa. Ma. Hozana Danize Lopes de Souza, sentada à mesa, fala ao microfone.</figcaption></figure>
+<p>Convidamos a comunidade acadêmica e o público em geral a acompanhar nossos projetos, pesquisas em andamento e futuras publicações.</p></div><footer class="news-article-footer"><a class="btn-terra" href="https://www.instagram.com/lecmarq_ufrn/" target="_blank" rel="noopener noreferrer">Acompanhe o LECMARQ no Instagram<span class="sr-only"> (abre em nova aba)</span></a><div class="news-tags">#arqueologia #ufrn #pesquisa #sisu</div></footer></article></div></div>
+
+<!-- ════════════════════════════════════════
+     SOBRE
+════════════════════════════════════════ -->
+</template>
+<template data-secao><div id="sobre" class="page">
+  <div class="page-header">
+    <h1 class="page-header-title">Sobre o LECMARQ</h1>
+  </div>
+  <div class="sobre-layout">
+    <div>
+      <div class="sobre-block">
+        <h2 class="sobre-head"><i class="ti ti-history" aria-hidden="true"></i>História e fundação</h2>
+        <p class="sobre-text">Instituído em 2026, o Laboratório Multiusuário de Estudos de Cultura Material e Arqueologia (LECMARQ) é vinculado ao Museu do Seridó, do Centro de Ensino Superior do Seridó da Universidade Federal do Rio Grande do Norte (MS/CERES/UFRN), em Caicó. O LECMARQ é vinculado ao Grupo de Pesquisa Arqueologia, Territórios e Patrimônios — ARQUEOTERP (CNPq/UFRN) e reúne professores, pesquisadores e estudantes em um espaço compartilhado de formação e produção de conhecimento.</p>
+      </div>
+      <div class="sobre-block">
+        <h2 class="sobre-head"><i class="ti ti-target" aria-hidden="true"></i>Missão</h2>
+        <p class="sobre-text">O LECMARQ articula ensino, pesquisa e extensão em Arqueologia e Patrimônio, em relação com o Bacharelado em Arqueologia do CERES/UFRN. Apoia a formação na graduação e na pós-graduação e a salvaguarda, valorização e socialização das coleções arqueológicas. Reúne estrutura para catalogar, resgatar e conservar bens do Seridó e de outras regiões do Rio Grande do Norte, promove intercâmbios científicos e culturais e oferece suporte à pesquisa e ao desenvolvimento tecnológico de instituições públicas e privadas.</p>
+      </div>
+      <div class="sobre-block">
+        <h2 class="sobre-head"><i class="ti ti-building-bank" aria-hidden="true"></i>Vínculo institucional</h2>
+        <div style="margin-bottom:10px;">
+          <span class="inst-badge">UFRN</span>
+          <span class="inst-badge">CERES</span>
+          <span class="inst-badge">Museu do Seridó</span>
+          <span class="inst-badge">Caicó / RN</span>
+        </div>
+        <p class="sobre-text">O laboratório está fisicamente instalado no Museu do Seridó, espaço cultural de referência em Caicó, Rio Grande do Norte.</p>
+      </div>
+      <div class="sobre-block">
+        <h2 class="sobre-head"><i class="ti ti-handshake" aria-hidden="true"></i>Parcerias e redes</h2>
+        <p class="sobre-text" style="margin-bottom:10px;">O LECMARQ mantém parcerias com instituições nacionais e internacionais:</p>
+        <div class="parceiro-grid">
+          <div class="parceiro-item">UFPE</div>
+          <div class="parceiro-item">Museu Nacional / UFRJ</div>
+          <div class="parceiro-item">UMinho</div>
+          <div class="parceiro-item">SAB</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="sidebar-block">
+        <h2 class="sidebar-block-title">Informações rápidas</h2>
+        <div class="sidebar-item"><i class="ti ti-map-pin"></i><span>Museu do Seridó, Caicó/RN</span></div>
+        <div class="sidebar-item"><i class="ti ti-building"></i><span>UFRN — CERES</span></div>
+        <div class="sidebar-item"><i class="ti ti-calendar"></i><span>Fundado em 2026</span></div>
+        <div class="sidebar-item"><i class="ti ti-users" aria-hidden="true"></i><span>Coordenação, colaboradores, estudantes e bolsistas</span></div>
+      </div>
+      <div class="sidebar-block">
+        <h2 class="sidebar-block-title">Linhas de pesquisa</h2>
+        <div class="sidebar-item"><i class="ti ti-mountain"></i><span>Arqueologia e Territórios</span></div>
+        <div class="sidebar-item"><i class="ti ti-world"></i><span>Arqueologia do Mediterrâneo Antigo</span></div>
+        <div class="sidebar-item"><i class="ti ti-building-bank"></i><span>Territórios e Patrimônios</span></div>
+      </div>
+      <div class="sidebar-block">
+        <h2 class="sidebar-block-title">Acesso ao laboratório</h2>
+        <p class="sobre-text" style="margin-bottom:12px;">Pesquisadores externos interessados em colaboração, acesso à coleção ou orientação acadêmica devem utilizar os canais públicos indicados na seção de contato para agendamento.</p>
+        <button class="btn-terra" onclick="go('contato',navFor('contato'))">Entre em contato</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     EQUIPE
+════════════════════════════════════════ -->
+</template>
+<template data-secao><div id="equipe" class="page">
+  <div class="page-header">
+    <h1 class="page-header-title">Equipe do LECMARQ</h1>
+  </div>
+  <div class="full-pad">
+    <p class="sobre-text" style="margin-bottom: 24px;">Conheça a coordenação, os colaboradores, os alunos e bolsistas que constroem as atividades do LECMARQ nas áreas de cultura material, patrimônio e arqueologia.</p>
+    <h2 class="sec-title">Coordenação</h2>
+    <div class="coord-grid">
+    <div class="coord-card">
+      <div class="avatar" style="background-image:url('assets/researchers/airan.webp');background-size:cover;background-position:center top;width:52px;height:52px;flex-shrink:0;border:2px solid var(--terra-border);" aria-hidden="true"></div>
+      <div style="flex:1;">
+        <h3 class="coord-name">Profa. Dra. Airan dos Santos Borges de Oliveira</h3>
+        <p class="coord-role">Professora do DHC/CERES/UFRN e coordenadora do LECMARQ. Pesquisa epigrafia latina e arqueologia histórica.</p>
+        <div class="tag-links">
+          <a class="tag-link" href="http://lattes.cnpq.br/1337420835014603" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Lattes<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="tag-link" href="https://orcid.org/0000-0002-5090-9787" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" style="background:var(--blue-light);color:var(--blue);border-color:#85B7EB;">ORCID<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="tag-link" href="https://ufrn.academia.edu/AiranBorges" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Academia.edu<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="tag-link" href="https://sigaa.ufrn.br/sigaa/public/docente/portal.jsf?siape=2371256" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" style="background:var(--teal-light);color:var(--teal);border-color:#8BCAB7;">SIGAA<span class="sr-only"> (abre em nova aba)</span></a>
+          <button type="button" class="tag-link" onclick="openBio('airan')">Ver biografia</button>
+        </div>
+      </div>
+    </div>
+    <div class="coord-card">
+      <div class="avatar" style="background-image:url('assets/researchers/abrahao.webp');background-size:cover;background-position:center;width:52px;height:52px;flex-shrink:0;border:2px solid var(--terra-border);" aria-hidden="true"></div>
+      <div style="flex:1;">
+        <h3 class="coord-name">Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva</h3>
+        <p class="coord-role">Professor do DHC/CERES/UFRN e vice-coordenador do LECMARQ. Pesquisa arqueologia e patrimônio cultural.</p>
+        <div class="tag-links">
+          <a class="tag-link" href="http://lattes.cnpq.br/1765694610852325" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Lattes<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="tag-link" href="https://orcid.org/0000-0001-6106-070X" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" style="background:var(--blue-light);color:var(--blue);border-color:#85B7EB;">ORCID<span class="sr-only"> (abre em nova aba)</span></a>
+          <button type="button" class="tag-link" onclick="openBio('abrahao')">Ver biografia</button>
+        </div>
+      </div>
+    </div>
+    </div>
+
+    <h2 class="sec-title">Colaboradores</h2>
+    <div class="team-grid">
+      <article data-member="kayann" class="team-card" onclick="openBio('kayann')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('kayann'))" role="button" aria-label="Ver biografia de Kayann Gomes Batista">
+        <img class="avatar avatar-photo photo-kayann" src="assets/researchers/kayann.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
+        <h3 class="team-name">Prof. Me. Kayann Gomes Batista</h3>
+        <p class="team-role">Doutorando em Arqueologia na UFPE e professor substituto no DHC/CERES/UFRN. Pesquisa tecnologia lítica.</p>
+        <span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Pesquisador colaborador — Doutorando PPGARQ/UFPE</span>
+      </article>
+      <article data-member="hozana" class="team-card" onclick="openBio('hozana')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('hozana'))" role="button" aria-label="Ver biografia de Hozana Danize Lopes de Souza">
+        <img class="avatar avatar-photo photo-hozana" src="assets/researchers/hozana.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
+        <h3 class="team-name">Profa. Ma. Hozana Danize Lopes de Souza</h3>
+        <p class="team-role">Doutoranda em Arqueologia no Museu Nacional/UFRJ e estagiária docente do LECMARQ em Teoria Arqueológica.</p>
+        <span class="team-badge" style="background:var(--teal-light);color:var(--teal);border:1px solid #8BCAB7;">Doutoranda MN/UFRJ</span>
+      </article>
+      <article data-member="mariaclara" class="team-card" onclick="openBio('mariaclara')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('mariaclara'))" role="button" aria-label="Ver biografia de Maria Clara Freitas Rodrigues">
+        <img class="avatar avatar-photo photo-maria-clara" src="assets/researchers/maria-clara.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
+        <h3 class="team-name">Maria Clara Freitas Rodrigues</h3>
+        <p class="team-role">Mestranda em Arqueologia na UFPE e licenciada em História pela UFRN/CERES. Pesquisa arqueologia histórica.</p>
+        <span class="team-badge" style="background:var(--blue-light);color:var(--blue);border:1px solid #85B7EB;">Mestranda PPGARQ/UFPE</span>
+      </article>
+      <article data-member="juscelino" class="team-card" onclick="openBio('juscelino')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('juscelino'))" role="button" aria-label="Ver biografia de Juscelino Cardoso de Araújo Aguiar">
+        <img class="avatar avatar-photo photo-juscelino" src="assets/researchers/juscelino.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
+        <h3 class="team-name">Juscelino Cardoso de Araújo Aguiar</h3>
+        <p class="team-role">Mestrando em Arqueologia na UFPE e licenciado em História pela UFRN/CERES. Pesquisa arqueologia histórica.</p>
+        <span class="team-badge" style="background:var(--terra-pale);color:var(--terra);border:1px solid var(--terra-border);">Mestrando PPGARQ/UFPE (CAPES)</span>
+      </article>
+      <article class="team-card" data-member="carlos" role="button" tabindex="0" aria-label="Ver biografia de Prof. Dr. Carlos Eduardo da Costa Campos" onclick="openBio('carlos')" onkeydown="handleActivation(event,()=>openBio('carlos'))"><img class="avatar avatar-photo" src="assets/researchers/carlos.webp" alt="" width="42" height="42" loading="lazy" decoding="async" style="object-position:50% 35%;"><h3 class="team-name">Prof. Dr. Carlos Eduardo da Costa Campos</h3><p class="team-role">Professor adjunto de Arqueologia e História Antiga da UFMS e coordenador do ATRIVM/UFMS. Colaborador externo do LECMARQ.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">UFMS / ATRIVM</span></article>
+      <article class="team-card" style="cursor:default;">
+        <div class="avatar" style="background:var(--gray-bg);color:var(--gray-mid);" aria-hidden="true"><i class="ti ti-user-question"></i></div>
+        <h3 class="team-name">Colaboração em aberto</h3>
+        <div class="team-role">Identificação e atribuições aguardando confirmação institucional.</div>
+        <span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Em atualização</span>
+      </article>
+    </div>
+
+    <h2 class="sec-title">Alunos e bolsistas</h2>
+    <div class="team-grid" style="margin-bottom: 0;">
+      <article data-member="jose" class="team-card" onclick="openBio('jose')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('jose'))" role="button" aria-label="Ver biografia de José Fernandes Pimenta de Oliveira">
+        <img class="avatar avatar-photo photo-jose" src="assets/researchers/jose.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
+        <h3 class="team-name">José Fernandes Pimenta de Oliveira</h3>
+        <p class="team-role">Graduando em História na UFRN/CERES e bolsista de Apoio Técnico do LECMARQ no projeto de Epigrafia Latina.</p>
+        <span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">História — CERES/UFRN</span>
+      </article>
+    
+<article class="team-card" data-member="alice-rodrigues-de-medeiros" role="button" tabindex="0" aria-label="Ver biografia de Alice Rodrigues de Medeiros" onclick="openBio('alice-rodrigues-de-medeiros')" onkeydown="handleActivation(event,()=>openBio('alice-rodrigues-de-medeiros'))"><img class="avatar avatar-photo" src="assets/researchers/alice.webp" alt="" width="42" height="42" loading="lazy" decoding="async" style="object-position:center;"><h3 class="team-name">Alice Rodrigues de Medeiros</h3><p class="team-role">Graduanda em Arqueologia na UFRN/CERES e pesquisadora no projeto de Epigrafia latina do LECMARQ. Pesquisa arqueologia urbana.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Arqueologia — CERES/UFRN</span></article>
+
+<article class="team-card" data-member="theodor-volkov-alves-laroche" role="button" tabindex="0" aria-label="Ver biografia de Theodor Volkov Alves Laroche" onclick="openBio('theodor-volkov-alves-laroche')" onkeydown="handleActivation(event,()=>openBio('theodor-volkov-alves-laroche'))"><span class="avatar" aria-hidden="true">TV</span><h3 class="team-name">Theodor Volkov Alves Laroche</h3><p class="team-role">Aluno de Arqueologia e bolsista do Museu do Seridó. Voluntário do LECMARQ na análise de material do projeto Timbaúba dos Gorgônios.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Voluntário — LECMARQ</span></article>
+</div>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     PESQUISA
+════════════════════════════════════════ -->
+</template>
+<template data-secao><div id="pesquisa" class="page">
+  <div class="page-header">
+    <h1 class="page-header-title">Pesquisa</h1>
+  </div>
+  <div class="full-pad">
+    <p class="sobre-text">O LECMARQ é vinculado ao Grupo de Pesquisa <strong>Arqueologia, Territórios e Patrimônios — ARQUEOTERP (CNPq/UFRN)</strong>.</p>
+<h2 class="sec-title">Missão</h2><p class="sobre-text">O LECMARQ reúne pesquisas sobre arqueologia, territórios e patrimônio, considerando a cultura material e os processos históricos, sociais e geográficos que constituem os territórios. Investiga seus usos e interpretações, assim como a formação de patrimônios e referências patrimoniais. Essa atuação articula estudos interdisciplinares com ensino, conservação e preservação dos bens culturais.</p>
+    
+    <h2 class="sec-title">Linhas de Pesquisa</h2>
+    <div class="three-col" style="padding:0 0 24px;">
+      <section style="background:var(--teal-light);border:1px solid var(--teal);border-radius:3px;padding:16px;">
+        <div style="font-size:11px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 1</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:#085041;margin-bottom:8px;">Arqueologia e Territórios</h3>
+        <p style="font-size:15px;color:#2A6B58;line-height:1.75;">Esta linha visa englobar as pesquisas e os projetos que discutam a cultura material identificada e/ou encontrada em sítios arqueológicos, a partir da sua capacidade de se inferir ou se compreender territórios, em especial quanto ao entendimento de fazeres culturais e diferentes sociabilidades.</p>
+      </section>
+      <section style="background:var(--blue-light);border:1px solid #85B7EB;border-radius:3px;padding:16px;">
+        <div style="font-size:11px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 2</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:#0C447C;margin-bottom:8px;">Arqueologia do Mediterrâneo Antigo</h3>
+        <p style="font-size:15px;color:#185FA5;line-height:1.75;">Esta linha de pesquisa sediará investigações dedicadas ao estudo histórico-arqueológico de culturas situadas no Mediterrâneo no decurso da Antiguidade, de forma particular entre as Idades do Bronze e do Ferro, e as suas conexões com outros sistemas regionais.</p>
+      </section>
+      <section style="background:var(--terra-pale);border:1px solid var(--terra-border);border-radius:3px;padding:16px;">
+        <div style="font-size:11px;font-weight:700;color:var(--terra-mid);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 3</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:var(--terra);margin-bottom:8px;">Territórios e Patrimônios</h3>
+        <p style="font-size:15px;color:var(--terra-mid);line-height:1.75;">Busca abrigar as abordagens ligadas tanto a constituição da cultura material como referência no campo do Patrimônio, como no caso do colecionismo ou musealização dos bens culturais, como também das investigações atinentes às ações de educação patrimonial, comunicação científica, conservação e preservação.</p>
+      </section>
+    </div>
+
+    <h2 class="sec-title">Parcerias</h2>
+    <p class="sobre-text" style="margin-bottom: 12px;">O grupo de membros permanentes é formado por docentes vinculados ao Departamento de História do CERES e Departamento de História do CCHLA, podendo agregar docentes e pesquisadores de outras instituições. Os membros permanentes atuam como colaboradores em outros espaços de pesquisa:</p>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-bottom:32px;">
+        <span class="team-badge" style="background:var(--gray-bg);color:var(--gray-dark);border:1px solid var(--gray-light);padding:8px 12px;font-size:13px;">ATRIVM - Laboratório de Estudos do Mundo Antigo (UFMS)</span>
+        <span class="team-badge" style="background:var(--gray-bg);color:var(--gray-dark);border:1px solid var(--gray-light);padding:8px 12px;font-size:13px;">Grupo de Pesquisa em Musealização da Arqueologia (USP)</span>
+        <span class="team-badge" style="background:var(--gray-bg);color:var(--gray-dark);border:1px solid var(--gray-light);padding:8px 12px;font-size:13px;">Grupo de Pesquisa Arqueologia Pré-histórica do NE Brasileiro (UFPE)</span>
+    </div>
+
+    <h2 class="sec-title">Projetos ativos</h2>
+    <div id="cat-active-projects"></div>
+
+    <section class="materiais-consulta" aria-labelledby="research-reference-title">
+      <h2 class="sec-title" id="research-reference-title">Materiais de consulta</h2>
+      <p class="sobre-text">Catálogos de referência para observar, descrever e comparar as principais cadeias materiais da arqueologia histórica. Os materiais serão disponibilizados gradualmente, após a conferência das informações e das fontes.</p>
+      <div class="materiais-grid">
+        <button type="button" class="lec-card lec-card--interactive materiais-card" data-material-open="ceramicas"><svg class="materiais-icon" viewBox="0 0 32 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 5h12"/><path d="M12 5v4c-5 2-8 7-8 13 0 7.5 5.4 14 12 14s12-6.5 12-14c0-6-3-11-8-13V5"/><path d="M6 21h20M8 27h16"/></svg><span class="lec-card__content"><span class="lec-card__title">Cerâmicas</span><span class="lec-card__description">Fragmentos e recipientes cerâmicos, com atributos de pasta, antiplástico, técnica de manufatura, queima, tratamento de superfície e forma.</span><span class="status-badge sb-preparo">Em preparação</span></span><span class="lec-card__action">Acessar catálogo <span class="lec-card__arrow" aria-hidden="true">→</span></span></button>
+        <button type="button" class="lec-card lec-card--interactive materiais-card" data-material-open="loucas"><svg class="materiais-icon" viewBox="0 0 32 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10h26c0 11.5-5.8 20-13 20S3 21.5 3 10z"/><path d="M11 30l-1 6h12l-1-6"/><path d="M6 15q2.5 2 5 0t5 0t5 0t5 0"/><path d="M10 22h12"/></svg><span class="lec-card__content"><span class="lec-card__title">Louças brancas</span><span class="lec-card__description">Faianças, faianças finas e porcelanas, com classificação por pasta, vidrado, técnica decorativa, forma e marcas de fabricante.</span><span class="status-badge sb-preparo">Em preparação</span></span><span class="lec-card__action">Acessar catálogo <span class="lec-card__arrow" aria-hidden="true">→</span></span></button>
+        <button type="button" class="lec-card lec-card--interactive materiais-card" data-material-open="gres"><svg class="materiais-icon" viewBox="0 0 32 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 4h6v4l3 3v23a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2V11l3-3z"/><path d="M22 14c3 0 4 2 4 5s-1 5-4 5"/><path d="M10 18h12M13 28h6"/></svg><span class="lec-card__content"><span class="lec-card__title">Grés</span><span class="lec-card__description">Recipientes de grés, como botijas e garrafas, com atributos de pasta, vidrado, técnica de fabrico, forma e marcas ou carimbos de fabricante.</span><span class="status-badge sb-preparo">Em preparação</span></span><span class="lec-card__action">Acessar catálogo <span class="lec-card__arrow" aria-hidden="true">→</span></span></button>
+        <button type="button" class="lec-card lec-card--interactive materiais-card" data-material-open="vidros"><svg class="materiais-icon" viewBox="0 0 32 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3h8v5h-1v6l6 7v15H7V21l6-7V8h-1z"/><path d="M12 8h8M8 24h16M12 28h8M12 32h5"/></svg><span class="lec-card__content"><span class="lec-card__title">Vidros</span><span class="lec-card__description">Recipientes e fragmentos de vidro, com atributos de cor, técnica de fabrico, forma, acabamento do gargalo, base e marcas.</span><span class="status-badge sb-preparo">Em preparação</span></span><span class="lec-card__action">Acessar catálogo <span class="lec-card__arrow" aria-hidden="true">→</span></span></button>
+        <button type="button" class="lec-card lec-card--interactive materiais-card" data-material-open="metais"><svg class="materiais-icon" viewBox="0 0 32 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 4h14v4H9z"/><path d="M13 8h6l-1.5 25L16 37l-1.5-4z"/><path d="M16 12v18"/></svg><span class="lec-card__content"><span class="lec-card__title">Metais</span><span class="lec-card__description">Objetos e fragmentos metálicos, com identificação do material, técnica de fabrico, função, estado de conservação e marcas.</span><span class="status-badge sb-preparo">Em preparação</span></span><span class="lec-card__action">Acessar catálogo <span class="lec-card__arrow" aria-hidden="true">→</span></span></button>
+        <button type="button" class="lec-card lec-card--interactive materiais-card" data-material-open="liticos"><svg class="materiais-icon" viewBox="0 0 32 40" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 3c6 6 9 14 8 22-1 6-4 11-8 12-4-1-7-6-8-12-1-8 2-16 8-22z"/><path d="M11 13l5 4 5-4M9 21l7 5 7-5M11 29l5 3 5-3"/></svg><span class="lec-card__content"><span class="lec-card__title">Líticos</span><span class="lec-card__description">Artefatos lascados e polidos, com matéria-prima, técnica, categoria tecnológica e atributos de lascamento.</span><span class="status-badge sb-preparo">Em preparação</span></span><span class="lec-card__action">Acessar catálogo <span class="lec-card__arrow" aria-hidden="true">→</span></span></button>
+      </div>
+    </section>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     ACERVO
+════════════════════════════════════════ -->
+</template>
+<template data-secao><div id="acervo" class="page">
+  <div class="page-header">
+    <h1 class="page-header-title">Coleções</h1>
+  </div>
+  <div class="full-pad">
+    <p class="sobre-text cat-collection-intro">Conheça as coleções vinculadas aos projetos do LECMARQ. Os registros de cada coleção serão disponibilizados gradualmente, após a conferência das informações e dos critérios de acesso.</p>
+    <section id="catalogo-teste" data-mode="publicacao" aria-label="Coleções dos projetos"></section>
+  </div>
+</div>
+
+<!-- ════════════════════════════════════════
+     PUBLICAÇÕES
+════════════════════════════════════════ -->
+</template>
+<div id="publicacoes" class="page active"><div class="page-header"><h1 class="page-header-title">Publicações</h1></div><div class="pub-layout"><div>
+<p class="sobre-text">Catálogo de referências bibliográficas da produção da equipe do LECMARQ. As referências seguem o padrão ABNT e podem incluir endereço de consulta ou DOI, quando disponíveis.</p>
+<div class="pub-search" role="search" aria-label="Buscar publicações">
+<div class="pub-search-field"><label for="pub-q">Buscar no catálogo</label><input id="pub-q" type="search" autocomplete="off" spellcheck="false" placeholder="Título, autoria, palavra-chave ou assunto" aria-describedby="pub-q-help"></div>
+<p id="pub-q-help" class="pub-help">Palavras juntas buscam todas. Use <strong>OU</strong> para alternativas, <strong>-termo</strong> para excluir e aspas para a expressão exata. Ex.: louças OU cerâmicas -Totoró</p>
+<div class="pub-filter-grid">
+<label for="pub-assunto">Assunto<select id="pub-assunto"><option value="">Todos</option></select></label>
+<label for="pub-membro">Membro do LECMARQ<select id="pub-membro"><option value="">Todos</option></select></label>
+<label for="pub-ano-de">Ano inicial<select id="pub-ano-de"><option value="">Qualquer</option></select></label>
+<label for="pub-ano-ate">Ano final<select id="pub-ano-ate"><option value="">Qualquer</option></select></label>
+<label for="pub-ordem">Ordenar por<select id="pub-ordem"><option value="recentes">Mais recentes</option><option value="antigos">Mais antigos</option><option value="titulo">Título (A–Z)</option></select></label>
+</div>
+<button type="button" id="pub-limpar" class="pub-clear" hidden>Limpar busca e filtros</button>
+</div>
+<div class="pub-filters" role="group" aria-label="Filtrar publicações por categoria"><button type="button" class="pub-chip on" data-filter="todas" onclick="filterPub(this,'todas')" aria-pressed="true">Todas</button>
+<button type="button" class="pub-chip" data-filter="artigos" onclick="filterPub(this,'artigos')" aria-pressed="false">Artigos em Periódicos</button>
+<button type="button" class="pub-chip" data-filter="livros" onclick="filterPub(this,'livros')" aria-pressed="false">Livros e Coletâneas</button>
+<button type="button" class="pub-chip" data-filter="anais" onclick="filterPub(this,'anais')" aria-pressed="false">Trabalhos em Anais de Eventos</button>
+<button type="button" class="pub-chip" data-filter="academicos" onclick="filterPub(this,'academicos')" aria-pressed="false">Monografias, Dissertações e Teses</button></div>
+<p id="pub-count" role="status" aria-live="polite" aria-atomic="true"></p><div id="publication-list"></div>
+<div id="pub-no-results" class="empty-state compact" role="status" hidden><h2>Nenhum registro nesta categoria</h2><p>Novas referências serão incluídas após a conferência dos dados.</p></div></div>
+<aside aria-label="Informações do catálogo bibliográfico"><div class="pub-sidebar-block"><h2 class="pub-sidebar-title">Situação do catálogo</h2><p class="sobre-text" id="pub-catalog-summary"></p></div></aside></div></div>
+
+<!-- ════════════════════════════════════════
+     CONTATO
+════════════════════════════════════════ -->
+<template data-secao><div id="contato" class="page">
+  <div class="page-header">
+    <h1 class="page-header-title">Contato</h1>
+  </div>
+  <div class="contato-layout">
+    <section class="contact-main" aria-label="Localização e atendimento">
+      <p class="sobre-text contact-lead">Estamos abertos a parcerias, dúvidas acadêmicas, consultas à coleção e agendamentos. Consulte abaixo a localização e as informações de atendimento do LECMARQ.</p>
+      <div class="contato-block">
+        <h2 class="contato-block-title"><i class="ti ti-map-pin" aria-hidden="true"></i>Localização</h2>
+        <p class="contato-text">Museu do Seridó<br>Caicó, Rio Grande do Norte, Brasil<br>UFRN — Centro de Ensino Superior do Seridó (CERES)</p>
+        <div class="contact-map">
+          <iframe
+            title="Mapa com a localização do Museu do Seridó, em Caicó"
+            src="https://www.google.com/maps?q=Museu%20do%20Serid%C3%B3%2C%20Caic%C3%B3%2C%20RN&amp;z=16&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+          <a class="contact-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Museu%20do%20Serid%C3%B3%2C%20Caic%C3%B3%2C%20RN" target="_blank" rel="noopener noreferrer">
+            Abrir mapa ampliado <i class="ti ti-external-link" aria-hidden="true"></i><span class="sr-only"> (abre em nova aba)</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-meta-grid single">
+        <div class="contato-block">
+          <h2 class="contato-block-title"><i class="ti ti-clock" aria-hidden="true"></i>Horário de atendimento</h2>
+          <p class="contato-text">Segunda a quinta-feira<br>das <time datetime="08:00">8h</time> às <time datetime="11:00">11h</time> e das <time datetime="14:00">14h</time> às <time datetime="17:00">17h</time></p>
+        </div>
+      </div>
+    </section>
+    <aside class="contact-panel" aria-labelledby="contact-panel-title">
+      <h2 id="contact-panel-title">Fale com o LECMARQ</h2>
+      <p class="contact-panel-intro">O Instagram é o canal público disponível para contato com a equipe do laboratório.</p>
+      <ul class="contact-topics" aria-label="Assuntos de contato">
+        <li><i class="ti ti-users" aria-hidden="true"></i><span>Parcerias e projetos de pesquisa</span></li>
+        <li><i class="ti ti-building-warehouse" aria-hidden="true"></i><span>Consultas às coleções arqueológicas</span></li>
+        <li><i class="ti ti-calendar-event" aria-hidden="true"></i><span>Visitas e atividades acadêmicas</span></li>
+      </ul>
+      <a href="https://www.instagram.com/lecmarq_ufrn/" target="_blank" rel="noopener noreferrer" class="contact-primary-link">
+        <i class="ti ti-brand-instagram" aria-hidden="true"></i>Falar pelo Instagram<span class="sr-only"> (abre em nova aba)</span>
+      </a>
+      <p class="contact-note">Nenhum formulário coleta dados nesta página.</p>
+    </aside>
+  </div>
+</div>
+
+</template>
+<template data-secao><div id="noticias" class="page">
+  <div class="page-header"><h1 class="page-header-title">Notícias</h1></div>
+  <div class="full-pad"><p class="sobre-text">Todas as notícias do LECMARQ, das mais recentes às mais antigas. Selecione um bloco para ler a notícia.</p><div class="news-list" id="news-list"></div></div>
+</div>
+</template>
+<template data-secao><div id="consulta" class="page">
+  <div class="page-header"><h1 class="page-header-title">Materiais de consulta</h1></div>
+  <div class="full-pad catalogue-surface" id="cat-reference-host"></div>
+</div>
+</template>
+</main>
+<script>document.querySelectorAll("template[data-secao]").forEach(t=>t.replaceWith(t.content));window.LEC_PAGE="publicacoes";window.LEC_FILES={"home":"index.html","news-detalhe":"noticia-apresentacao-do-lecmarq.html","sobre":"sobre.html","equipe":"equipe.html","pesquisa":"pesquisa.html","acervo":"colecoes.html","publicacoes":"publicacoes.html","contato":"contato.html","noticias":"noticias.html","consulta":"consulta.html"};</script>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-grid">
+    <section class="footer-brand" aria-label="Identificação institucional">
+      <div class="footer-logo">LECMARQ</div>
+      <div class="footer-identification">
+        <p class="footer-id-line">Laboratório de Estudos em Cultura Material e Arqueologia</p>
+        <p class="footer-id-line">Universidade Federal do Rio Grande do Norte - UFRN</p>
+        <p class="footer-id-line">Centro de Ensino Superior do Seridó - CERES</p>
+        <p class="footer-id-line">Museu do Seridó, Caicó, Rio Grande do Norte</p>
+      </div>
+      <div class="footer-soc">
+        <a class="footer-soc-btn" href="https://www.instagram.com/lecmarq_ufrn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do LECMARQ (abre em nova aba)"><i class="ti ti-brand-instagram" style="font-size:13px;" aria-hidden="true"></i></a>
+      </div>
+    </section>
+    <nav class="footer-section" aria-labelledby="footer-nav-title">
+      <h2 class="footer-col-title" id="footer-nav-title">Navegação</h2>
+      <div class="footer-list">
+        <a class="footer-link" href="index.html" onclick="return navClick(event,'home')">Início</a>
+        <a class="footer-link" href="equipe.html" onclick="return navClick(event,'equipe')">Equipe</a>
+        <a class="footer-link" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Pesquisa</a>
+        <a class="footer-link" href="colecoes.html" onclick="return navClick(event,'acervo')">Coleções</a>
+        <a class="footer-link" href="publicacoes.html" onclick="return navClick(event,'publicacoes')">Publicações</a>
+        <a class="footer-link" href="sobre.html" onclick="return navClick(event,'sobre')">Sobre o LECMARQ</a>
+        <a class="footer-link" href="contato.html" onclick="return navClick(event,'contato')">Contato</a>
+      </div>
+    </nav>
+    <nav class="footer-section" aria-labelledby="footer-research-title">
+      <h2 class="footer-col-title" id="footer-research-title">Pesquisa</h2>
+      <div class="footer-list">
+        <a class="footer-link" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Arqueologia e Territórios</a>
+        <a class="footer-link" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Arqueologia do Mediterrâneo Antigo</a>
+        <a class="footer-link" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Territórios e Patrimônios</a>
+      </div>
+    </nav>
+    <section class="footer-section" aria-labelledby="footer-contact-title">
+      <h2 class="footer-col-title" id="footer-contact-title">Contato</h2>
+      <div class="footer-list">
+        <span class="footer-meta">Museu do Seridó</span>
+        <span class="footer-meta">Caicó, RN - Brasil</span>
+        <span class="footer-meta">UFRN — CERES</span>
+      </div>
+    </section>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 LECMARQ — Universidade Federal do Rio Grande do Norte</div>
+    <div class="footer-copy">Museu do Seridó — Caicó, Rio Grande do Norte, Brasil</div>
+  </div>
+</footer>
+
+</div><!-- .site -->
+
+<script>
+/* ════════════════════════════════════════
+   NAVEGAÇÃO SPA
+════════════════════════════════════════ */
+function navFor(pageId) {
+  const target = pageId.startsWith('news-') ? 'home' : pageId;
+  return document.querySelector(`.nav-link[data-page="${target}"]`);
+}
+
+const SITE_PAGES = new Set([...document.querySelectorAll('.page[id]')].map(page => page.id));
+
+function pageFromLocation() {
+  const requested = decodeURIComponent(window.location.hash.slice(1));
+  const here = window.LEC_PAGE || 'home';
+  let id = SITE_PAGES.has(requested) ? requested : here;
+  if (/^consulta\/[a-z-]+(?:\/fichas)?$/.test(requested)) id = 'consulta';
+  if (/^(?:projeto|colecao)\/[a-z]+$/.test(requested)) id = 'acervo';
+  // Um arquivo por seção: endereço com # de outra seção leva ao arquivo dela.
+  if (window.LEC_PAGE && id !== here) {
+    window.location.replace(window.LEC_FILES[id] + (requested === id ? '' : '#' + requested));
+    return here;
+  }
+  return id;
+}
+
+function go(id, el, options = {}) {
+  if (!SITE_PAGES.has(id)) id = 'home';
+  const { updateHistory = true, focusHeading = true, scroll = true, fragment = id } = options;
+  if (!document.getElementById(id)) {
+    window.location.assign(window.LEC_FILES[id] + (fragment === id ? '' : '#' + fragment));
+    return;
+  }
+  if (id === 'consulta' && !el) el = navFor('pesquisa');
+  if (id === 'noticias' && !el) el = navFor('home');
+  const pageTitles = {
+    sobre: 'Sobre o LECMARQ', home: 'Início', 'news-detalhe': 'Apresentação do LECMARQ',
+    equipe: 'Equipe do LECMARQ', pesquisa: 'Pesquisa', acervo: 'Coleções',
+    publicacoes: 'Publicações', contato: 'Contato', consulta: 'Materiais de consulta', noticias: 'Notícias'
+  };
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.nav-link').forEach(l => { l.classList.remove('active'); l.removeAttribute('aria-current'); });
+  const page = document.getElementById(id);
+  if (page) {
+    page.classList.add('active');
+    const heading = page.querySelector('h1');
+    if (heading && focusHeading) {
+      heading.setAttribute('tabindex', '-1');
+      requestAnimationFrame(() => heading.focus({ preventScroll: true }));
+    }
+  }
+  if (el) { el.classList.add('active'); el.setAttribute('aria-current','page'); }
+  const pageTitle = pageTitles[id] || 'LECMARQ';
+  document.title = `${pageTitle}${pageTitle.includes('LECMARQ') ? '' : ' — LECMARQ'} — UFRN — CERES`;
+  if (updateHistory && window.location.hash !== `#${fragment}` && !(window.LEC_PAGE && fragment === id && !window.location.hash)) {
+    window.history.pushState({ page: id }, '', `#${fragment}`);
+  }
+  if (id === 'consulta') window.LECMaterials?.sync();
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (scroll) window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  // fechar menu mobile
+  const nav = document.getElementById('navMenu');
+  if (nav.classList.contains('open')) {
+    nav.classList.remove('open');
+    document.getElementById('menuBtn').setAttribute('aria-expanded','false');
+    document.getElementById('menuBtn').setAttribute('aria-label','Abrir menu');
+    document.getElementById('menuBtn').querySelector('i').className = 'ti ti-menu-2';
+    document.getElementById('menuBtn').querySelector('i').style.fontSize = '16px';
+  }
+}
+
+function navClick(event, id) {
+  if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button) return true;
+  go(id, navFor(id));
+  return false;
+}
+
+function handleActivation(event, action) {
+  if (event.target !== event.currentTarget) return;
+  if (event.key === 'Enter' || event.key === ' ') {
+    event.preventDefault();
+    action();
+  }
+}
+
+function openNewsPage(event) {
+  if (event) event.preventDefault();
+  go('news-detalhe', navFor('home'));
+  requestAnimationFrame(() => document.getElementById('newsArticleTitle').focus({ preventScroll: true }));
+}
+
+document.getElementById('menuBtn').addEventListener('click', function() {
+  const nav = document.getElementById('navMenu');
+  const open = nav.classList.toggle('open');
+  this.setAttribute('aria-expanded', open);
+  this.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+  this.querySelector('i').className = open ? 'ti ti-x' : 'ti ti-menu-2';
+  this.querySelector('i').style.fontSize = '16px';
+});
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  const nav = document.getElementById('navMenu');
+  const button = document.getElementById('menuBtn');
+  if (!nav.classList.contains('open')) return;
+  nav.classList.remove('open');
+  button.setAttribute('aria-expanded', 'false');
+  button.setAttribute('aria-label', 'Abrir menu');
+  button.querySelector('i').className = 'ti ti-menu-2';
+  button.focus();
+});
+
+window.addEventListener('popstate', () => {
+  if (window.location.hash === '#main') return; // atalho "Pular para o conteúdo": não é troca de seção
+  const id = pageFromLocation();
+  go(id, navFor(id === 'news-detalhe' ? 'home' : id), { updateHistory: false });
+});
+
+{
+  const id = pageFromLocation();
+  go(id, navFor(id === 'news-detalhe' ? 'home' : id), {
+    updateHistory: false,
+    focusHeading: false,
+    scroll: false
+  });
+}
+
+/* ════════════════════════════════════════
+   PUBLICAÇÕES - FILTROS
+════════════════════════════════════════ */
+function filterPub(el, tipo) {
+  document.querySelectorAll('.pub-chip').forEach(c => { c.classList.toggle('on', c === el); c.setAttribute('aria-pressed', String(c === el)); });
+  // Busca, filtros e ordenação ficam em assets/editorial.js.
+  if (window.applyPubFilters) window.applyPubFilters(tipo);
+}
+
+/* ════════════════════════════════════════
+   MODAL BIOGRAFIA
+════════════════════════════════════════ */
+const bioPhotos = {
+  kayann: { src: 'assets/researchers/kayann.webp', position: '38% 30%' },
+  hozana: { src: 'assets/researchers/hozana.webp', position: '56% 24%' },
+  mariaclara: { src: 'assets/researchers/maria-clara.webp', position: '50% 28%' },
+  juscelino: { src: 'assets/researchers/juscelino.webp', position: '58% 22%' },
+  jose: { src: 'assets/researchers/jose.webp', position: '62% 38%' }
+};
+
+const bios = {
+  "airan": {
+    "name": "Profa. Dra. Airan dos Santos Borges de Oliveira",
+    "role": "Professora do DHC/CERES/UFRN e coordenadora do LECMARQ. Pesquisa epigrafia latina e arqueologia histórica.",
+    "bio": [
+      "Coordenadora do LECMARQ e Professora Adjunta no Departamento de História do CERES/UFRN. Doutora em História Comparada pela Universidade Federal do Rio de Janeiro (UFRJ, 2016), com estágio pós-doutoral no Programa de Pós-Graduação em História da Universidade Federal Fluminense (UFF, 2022). Coordena o curso de Bacharelado em Arqueologia da UFRN-Ceres. Docente permanente no Programa de Pós-Graduação em História (ênfase em História dos Sertões).",
+      "Concentra sua pesquisa em Arqueologia Histórica, com ênfase em Epigrafia Latina, Arqueologia do Mediterrâneo Antigo Ocidental, Usos do Passado Greco-romano na cultura contemporânea e Didática da História Antiga.",
+      "Coordenadora do Laboratório de Estudos do Mediterrâneo Antigo (LEMA/UFRN) e Vice-Coordenadora do E.Human@s: Laboratório de Humanidades Digitais e Ensino de História (UFRN). Integra grupos de pesquisa como Arqueoterp, História dos Sertões e ANTIQVA (UFRN), além de colaborar com os laboratórios ATRIVM (UFMS) e MITHRA (UFSC)."
+    ],
+    "color": "background:var(--terra-pale);color:var(--terra);",
+    "links": [
+      {
+        "text": "Lattes",
+        "href": "http://lattes.cnpq.br/1337420835014603",
+        "style": "background:var(--terra-pale);color:var(--terra);border:1px solid var(--terra-border);"
+      },
+      {
+        "text": "ORCID",
+        "href": "https://orcid.org/0000-0002-5090-9787",
+        "style": "background:var(--blue-light);color:var(--blue);border:1px solid #85B7EB;"
+      },
+      {
+        "text": "SIGAA",
+        "href": "https://sigaa.ufrn.br/sigaa/public/docente/portal.jsf?siape=2371256",
+        "style": "background:var(--teal-light);color:var(--teal);border:1px solid #8BCAB7;"
+      },
+      {
+        "text": "Academia.edu",
+        "href": "https://ufrn.academia.edu/AiranBorges",
+        "style": "background:#fff;color:var(--terra);border:1px solid var(--gray-light);"
+      }
+    ],
+    "projs": [
+      "Epigrafia latina - Lusitânia romana"
+    ]
+  },
+  "hozana": {
+    "name": "Profa. Ma. Hozana Danize Lopes de Souza",
+    "role": "Doutoranda em Arqueologia no Museu Nacional/UFRJ e estagiária docente do LECMARQ em Teoria Arqueológica.",
+    "bio": [
+      "Doutoranda em Arqueologia no Museu Nacional (PPGArq/MN-UFRJ). Licenciada em História pela UFRN/CERES, mestra em História pelo PPGHC/UFRN-CERES e em Arqueologia pelo PPGArqueologia/UFPE.",
+      "Atua como estagiária docente do LECMARQ na área de Teoria Arqueológica e desenvolve pesquisas em arqueologia histórica, com enfoque nas regiões e materialidades sertanejas, principalmente no Seridó Potiguar."
+    ],
+    "color": "background:var(--teal-light);color:var(--teal);",
+    "links": [
+      {
+        "text": "Lattes",
+        "href": "http://lattes.cnpq.br/8953422006294075",
+        "style": "background:var(--teal-light);color:var(--teal);border:1px solid #8BCAB7;"
+      },
+      {
+        "text": "ORCID",
+        "href": "https://orcid.org/0000-0001-9032-3070",
+        "style": "background:var(--blue-light);color:var(--blue);border:1px solid #85B7EB;"
+      }
+    ],
+    "projs": [
+      "Tradição Agreste no Seridó (2024-2026)",
+      "Casas de fazenda do Seridó: arquitetura vernacular (2021-2023)"
+    ]
+  },
+  "mariaclara": {
+    "name": "Maria Clara Freitas Rodrigues",
+    "role": "Mestranda em Arqueologia na UFPE e licenciada em História pela UFRN/CERES. Pesquisa arqueologia histórica.",
+    "bio": [
+      "Graduada em Licenciatura em História pela UFRN (CERES). Mestranda em Arqueologia na Universidade Federal de Pernambuco (PPGARQ-UFPE), sob orientação de Scott Joseph Allen.",
+      "Atuou como bolsista no Laboratório de Arqueologia do Seridó (LAS-UFRN), coordenado pelo Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva.",
+      "Tem interesse na área da Arqueologia, bem como nas temáticas de Cultura Material, Conservação e restauração de materialidades históricas, Brasil colonial e História da Arte."
+    ],
+    "color": "background:var(--blue-light);color:var(--blue);",
+    "links": [
+      {
+        "text": "Lattes",
+        "href": "http://lattes.cnpq.br/2017520746059154",
+        "style": "background:var(--blue-light);color:var(--blue);border:1px solid #85B7EB;"
+      }
+    ],
+    "projs": [
+      "Casas de fazenda do Seridó - pesquisa de mestrado (2023-em andamento)"
+    ]
+  },
+  "juscelino": {
+    "name": "Juscelino Cardoso de Araújo Aguiar",
+    "role": "Mestrando em Arqueologia na UFPE e licenciado em História pela UFRN/CERES. Pesquisa arqueologia histórica.",
+    "bio": [
+      "Licenciado em História pela UFRN-CERES-Caicó (2019-2025). Mestrando em Arqueologia pelo PPGARQ-UFPE, sob orientação de Bruno de Azevedo Cavalcanti Tavares, com bolsa CAPES.",
+      "Atuou como bolsista e atualmente é voluntário vinculado ao Laboratório de Arqueologia do Seridó (LAS-UFRN), sob orientação do Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva. Bolsista no Museu do Seridó (MDS-UFRN).",
+      "Interesses: Arqueologia Histórica, Arqueologia Pré-Histórica, Gestão de bens arqueológicos e Georreferenciamento de sítios arqueológicos."
+    ],
+    "color": "background:var(--terra-pale);color:var(--terra);",
+    "links": [
+      {
+        "text": "Lattes",
+        "href": "http://lattes.cnpq.br/0669679557911946",
+        "style": "background:var(--terra-pale);color:var(--terra);border:1px solid var(--terra-border);"
+      }
+    ],
+    "projs": [
+      "Cadastramento de sítios rupestres do Seridó (2023-2026)"
+    ]
+  },
+  "abrahao": {
+    "name": "Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva",
+    "role": "Professor do DHC/CERES/UFRN e vice-coordenador do LECMARQ. Pesquisa arqueologia e patrimônio cultural.",
+    "bio": [
+      "Professor da UFRN no Curso de Bacharelado em Arqueologia, Departamento de História do CERES. Coordenador do Laboratório de Arqueologia do Seridó (LAS) e Líder do Grupo de Pesquisa \"Arqueologias, Territórios e Patrimônios - ARQUEOTERP\". Chefia do setor de Arqueologia do Museu Câmara Cascudo, onde também é Diretor Adjunto.",
+      "Doutor em Arqueologia pelo Museu de Arqueologia e Etnologia da USP (2013), com pós-doutorado na Universidade Federal do Maranhão (2020-2021).",
+      "Desenvolve pesquisas nas áreas de Arqueologia Histórica, Arqueologia Pré-Histórica, Teoria e Método em Arqueologia, Patrimônio Cultural e Museologia."
+    ],
+    "color": "background:var(--terra);color:#fff;",
+    "links": [
+      {
+        "text": "Lattes",
+        "href": "http://lattes.cnpq.br/1765694610852325",
+        "style": "background:var(--terra-pale);color:var(--terra);border:1px solid var(--terra-border);"
+      },
+      {
+        "text": "ORCID",
+        "href": "https://orcid.org/0000-0001-6106-070X",
+        "style": "background:var(--blue-light);color:var(--blue);border:1px solid #85B7EB;"
+      }
+    ],
+    "projs": [
+      "Projeto Casa Forte do Cuó"
+    ]
+  },
+  "kayann": {
+    "name": "Prof. Me. Kayann Gomes Batista",
+    "role": "Doutorando em Arqueologia na UFPE e professor substituto no DHC/CERES/UFRN. Pesquisa tecnologia lítica.",
+    "bio": [
+      "Doutorando em Arqueologia pelo PPGArqueologia/UFPE. Licenciado em História pela UFRN. Professor substituto no DHC/CERES/UFRN.",
+      "Desenvolve pesquisas na área de Pré-história do Nordeste, com foco em tecnologia lítica.",
+      "Membro colaborador do LAS/UFRN e do Museu Câmara Cascudo (UFRN). Interesses: indústria lítica, arqueologia indígena pré-colonial, cultura material, história colonial, patrimônio histórico e arqueológico."
+    ],
+    "color": "background:var(--gray-bg);color:var(--gray-mid);",
+    "links": [
+      {
+        "text": "Lattes",
+        "href": "http://lattes.cnpq.br/4959965369483367",
+        "style": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);"
+      }
+    ],
+    "projs": [
+      "Tradição Agreste no Seridó - análise lítica (2024-2026)"
+    ]
+  },
+  "jose": {
+    "name": "José Fernandes Pimenta de Oliveira",
+    "role": "Graduando em História na UFRN/CERES e bolsista de Apoio Técnico do LECMARQ no projeto de Epigrafia Latina.",
+    "bio": [
+      "Graduando em Licenciatura em História pela UFRN/CERES. Foi bolsista do PIBID/História e pesquisador voluntário no Laboratório de Estudos do Mediterrâneo Antigo (LEMA).",
+      "Atualmente é bolsista de Apoio Técnico do LECMARQ no projeto “Epigrafia Latina na Península Ibérica”.",
+      "Desenvolve, no LEMA, a pesquisa independente “Interseccionalidade reacionária: uma análise inicial das subculturas Incel e Redpill e suas conexões com a extrema direita”, dedicada à genealogia da manosfera, à radicalização política dessas comunidades e ao uso da Antiguidade Clássica na legitimação de discursos de supremacia masculina e branca. A pesquisa está em fase teórica preliminar, com proposta de continuidade em iniciação científica e mapeamento desses discursos na plataforma X."
+    ],
+    "color": "background:var(--gray-bg);color:var(--gray-mid);",
+    "links": [
+      {
+        "text": "Lattes",
+        "href": "http://lattes.cnpq.br/8581498546898605",
+        "style": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);"
+      },
+      {
+        "text": "ORCID",
+        "href": "https://orcid.org/0009-0004-0400-1788",
+        "style": "background:var(--blue-light);color:var(--blue);border:1px solid #9CC5EA;"
+      }
+    ],
+    "projs": [
+      "Epigrafia Latina na Península Ibérica - apoio técnico no LECMARQ",
+      "Interseccionalidade reacionária - pesquisa independente no LEMA"
+    ]
+  },
+  "alice": {
+    "name": "Alice Rodrigues",
+    "role": "Cursa graduação em Arqueologia no CERES/UFRN e desenvolve atividades de campo e laboratório no LECMARQ.",
+    "bio": "Graduanda em Arqueologia pelo CERES/UFRN. Desenvolve atividades de campo e laboratório no LECMARQ, com interesse em arqueologia histórica e materialidade colonial.",
+    "color": "background:var(--gray-bg);color:var(--gray-mid);",
+    "links": [],
+    "projs": [
+      "Projeto Seridó Colonial - suporte laboratorial (2022-2023)"
+    ]
+  },
+  "lucas": {
+    "name": "Lucas Manoel",
+    "role": "Cursa graduação em Arqueologia no CERES/UFRN e participa de atividades de registro e catalogação de materiais arqueológicos.",
+    "bio": "Graduando em Arqueologia pelo CERES/UFRN. Participa das expedições de campo do laboratório, colaborando no registro e catalogação de artefatos líticos e cerâmicos.",
+    "color": "background:var(--gray-bg);color:var(--gray-mid);",
+    "links": [],
+    "projs": [
+      "Cadastramento de sítios rupestres do Seridó - campo (2024-em andamento)"
+    ]
+  },
+  "carlos": {
+    "name": "Prof. Dr. Carlos Eduardo da Costa Campos",
+    "role": "Professor adjunto de Arqueologia e História Antiga da UFMS e coordenador do ATRIVM/UFMS. Colaborador externo do LECMARQ.",
+    "bio": [
+      "Carlos Eduardo da Costa Campos é Professor Adjunto de Arqueologia e História Antiga da Universidade Federal do Mato Grosso do Sul; Membro efetivo da Sociedade de Arqueologia Brasileira; Coordenador do Lab., Coleção Científica de Numismática e Grupo de pesquisa, no CNPQ, ATRIVM / UFMS; Pesquisador do MuArq / UFMS, do Museu Histórico Nacional e no Acordo UFMS X UMinho - PT; Atuou como coordenador de área do PIBID-HIST-FACH / UFMS (2020/2022). Docente do Programa de Pós-Graduação Profissional em Ensino de História - PROFHIST/UEMS e do Programa de Pós-Graduação em Antropologia Social / UFMS, na linha e área de concentração em Arqueologia. Membro Externo do Programa de Pós-Graduação em Letras Clássicas da UFRJ. Bolsista de Produtividade em Pesquisa FUNDECT/CNPq - PQ Nível C.",
+      "Doutor (2014-2017) e mestre (2011-2013) em História pelo Programa de Pós-Graduação em História da UERJ, com foco em Antiguidade Romana. Campos também é doutor em Letras Clássicas, com ênfase em Epigrafia Latina, através do Programa de Pós-Graduação em Letras Clássicas da UFRJ (2017 - 2021) e com Estágio de Pós-Doutorado em Arqueologia pela Universidade do Minho - Portugal.",
+      "Campos também possui estágios de pesquisa no ANHIMA (Anthropologie et Histoire des Mondes Antiques ANHIMA), sob a direção da Professora Dra. Violaine Sebillote Cuchet e supervisão do Prof. Dr. Anderson Martins (2018), na Universidade Paris I, Sorbonne; na Ecole Francaise D'Athenes (2012); na Universidade de Coimbra, sob supervisão da Professora Doutora Carmen Soares (nos anos de 2012 e 2014). Campos atuou como secretário do Grupo de Trabalho em História Antiga do Rio Grande do Sul e do ATRIVM-UFRJ, ambos entre 2016 e 2018."
+    ],
+    "color": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);",
+    "links": [
+      {
+        "text": "Lattes",
+        "href": "http://lattes.cnpq.br/7804720022724209",
+        "style": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);"
+      },
+      {
+        "text": "ORCID",
+        "href": "https://orcid.org/0000-0002-9845-5980",
+        "style": "background:var(--blue-light);color:var(--blue);border:1px solid #85B7EB;"
+      }
+    ],
+    "projs": [],
+    "photo": {
+      "src": "assets/researchers/carlos.webp",
+      "position": "50% 35%"
+    }
+  },
+  "alice-rodrigues-de-medeiros": {
+    "name": "Alice Rodrigues de Medeiros",
+    "role": "Graduanda em Arqueologia na UFRN/CERES e pesquisadora no projeto de Epigrafia latina do LECMARQ. Pesquisa arqueologia urbana.",
+    "bio": [
+      "Aluna do curso de graduação em Arqueologia do Centro de Ensino Superior do Seridó (CERES/UFRN). Atualmente é pesquisadora vinculada ao projeto Epigrafia latina - Lusitânia romana, no LECMARQ. No âmbito da pesquisa, investiga arqueologia urbana."
+    ],
+    "links": [],
+    "projs": [
+      "Epigrafia latina - Lusitânia romana"
+    ],
+    "color": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);",
+    "photo": {
+      "src": "assets/researchers/alice.webp",
+      "position": "center"
+    }
+  },
+  "theodor-volkov-alves-laroche": {
+    "name": "Theodor Volkov Alves Laroche",
+    "role": "Aluno de Arqueologia e bolsista do Museu do Seridó. Voluntário do LECMARQ na análise de material do projeto Timbaúba dos Gorgônios.",
+    "bio": [
+      "Aluno de Arqueologia e bolsista do Museu do Seridó. Atualmente é voluntário do LECMARQ na análise de material do projeto Timbaúba dos Gorgônios."
+    ],
+    "links": [],
+    "projs": [
+      "Projeto Timbaúba dos Gorgônios"
+    ],
+    "color": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);",
+    "photo": null
+  }
+};
+
+let lastFocusedElement = null;
+
+function setDialogState(modal, open) {
+  const site = document.querySelector('.site');
+  modal.classList.toggle('open', open);
+  modal.setAttribute('aria-hidden', open ? 'false' : 'true');
+  site.toggleAttribute('inert', open);
+  site.setAttribute('aria-hidden', open ? 'true' : 'false');
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+
+function trapDialogFocus(event, modal, closeDialog) {
+  if (event.key === 'Escape') {
+    event.preventDefault();
+    closeDialog();
+    return;
+  }
+  if (event.key !== 'Tab') return;
+  const focusable = [...modal.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')];
+  if (!focusable.length) return;
+  const first = focusable[0];
+  const last = focusable[focusable.length - 1];
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
+  }
+}
+
+function restoreDialogFocus() {
+  if (lastFocusedElement && document.contains(lastFocusedElement)) lastFocusedElement.focus();
+  lastFocusedElement = null;
+}
+
+function openBio(key) {
+  const b = bios[key]; if (!b) return;
+  lastFocusedElement = document.activeElement;
+  document.getElementById('modalName').textContent = b.name;
+  const av = document.getElementById('modalAvatar');
+  if (Object.prototype.hasOwnProperty.call(b, 'photo')) {
+    av.style.cssText = b.color;
+    av.textContent = '';
+    if (b.photo) {
+      av.style.backgroundImage = `url(${JSON.stringify(b.photo.src)})`;
+      av.style.backgroundSize = 'cover';
+      av.style.backgroundPosition = b.photo.position || 'center';
+      av.style.backgroundRepeat = 'no-repeat';
+    } else {
+      av.textContent = b.name.split(' ').filter(w => w.length > 2).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+    }
+  } else if (key === 'airan') {
+    av.style.cssText = "background-image:url('assets/researchers/airan.webp');background-size:cover;background-position:center top;background-color:var(--terra-pale);";
+    av.textContent = '';
+  } else if (key === 'abrahao') {
+    av.style.cssText = "background-image:url('assets/researchers/abrahao.webp');background-size:cover;background-position:center;background-color:var(--terra-pale);";
+    av.textContent = '';
+  } else if (bioPhotos[key]) {
+    const photo = bioPhotos[key];
+    av.style.cssText = `background-image:url('${photo.src}');background-size:cover;background-position:${photo.position};background-repeat:no-repeat;background-color:var(--gray-bg);`;
+    av.textContent = '';
+  } else {
+    av.textContent = b.name.split(' ').filter(w=>w.length>2).map(w=>w[0]).join('').substring(0,2).toUpperCase();
+    av.setAttribute('style', b.color);
+  }
+  const bioBody = document.getElementById('modalBio');
+  bioBody.replaceChildren(...(Array.isArray(b.bio) ? b.bio : [b.bio]).filter(Boolean).map(text => { const p = document.createElement('p'); p.textContent = text; return p; }));
+  const linksDiv = document.getElementById('modalLinks');
+  linksDiv.innerHTML = '';
+  b.links.forEach(l => {
+    const a = document.createElement('a'); a.className='modal-link';
+    a.setAttribute('style', l.style+'text-decoration:none;'); a.textContent=l.text; a.href=l.href||'#'; a.target='_blank'; a.rel='noopener noreferrer'; a.setAttribute('aria-label', l.text+' (abre em nova aba)'); linksDiv.appendChild(a);
+  });
+  const projsDiv = document.getElementById('modalProjs');
+  projsDiv.replaceChildren(...(b.projs || []).map(text => { const item = document.createElement('div'); item.className = 'modal-proj-item'; item.textContent = text; return item; }));
+  projsDiv.previousElementSibling.hidden = !b.projs?.length;
+  projsDiv.previousElementSibling.previousElementSibling.hidden = !b.projs?.length;
+  const modal = document.getElementById('bioModal');
+  setDialogState(modal, true);
+  modal.querySelector('.modal-close').focus();
+  document.addEventListener('keydown', trapModal);
+}
+function closeModal() {
+  setDialogState(document.getElementById('bioModal'), false);
+  document.removeEventListener('keydown', trapModal);
+  restoreDialogFocus();
+}
+function trapModal(e) { trapDialogFocus(e, document.getElementById('bioModal'), closeModal); }
+document.getElementById('bioModal').addEventListener('click', function(e) { if (e.target===this) closeModal(); });
+
+/* ════════════════════════════════════════
+   MODAL PUBLICAÇÃO
+════════════════════════════════════════ */
+const pubData = {
+  "maria_tcc": {
+    "title": "Análise dos fragmentos de louça, encontrados no sítio arqueológico Totoró, Currais Novos/RN",
+    "tipo": "TCC",
+    "ano": "2025",
+    "autor": "Maria Clara Freitas Rodrigues",
+    "orientador": "Abrahão Sanderson Nunes Fernandes da Silva",
+    "instituicao": "Universidade Federal do Rio Grande do Norte - CERES",
+    "curso": "História (bacharelado)",
+    "data": "",
+    "referencia": "RODRIGUES, Maria Clara Freitas. Análise dos fragmentos de louça, encontrados no sítio arqueológico Totoró, Currais Novos/RN. Orientador: Abrahão Sanderson Nunes Fernandes da Silva. 2025. 25 f. Trabalho de Conclusão de Curso (Graduação em História) - Universidade Federal do Rio Grande do Norte, Centro de Ensino Superior do Seridó, Departamento de História, Caicó, RN, 2025.",
+    "resumo": "O sítio arqueológico Totoró se encontra em Currais Novos/RN, na antiga ribeira do Acauã. Situado na área reconhecida como o local de origem do município, no qual está incluso no contexto histórico da cultura do ciclo do gado e do surgimento das primeiras residências e comunidades na região. Ademais, considerando que seu processo inicial de povoação remonta para meados do século XVIII, entende-se que a área é apontada como cenário da apropriação territorial luso-brasileira no sertão seridoense, ocorrida após a Guerra dos Bárbaros. Com a intervenção da segunda campanha no local, ocorrida no segundo semestre de 2025, foram coletados um quantitativo expressivo de louças. Os fragmentos de louça, assim como outras tipologias encontradas no sítio arqueológico, foram direcionados ao Laboratório de Arqueologia do Seridó, localizado no campus da UFRN em Caicó. A análise atribuída aos fragmentos foi caracterizada como macroscópica, a partir da identificação da classe e do tipo dos fragmentos de louça. Outrossim, a presença de técnicas e motivos decorativos serviu como fundamento para a indicação de uma cronologia de produção dos bens arqueológicos. Desse modo, compreendeu-se de que a presença das louças no espaço definido atesta a documentação referente ao recorde temporal de ocupação na região do Totoró. A diversidade de atributos nas amostras indica possíveis utilidades domesticas para os bens resgatados, bem como aspectos econômicos e culturais que remetem a um período anterior ao século XIX.",
+    "doi": "",
+    "categoria": "academicos",
+    "url": "https://repositorio.ufrn.br/handle/123456789/66762",
+    "palavrasChave": [
+      "Totoró",
+      "Análise",
+      "Seridó",
+      "Louça",
+      "Arqueologia",
+      "Archeology",
+      "Dishware"
+    ],
+    "assuntos": [
+      "Arqueologia histórica",
+      "Louças brancas"
+    ],
+    "membros": [
+      "mariaclara",
+      "abrahao"
+    ]
+  },
+  "hozana_dissertacao": {
+    "title": "Sítio Culumins: um olhar sobre o sertão do Seridó, séculos XVIII e XIX",
+    "tipo": "Dissertação",
+    "ano": "2021",
+    "autor": "Hozana Danize Lopes de Souza",
+    "orientador": "Abrahão Sanderson Nunes Fernandes da Silva",
+    "instituicao": "Universidade Federal do Rio Grande do Norte - CERES",
+    "curso": "Mestrado em História dos Sertões",
+    "data": "19 de novembro de 2021",
+    "referencia": "SOUZA, Hozana Danize Lopes de. Sítio Culumins: um olhar sobre o sertão do Seridó, séculos XVIII e XIX. 2021. 121 f. Dissertação (Mestrado em História dos Sertões) - Centro de Ensino Superior do Seridó, Universidade Federal do Rio Grande do Norte, Caicó, 2021.",
+    "resumo": "Localizado no atual território do munícipio de Caicó/RN, o sítio Culumins é tanto nome do lugar, quanto do objeto de estudo ligado ao contexto de interiorização do povoamento da capitania do Rio Grande, consolidado no final do século XVII e que teve na implantação das estruturas de fazenda um lócus privilegiado. Esse espaço, fundamentado pela interação entre indivíduos com as paisagens e cultura material, é analisado tendo em vista a compreensão dos aspectos relacionados a economia e a sociedade sertaneja no Seridó colonial, desde o final do século XVIII e ao longo do XIX. Diante disso, a partir dos objetos e do espaço aonde esses estão inseridos, utilizasse de levantamentos documentais, de relatos orais, de leitura e interpretação de referências bibliográficas, além do emprego de metodologias arqueológicas de pesquisa de campo e de laboratório, para se abordar práticas sociais e culturais ligadas ao consumo. Contudo, destaca-se que a ideia de consumo não se encontra restrita a pensar somente a comercialização, mas integra também a forma com que esses objetos foram utilizados e produzidos pelos indivíduos que ali habitaram e em como isso pode estar inserido a outras esferas de relações sociais. Essa perspectiva se constitui como uma maneira de entender a dimensão material presente nos espaços de moradia do sertão do Seridó, refletindo ainda a noção de uma materialidade que integra o sertão nordestino durante o período colonial.",
+    "doi": "",
+    "categoria": "academicos",
+    "url": "https://repositorio.ufrn.br/handle/123456789/45747",
+    "palavrasChave": [
+      "Culumins",
+      "Seridó",
+      "Sertão",
+      "Cultura material"
+    ],
+    "assuntos": [
+      "Arqueologia histórica",
+      "Ocupação colonial do Seridó"
+    ],
+    "membros": [
+      "hozana",
+      "abrahao"
+    ]
+  },
+  "arqueologia-historica-e-sertaneja-no-serido-potiguar-o-": {
+    "title": "Arqueologia histórica e sertaneja no Seridó Potiguar: o Sítio Culumins, Caicó, Rio Grande do Norte, Brasil",
+    "tipo": "Artigo",
+    "ano": "2020",
+    "autor": "Abrahão Sanderson Nunes Fernandes da Silva; Hozana Danize Lopes de Souza; Kayann Gomes Batista",
+    "orientador": "",
+    "instituicao": "CLIO Arqueológica, v. 35, n. 3",
+    "curso": "",
+    "data": "",
+    "referencia": "SILVA, Abrahão Sanderson Nunes Fernandes da; SOUZA, Hozana Danize Lopes de; BATISTA, Kayann Gomes. Arqueologia histórica e sertaneja no Seridó Potiguar: o Sítio Culumins, Caicó, Rio Grande do Norte, Brasil. CLIO Arqueológica, Recife, v. 35, n. 3, 2020. DOI: 10.20891/clio.V35N3p234-285.",
+    "resumo": "As casas de fazenda, suas estruturas associadas e demais vestígios presentes nesses lugares, foram escolhidos como forma de desenvolver visões sobre as populações sertanejas que habitaram territórios do atual Seridó norte-riograndense, desde as últimas décadas do século XVIII até a primeira metade do século XX. A partir de pesquisas arqueológicas produziram-se dados sobre a tralha doméstica que relacionam o sítio arqueológico Culumins com outros sítios de populações sertanejas, mas ao mesmo tempo o diferencia entre esses devido ao contexto de casa sede de fazenda, abrindo espaço para hipóteses de trabalho sobre o sertão e os sertanejos no Seridó Potiguar.",
+    "doi": "10.20891/clio.V35N3p234-285",
+    "categoria": "artigos",
+    "url": "https://periodicos.ufpe.br/revistas/index.php/clioarqueologica/article/view/249640",
+    "palavrasChave": [
+      "Seridó",
+      "Casas de fazenda",
+      "Arqueologia",
+      "História",
+      "Sertão"
+    ],
+    "assuntos": [
+      "Arqueologia histórica",
+      "Ocupação colonial do Seridó"
+    ],
+    "membros": [
+      "abrahao",
+      "hozana",
+      "kayann"
+    ]
+  },
+  "tecnologia-litica-na-ribeira-do-piranhas-caracterizacao": {
+    "title": "Tecnologia lítica na ribeira do Piranhas: caracterização das indústrias líticas lascadas de seis sítios em superfície no município de Jardim de Piranhas/RN",
+    "tipo": "Dissertação",
+    "ano": "2024",
+    "autor": "Kayann Gomes Batista",
+    "orientador": "",
+    "instituicao": "Universidade Federal de Pernambuco",
+    "curso": "Mestrado em Arqueologia",
+    "data": "",
+    "referencia": "BATISTA, Kayann Gomes. Tecnologia lítica na ribeira do Piranhas: caracterização das indústrias líticas lascadas de seis sítios em superfície no município de Jardim de Piranhas/RN. 2024. Dissertação (Mestrado em Arqueologia) - Universidade Federal de Pernambuco, Recife, 2024.",
+    "resumo": "Estudo tecnológico da produção lítica lascada de seis sítios em superfície no município de Jardim de Piranhas/RN, orientado pelo conceito de cadeia operatória. Identifica seixos de quartzo e quartzito trabalhados unifacialmente e cadeias operatórias semelhantes entre os sítios.",
+    "doi": "",
+    "categoria": "academicos",
+    "url": "https://repositorio.ufpe.br/handle/123456789/56312",
+    "palavrasChave": [
+      "Arqueologia",
+      "Tecnologia lítica",
+      "Seridó, Região do (RN) - História",
+      "Indústrias sob seixos"
+    ],
+    "assuntos": [
+      "Líticos"
+    ],
+    "membros": [
+      "kayann"
+    ],
+    "resumoOrigem": "sintese"
+  },
+  "sertao-do-serido-uma-abordagem-da-ocupacao-colonial-a-p": {
+    "title": "Sertão do Seridó: uma abordagem da ocupação colonial a partir das pederneiras encontradas no sítio arqueológico Santa Clara 02, São Fernando/RN",
+    "tipo": "Trabalho em anais",
+    "ano": "2024",
+    "autor": "Pedro Augusto Formiga; Hozana Danize Lopes de Souza; Kayann Gomes Batista",
+    "orientador": "",
+    "instituicao": "VII Jornada Nacional de História dos Sertões — UFRN/CERES, Caicó",
+    "curso": "",
+    "data": "",
+    "referencia": "FORMIGA, Pedro Augusto; SOUZA, Hozana Danize Lopes de; BATISTA, Kayann Gomes. Sertão do Seridó: uma abordagem da ocupação colonial a partir das pederneiras encontradas no sítio arqueológico Santa Clara 02, São Fernando/RN. In: JORNADA NACIONAL DE HISTÓRIA DOS SERTÕES, 7.; COLÓQUIO INTERNACIONAL HISTÓRIA DOS SERTÕES E OUTROS MUNDOS, 1., 2024, Caicó. Anais [...]. Caicó: PPGHC-UFRN, 2024. ISBN 978-65-01-20988-3.",
+    "resumo": "A ocupação colonial no Seridó teve como vetor a pecuária, devido à necessidade de afastar o gado da produção canavieira do litoral. Foi um contexto fortemente marcado pelos conflitos entre luso-brasílicos e as populações indígenas, que habitavam a área do que veio a ser denominado de Ribeira do Seridó. À medida que o adentramento da iniciativa colonial foi se intensificando, os indígenas passaram a ser considerados obstáculos diante da forte resistência empreendida. Dessa maneira, o que em um primeiro momento era uma convivência de acordos e alianças resultou em grandes conflitos, o que ficou conhecido como Guerra dos Bárbaros. Levando em consideração esse contexto, tratamos do sítio arqueológico Santa Clara 02, localizado atualmente no município de São Fernando/RN, o qual corresponde a uma antiga casa de fazenda próxima ao curso do rio Piranhas, que de acordo com datações efetuadas, já era ocupada em meados do século XVIII. O sítio apresenta uma grande diversidade de materiais arqueológicos, dentre esses, destacamos as pederneiras, objetos de abordagem do presente trabalho. As pederneiras são artefatos confeccionados em rocha (geralmente sílex), em contextos históricos, eram necessárias para o funcionamento das armas de fogo, atuando como dispositivos responsáveis pela geração da faísca que incendiava a pólvora, resultando no disparo. Acreditamos que a existência destes objetos pode ser fonte de reflexão sobre o contexto de implantação e fixação das fazendas nas áreas de ribeiras. Com isso, por meio de um levantamento bibliográfico, objetivamos evidenciar e discutir hipóteses, inserindo as pederneiras no contexto de contato entre luso-brasílicos e as populações indígenas, considerando possíveis câmbios entre esses indivíduos. Nesse sentido, problematizamos a noção de sertão para além da construção dicotômica com o litoral, propondo uma perspectiva como um lugar de diferentes inter(ações).",
+    "doi": "",
+    "categoria": "anais",
+    "url": "https://doity.com.br/anais/jnhs2024/trabalho/419429",
+    "palavrasChave": [
+      "Seridó",
+      "Santa Clara 02",
+      "Pederneiras"
+    ],
+    "assuntos": [
+      "Arqueologia histórica",
+      "Ocupação colonial do Seridó",
+      "Líticos"
+    ],
+    "membros": [
+      "hozana",
+      "kayann"
+    ]
+  },
+  "arqueologia-historica-no-sertao-do-serido-uma-abordagem": {
+    "title": "Arqueologia histórica no sertão do Seridó: uma abordagem a partir do sítio arqueológico Oiticica 17",
+    "tipo": "Dissertação",
+    "ano": "2024",
+    "autor": "Hozana Danize Lopes de Souza",
+    "orientador": "",
+    "instituicao": "Universidade Federal de Pernambuco",
+    "curso": "Mestrado em Arqueologia",
+    "data": "",
+    "referencia": "SOUZA, Hozana Danize Lopes de. Arqueologia histórica no sertão do Seridó: uma abordagem a partir do sítio arqueológico Oiticica 17. 2024. Dissertação (Mestrado em Arqueologia) - Universidade Federal de Pernambuco, Recife, 2024.",
+    "resumo": "Analisa as faianças de produção inglesa do sítio Oiticica 17, em Jardim de Piranhas/RN, relacionando a cultura material a documentos de posse de terra, catálogos de louças, literatura de cordel e inventários. Conclui que esses produtos circulavam por uma rede mercantil interna com conexões com o litoral.",
+    "doi": "",
+    "categoria": "academicos",
+    "url": "https://repositorio.ufpe.br/handle/123456789/56349",
+    "palavrasChave": [
+      "Arqueologia",
+      "Oiticica",
+      "Sítio Arqueológico (RN)",
+      "Faiança",
+      "Sertão"
+    ],
+    "assuntos": [
+      "Arqueologia histórica",
+      "Louças brancas"
+    ],
+    "membros": [
+      "hozana"
+    ],
+    "resumoOrigem": "sintese"
+  },
+  "analise-das-ceramicas-utilitarias-encontradas-no-sitio-": {
+    "title": "Análise das cerâmicas utilitárias encontradas no sítio arqueológico Totoró, Currais Novos/RN",
+    "tipo": "Trabalho em anais",
+    "ano": "2022",
+    "autor": "Hozana Danize Lopes de Souza; Pedro Augusto Formiga",
+    "orientador": "",
+    "instituicao": "V Jornada Nacional de História dos Sertões — UFRN/CERES, Caicó",
+    "curso": "",
+    "data": "",
+    "referencia": "SOUZA, Hozana Danize Lopes de; FORMIGA, Pedro Augusto. Análise das cerâmicas utilitárias encontradas no sítio arqueológico Totoró, Currais Novos/RN. In: JORNADA NACIONAL DE HISTÓRIA DOS SERTÕES, 5.; COLÓQUIO REGIONAL SERTÕES, TEMPO, ESPAÇO E NATUREZA, 1., 2022, Caicó. Anais [...]. Caicó: [s. n.], 2022. ISBN 978-65-00-52387-4.",
+    "resumo": "Localizado no munícipio de Currais Novos/RN, o sítio Totoró tem sua origem datada de meados do século XVIII, a partir do contexto da instalação de fazendas de gado no Seridó colonial. As escavações arqueológicas nesse local encontraram diferentes tipos de materiais, dentre eles, 1.421 fragmentos de cerâmica utilitária. Essas peças foram analisadas a partir de uma ficha composta por atributos perceptíveis macroscopicamente. Domina nessa amostra, fragmentos de parede e do modo de produção acordelado. Ainda, ocorrem cerâmicas alisadas e fragmentos que possuem decoração variada entre escovada e incisa, o banho vermelho está presente em ambas as faces e o antiplástico é mineral na maioria dos fragmentos, mas também temos a presença de caco moído e carvão. Esta categoria de evidência se destaca quantitativamente em sítios arqueológicos no Seridó Potiguar, associada a contextos de populações sertanejas, por meio da análise percebemos que as cerâmicas não divergem de outros sítios presentes na região.",
+    "doi": "",
+    "categoria": "anais",
+    "url": "https://doity.com.br/anais/jnhs2022/trabalho/252287",
+    "palavrasChave": [
+      "Totoró",
+      "Cerâmica",
+      "Seridó",
+      "Arqueologia"
+    ],
+    "assuntos": [
+      "Arqueologia histórica",
+      "Cerâmicas"
+    ],
+    "membros": [
+      "hozana"
+    ]
+  },
+  "sitio-culumins-um-olhar-sobre-o-sertao-do-serido-seculo": {
+    "title": "Sítio Culumins: um olhar sobre o sertão do Seridó, séculos XVIII e XIX",
+    "tipo": "Livro",
+    "ano": "2022",
+    "autor": "Hozana Danize Lopes de Souza",
+    "orientador": "",
+    "instituicao": "Edições UERN",
+    "curso": "",
+    "data": "",
+    "referencia": "SOUZA, Hozana Danize Lopes de. Sítio Culumins: um olhar sobre o sertão do Seridó, séculos XVIII e XIX. Mossoró: Edições UERN, 2022. 124 p. ISBN 978-85-7621-371-0.",
+    "resumo": "Versão em livro da dissertação de mestrado da autora sobre o sítio Culumins, em Caicó/RN, relacionado à interiorização do povoamento da capitania do Rio Grande. A obra trata da cultura material e da arqueologia histórica sertaneja, com capítulos dedicados às cerâmicas utilitárias e às faianças finas do sítio.",
+    "doi": "",
+    "categoria": "livros",
+    "url": "https://museutronco.cchla.ufrn.br/wp-content/uploads/2025/05/E-book-Sitio-Culumins_-um-olhar-sobre-o-sertao-do-serido-seculos-XVIII-E-XIX-1-compactado.pdf",
+    "palavrasChave": [],
+    "assuntos": [
+      "Arqueologia histórica",
+      "Ocupação colonial do Seridó"
+    ],
+    "membros": [
+      "hozana"
+    ],
+    "resumoOrigem": "sintese"
+  }
+};
+
+function openPubDetail(key) {
+  renderPublicationDetail(key);
+}
+function closePubModal() {
+  setDialogState(document.getElementById('pubModal'), false);
+  document.removeEventListener('keydown', trapPubModal);
+  restoreDialogFocus();
+}
+function trapPubModal(e) { trapDialogFocus(e, document.getElementById('pubModal'), closePubModal); }
+document.getElementById('pubModal').addEventListener('click', function(e) { if (e.target===this) closePubModal(); });
+document.querySelectorAll('.ti').forEach(icon => icon.setAttribute('aria-hidden', 'true'));
+</script>
+<script src="assets/catalogo-teste/colecoes.js"></script>
+<script src="assets/catalogo-teste/catalogo.js"></script>
+<script src="assets/catalogo-teste/materiais.js"></script>
+<script src="assets/catalogo-teste/carrossel.js"></script>
+<script src="assets/news.js"></script>
+<script src="assets/editorial.js"></script>
+<script>document.querySelectorAll(".page[id]").forEach(p=>{if(p.id!==window.LEC_PAGE)p.remove();});</script>
+</body>
+</html>
