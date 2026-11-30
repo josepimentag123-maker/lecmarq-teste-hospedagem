@@ -627,7 +627,6 @@ footer.footer {
   .header { padding: 6px 8px; flex-wrap: nowrap; }
   .site { border-radius: 0; border-left: 0; border-right: 0; }
   .logo-block { gap: 10px; flex: 1; min-width: 0; }
-  .logo-img { height: 40px; width: auto; }
   .institution-lockup { padding-left: 10px; }
   .institution-acronym { font-size: 23px; }
   .institution-details { display: none; }
@@ -779,7 +778,6 @@ body { font-size: 15px; }
 }
 
 @media (max-width: 640px) {
-  .logo-img { height: 40px; }
   .footer-id-line { font-size: clamp(11px, 3.45vw, 13px); }
   .nav-link { font-size: 13px; padding: 14px 18px; }
   .hero { min-height: 290px; }
@@ -802,8 +800,16 @@ body { font-size: 15px; }
 }
 
 @media (max-width: 360px) {
-  .logo-img { height: 32px; }
   .h-icon { width: 44px; height: 44px; }
+}
+
+/* Celular: o logo completo, com o nome do laboratório por extenso, ocupa uma linha; os botões ficam abaixo. */
+@media (max-width: 640px) {
+  .header { flex-wrap: wrap; row-gap: 4px; }
+  .logo-block { flex: 1 0 100%; justify-content: center; }
+  .logo-block picture { flex: 0 1 420px; min-width: 0; }
+  .logo-img { width: 100%; height: auto; }
+  .header-right { margin-left: auto; }
 }
 
 /* Fase 1 de publicação: links reais no menu, projetos no Início e materiais em preparação */
@@ -872,7 +878,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 <!-- ═══ HEADER ═══ -->
 <header class="header" role="banner">
   <a class="logo-block" href="index.html" onclick="go('home',navFor('home'));return false;" aria-label="Ir para o início, página inicial do LECMARQ">
-    <picture><source media="(max-width: 640px)" srcset="assets/logo-curto.webp" type="image/webp" width="1025" height="216"><source srcset="assets/logo-lecmarq.webp" type="image/webp"><img src="logo.png" alt="LECMARQ - Laboratório de Estudos em Cultura Material e Arqueologia" class="logo-img" width="1059" height="227" decoding="async"></picture>
+    <picture><source srcset="assets/logo-lecmarq.webp" type="image/webp"><img src="logo.png" alt="LECMARQ - Laboratório de Estudos em Cultura Material e Arqueologia" class="logo-img" width="1059" height="227" decoding="async"></picture>
     <div class="institution-lockup">
       <span class="institution-acronym">UFRN</span>
       <span class="institution-details">
