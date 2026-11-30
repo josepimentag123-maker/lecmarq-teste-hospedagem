@@ -803,6 +803,7 @@ body { font-size: 15px; }
 
 /* Telas móveis: Menu e Instagram com nome, num bloco terracota. */
 @media (max-width: 860px) {
+  .institution-details { display: none; } /* não cabe ao lado do bloco; o nome completo segue no rodapé */
   .header-right { gap: 0; padding: 0 6px; background: var(--terra); border-radius: 3px; flex-shrink: 0; }
   .h-icon, .menu-toggle { width: auto; height: 44px; min-width: 44px; padding: 0 10px; gap: 8px; background: transparent; color: #fff; font: 600 12px var(--font-body); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
   .menu-toggle::after { content: "Menu"; }
