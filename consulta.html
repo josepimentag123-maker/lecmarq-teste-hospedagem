@@ -631,8 +631,6 @@ footer.footer {
   .institution-acronym { font-size: 23px; }
   .institution-details { display: none; }
   .header-right { gap: 3px; flex-shrink: 0; }
-  .h-icon { width: 24px; height: 24px; }
-  .menu-toggle { width: 26px; height: 26px; }
 
   .menu-toggle { display: flex; }
   nav.nav { display: none; flex-direction: column; }
@@ -803,13 +801,22 @@ body { font-size: 15px; }
   .h-icon { width: 44px; height: 44px; }
 }
 
-/* Celular: o logo completo, com o nome do laboratório por extenso, ocupa uma linha; os botões ficam abaixo. */
-@media (max-width: 640px) {
-  .header { flex-wrap: wrap; row-gap: 4px; }
-  .logo-block { flex: 1 0 100%; justify-content: center; }
-  .logo-block picture { flex: 0 1 420px; min-width: 0; }
+/* Telas móveis: Menu e Instagram com nome, num bloco terracota. */
+@media (max-width: 860px) {
+  .header-right { gap: 0; padding: 0 6px; background: var(--terra); border-radius: 3px; flex-shrink: 0; }
+  .h-icon, .menu-toggle { width: auto; height: 44px; min-width: 44px; padding: 0 10px; gap: 8px; background: transparent; color: #fff; font: 600 12px var(--font-body); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
+  .menu-toggle::after { content: "Menu"; }
+  .h-icon::after { content: "Instagram"; }
+  .h-icon:focus-visible, .menu-toggle:focus-visible { outline: 2px solid #fff; outline-offset: -4px; }
+}
+/* Em pé: logo completo centrado; o bloco vira uma barra de ponta a ponta. Deitado, tudo fica numa linha para poupar altura. */
+@media (max-width: 640px), (max-width: 860px) and (orientation: portrait) {
+  .header { flex-direction: column; align-items: stretch; gap: 0; padding: 0; border-bottom: 0; }
+  .logo-block { flex: none; justify-content: center; padding: 10px 20px; }
+  .logo-block picture { flex: 0 1 320px; min-width: 0; }
   .logo-img { width: 100%; height: auto; }
-  .header-right { margin-left: auto; }
+  .institution-lockup { display: none; }
+  .header-right { justify-content: space-between; border-radius: 0; border-bottom: 2px solid var(--terra-border); }
 }
 
 /* Fase 1 de publicação: links reais no menu, projetos no Início e materiais em preparação */
@@ -888,12 +895,12 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
     </div>
   </a>
   <div class="header-right">
-    <div class="header-icons">
-      <a class="h-icon" href="https://www.instagram.com/lecmarq_ufrn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do LECMARQ (abre em nova aba)"><i class="ti ti-brand-instagram" style="font-size:13px;color:#fff;" aria-hidden="true"></i></a>
-    </div>
     <button class="menu-toggle" id="menuBtn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="navMenu">
       <i class="ti ti-menu-2" style="font-size:16px;"></i>
     </button>
+    <div class="header-icons">
+      <a class="h-icon" href="https://www.instagram.com/lecmarq_ufrn/" target="_blank" rel="noopener noreferrer" aria-label="Instagram do LECMARQ (abre em nova aba)"><i class="ti ti-brand-instagram" style="font-size:13px;color:#fff;" aria-hidden="true"></i></a>
+    </div>
   </div>
 </header>
 
