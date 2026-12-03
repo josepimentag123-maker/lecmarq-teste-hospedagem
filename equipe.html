@@ -60,11 +60,6 @@ html { scrollbar-color: var(--azul-borda) var(--gray-bg); }
   overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
 }
 
-:where(a, button, input, select, textarea, [role="button"]):focus-visible {
-  outline: 3px solid #0095DB;
-  outline-offset: 3px;
-}
-
 /* ── SKIP LINK ── */
 .skip-link {
   position: absolute; top: -40px; left: 0;
@@ -124,7 +119,7 @@ html { scrollbar-color: var(--azul-borda) var(--gray-bg); }
   line-height: 1.1; white-space: nowrap;
 }
 .institution-unit {
-  color: var(--azul); font-size: 11px; font-weight: 600;
+  color: var(--gray-dark); font-size: 11px; font-weight: 600;
   line-height: 1.1; letter-spacing: .035em; white-space: nowrap;
 }
 .header-right { display: flex; align-items: center; gap: 6px; }
@@ -185,7 +180,7 @@ nav.nav::-webkit-scrollbar { display: none; }
   line-height: 1.12; margin-bottom: 10px;
   letter-spacing: -.02em; text-wrap: balance;
 }
-.hero-title em { color: #A8DDF5; font-style: italic; }
+.hero-title em { color: #fff; font-style: italic; }
 .hero-sub { color: rgba(255,255,255,.84); font-size: 11px; line-height: 1.65; }
 .hero-ctas { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
 .btn-hero {
@@ -229,7 +224,7 @@ nav.nav::-webkit-scrollbar { display: none; }
    TIPOGRAFIA UTILITÁRIA
 ════════════════════════════════════════ */
 .sec-title {
-  font-size: 10px; font-weight: 700; color: var(--azul);
+  font-size: 10px; font-weight: 700; color: var(--gray-dark);
   text-transform: uppercase; letter-spacing: .1em;
   padding-bottom: 7px; border-bottom: 2px solid var(--azul);
   margin-bottom: 14px; display: inline-block;
@@ -251,7 +246,7 @@ nav.nav::-webkit-scrollbar { display: none; }
   position: relative; flex-shrink: 0;
 }
 .card-img .img-ph { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
-.card-label { font-size: 9px; font-weight: 700; color: var(--azul); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 4px; flex-shrink: 0; }
+.card-label { font-size: 9px; font-weight: 700; color: var(--gray-dark); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 4px; flex-shrink: 0; }
 .card-title { font-family: var(--font-display); font-size: 15px; font-weight: 500; color: var(--gray-dark); line-height: 1.35; margin-bottom: 5px; flex-shrink: 0; }
 .card-desc { font-size: 12px; color: var(--gray-mid); line-height: 1.65; margin-bottom: 12px; flex-grow: 1; }
 .read-more { font-size: 10px; color: var(--azul); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; cursor: pointer; text-decoration: none; transition: color .15s; margin-top: auto; display: inline-block; flex-shrink: 0; }
@@ -283,7 +278,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .eixos-inner { display: grid; grid-template-columns: auto 1fr 1fr; gap: 32px; align-items: center; }
 .eixos-label {
   font-size: 9px; font-weight: 700; text-transform: uppercase;
-  letter-spacing: .14em; color: #A8DDF5;
+  letter-spacing: .14em; color: #fff;
   writing-mode: vertical-rl; transform: rotate(180deg);
 }
 .eixo-box {
@@ -309,7 +304,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 }
 .sobre-block:last-child { margin-bottom: 0; }
 .sobre-head {
-  font-size: 10px; font-weight: 700; color: var(--azul);
+  font-size: 10px; font-weight: 700; color: var(--gray-dark);
   text-transform: uppercase; letter-spacing: .08em;
   margin-bottom: 10px; padding-bottom: 7px;
   border-bottom: 1px solid var(--gray-light);
@@ -318,7 +313,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .sobre-text { font-size: 13px; color: var(--gray-mid); line-height: 1.8; }
 .inst-badge {
   display: inline-block; font-size: 11px; font-weight: 600;
-  background: var(--azul-palido); color: var(--azul);
+  background: var(--azul-palido); color: var(--gray-dark);
   padding: 4px 11px; border-radius: 2px; margin: 3px;
   border: 1px solid var(--azul-borda);
 }
@@ -328,7 +323,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 }
 .sidebar-block:last-child { margin-bottom: 0; }
 .sidebar-block-title {
-  font-size: 10px; font-weight: 700; color: var(--azul);
+  font-size: 10px; font-weight: 700; color: var(--gray-dark);
   text-transform: uppercase; letter-spacing: .08em;
   margin-bottom: 10px; padding-bottom: 7px;
   border-bottom: 1px solid var(--gray-light);
@@ -435,7 +430,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .modal-links { display: flex; gap: 6px; flex-wrap: wrap; }
 .modal-link { font-size: 10px; font-weight: 600; padding: 4px 10px; border-radius: 2px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
 .modal-divider { height: 1px; background: var(--gray-light); margin: 14px 0; }
-.modal-proj-title { font-size: 10px; font-weight: 700; color: var(--azul); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 8px; }
+.modal-proj-title { font-size: 10px; font-weight: 700; color: var(--gray-dark); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 8px; }
 .modal-proj-item { font-size: 12px; color: var(--gray-mid); padding: 5px 0; border-bottom: 1px solid var(--gray-bg); line-height: 1.5; }
 .modal-proj-item:last-child { border-bottom: none; }
 
@@ -492,24 +487,24 @@ nav.nav::-webkit-scrollbar { display: none; }
 .pub-row.tcc  { border-left-color: #6B4C9A; }
 .pub-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 7px; }
 .pub-type-badge { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: 3px 8px; border-radius: 2px; }
-.pt-art  { background: var(--azul-palido); color: var(--azul); border: 1px solid var(--azul-borda); }
+.pt-art  { background: var(--azul-palido); color: var(--gray-dark); border: 1px solid var(--azul-borda); }
 .pt-rel  { background: var(--teal-light); color: var(--teal); border: 1px solid #8BCAB7; }
 .pt-tese { background: var(--gray-bg); color: var(--gray-mid); border: 1px solid var(--gray-light); }
-.pt-cap  { background: var(--blue-light); color: var(--blue); border: 1px solid #85B7EB; }
+.pt-cap  { background: var(--blue-light); color: var(--gray-dark); border: 1px solid #85B7EB; }
 .pt-tcc { background: #E8E0F0; color: #6B4C9A; border: 1px solid #B8A8D8; }
 .pub-year { font-size: 11px; color: var(--gray-muted); }
 .pub-title { font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--gray-dark); line-height: 1.35; margin-bottom: 6px; }
 .pub-meta { font-size: 11px; color: var(--gray-muted); }
-.pub-meta .journal { color: var(--azul-medio); }
+.pub-meta .journal { color: var(--gray-dark); }
 .pub-meta .doi { color: var(--blue); cursor: pointer; text-decoration: none; }
 .pub-detail-btn { margin-top: 12px; padding: 8px 0; border: 0; background: transparent; font-family: var(--font-body); }
 
 .pub-sidebar-block { background: #fff; border: 1px solid var(--gray-light); border-radius: 3px; padding: 16px; margin-bottom: 12px; }
 .pub-sidebar-block:last-child { margin-bottom: 0; }
-.pub-sidebar-title { font-size: 10px; font-weight: 700; color: var(--azul); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); }
+.pub-sidebar-title { font-size: 10px; font-weight: 700; color: var(--gray-dark); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); }
 .pub-stat { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--gray-bg); font-size: 12px; color: var(--gray-mid); }
 .pub-stat:last-child { border-bottom: none; }
-.pub-stat strong { font-family: var(--font-display); font-size: 20px; color: var(--azul); }
+.pub-stat strong { font-family: var(--font-display); font-size: 20px; color: var(--gray-dark); }
 
 /* ════════════════════════════════════════
    CONTATO
@@ -520,7 +515,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .contact-meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
 .contact-meta-grid.single { grid-template-columns: 1fr; }
 .contato-block { background: #fff; border: 1px solid var(--gray-light); border-radius: 3px; padding: 18px 20px; }
-.contato-block-title { font-size: 10px; font-weight: 700; color: var(--azul); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); display: flex; align-items: center; gap: 6px; }
+.contato-block-title { font-size: 10px; font-weight: 700; color: var(--gray-dark); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); display: flex; align-items: center; gap: 6px; }
 .contato-text { font-size: 13px; color: var(--gray-mid); line-height: 1.8; }
 .contato-text a { color: var(--blue); text-decoration: none; }
 .contact-map {
@@ -593,20 +588,20 @@ footer.footer {
 .footer-brand, .footer-section { min-width: 0; }
 .footer-logo { font-family: var(--font-display); font-size: 22px; font-weight: 600; color: #fff; margin-bottom: 10px; }
 .footer-identification { display: flex; flex-direction: column; gap: 3px; margin-bottom: 16px; }
-.footer-id-line { margin: 0; color: rgba(255,255,255,.84); font-size: 13px; line-height: 1.45; letter-spacing: -.01em; white-space: nowrap; }
+.footer-id-line { margin: 0; color: #fff; font-size: 13px; line-height: 1.45; letter-spacing: -.01em; white-space: nowrap; }
 .footer-soc { display: flex; gap: 5px; }
 .footer-soc-btn { width: 28px; height: 28px; background: rgba(255,255,255,.12); border-radius: 2px; display: flex; align-items: center; justify-content: center; border: none; color: #fff; cursor: pointer; transition: background .15s; }
 .footer-soc-btn:hover { background: rgba(255,255,255,.22); }
-.footer-col-title { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #A8DDF5; margin-bottom: 12px; }
+.footer-col-title { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #fff; margin-bottom: 12px; }
 .footer-list { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
-.footer-link, .footer-meta { display: inline-flex; align-items: center; width: fit-content; min-height: 32px; padding: 4px 0; border: 0; background: transparent; font: inherit; font-size: 13px; line-height: 1.35; color: rgba(255,255,255,.84); margin: 0; text-decoration: none; text-align: left; }
+.footer-link, .footer-meta { display: inline-flex; align-items: center; width: fit-content; min-height: 32px; padding: 4px 0; border: 0; background: transparent; font: inherit; font-size: 13px; line-height: 1.35; color: #fff; margin: 0; text-decoration: none; text-align: left; }
 .footer-link { cursor: pointer; transition: color .15s; }
 .footer-link:hover { color: #fff; }
 .footer-bottom {
   padding: 14px 24px; display: flex; gap: 16px;
   justify-content: space-between; align-items: center;
 }
-.footer-copy { font-size: 10px; color: rgba(255,255,255,.76); }
+.footer-copy { font-size: 10px; color: #fff; }
 
 /* ════════════════════════════════════════
    RESPONSIVE
@@ -695,10 +690,10 @@ footer.footer {
 /* Modal publicação */
 .pub-meta-row { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; max-width:100%; }
 .pub-meta-tag { font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; padding:3px 8px; border-radius:2px; background:var(--gray-bg); color:var(--gray-mid); border:1px solid var(--gray-light); white-space:nowrap; max-width:100%; overflow:hidden; text-overflow:ellipsis; }
-.pub-meta-tag.ano { background:var(--azul-palido); color:var(--azul); border-color:var(--azul-borda); }
+.pub-meta-tag.ano { background:var(--azul-palido); color:var(--gray-dark); border-color:var(--azul-borda); }
 .pub-meta-tag.tipo { background:var(--teal-light); color:var(--teal); border-color:#8BCAB7; }
 .pub-resumo { font-size:13px; color:var(--gray-mid); line-height:1.85; margin:14px 0; text-align:left; }
-.pub-resumo-label { font-size:10px; font-weight:700; color:var(--azul); text-transform:uppercase; letter-spacing:.08em; margin-bottom:6px; }
+.pub-resumo-label { font-size:10px; font-weight:700; color: var(--gray-dark); text-transform:uppercase; letter-spacing:.08em; margin-bottom:6px; }
 .pub-citation { font-size:13px; color:var(--gray-mid); line-height:1.65; margin:0 0 14px; }
 .pub-link-row { margin-top:12px; }
 .pub-link-row a { font-size:11px; font-weight:600; color:var(--blue); text-decoration:none; display:inline-flex; align-items:center; gap:5px; }
@@ -1175,13 +1170,13 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
         <img class="avatar avatar-photo photo-maria-clara" src="assets/researchers/maria-clara.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
         <h3 class="team-name">Maria Clara Freitas Rodrigues</h3>
         <p class="team-role">Mestranda em Arqueologia na UFPE e licenciada em História pela UFRN/CERES. Pesquisa arqueologia histórica.</p>
-        <span class="team-badge" style="background:var(--blue-light);color:var(--blue);border:1px solid #85B7EB;">Mestranda PPGARQ/UFPE</span>
+        <span class="team-badge" style="background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);">Mestranda PPGARQ/UFPE</span>
       </article>
       <article data-member="juscelino" class="team-card" onclick="openBio('juscelino')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('juscelino'))" role="button" aria-label="Ver biografia de Juscelino Cardoso de Araújo Aguiar">
         <img class="avatar avatar-photo photo-juscelino" src="assets/researchers/juscelino.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
         <h3 class="team-name">Juscelino Cardoso de Araújo Aguiar</h3>
         <p class="team-role">Mestrando em Arqueologia na UFPE e licenciado em História pela UFRN/CERES. Pesquisa arqueologia histórica.</p>
-        <span class="team-badge" style="background:var(--azul-palido);color:var(--azul);border:1px solid var(--azul-borda);">Mestrando PPGARQ/UFPE (CAPES)</span>
+        <span class="team-badge" style="background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);">Mestrando PPGARQ/UFPE (CAPES)</span>
       </article>
       <article class="team-card" data-member="carlos" role="button" tabindex="0" aria-label="Ver biografia de Prof. Dr. Carlos Eduardo da Costa Campos" onclick="openBio('carlos')" onkeydown="handleActivation(event,()=>openBio('carlos'))"><img class="avatar avatar-photo" src="assets/researchers/carlos.webp" alt="" width="42" height="42" loading="lazy" decoding="async" style="object-position:50% 35%;"><h3 class="team-name">Prof. Dr. Carlos Eduardo da Costa Campos</h3><p class="team-role">Professor adjunto de Arqueologia e História Antiga da UFMS e coordenador do ATRIVM/UFMS. Colaborador externo do LECMARQ.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">UFMS / ATRIVM</span></article>
       <article class="team-card" style="cursor:default;">
@@ -1222,19 +1217,19 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
     <h2 class="sec-title">Linhas de Pesquisa</h2>
     <div class="three-col" style="padding:0 0 24px;">
       <section style="background:var(--teal-light);border:1px solid var(--teal);border-radius:3px;padding:16px;">
-        <div style="font-size:11px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 1</div>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:#085041;margin-bottom:8px;">Arqueologia e Territórios</h3>
-        <p style="font-size:15px;color:#2A6B58;line-height:1.75;">Esta linha visa englobar as pesquisas e os projetos que discutam a cultura material identificada e/ou encontrada em sítios arqueológicos, a partir da sua capacidade de se inferir ou se compreender territórios, em especial quanto ao entendimento de fazeres culturais e diferentes sociabilidades.</p>
+        <div style="font-size:11px;font-weight:700;color:var(--gray-dark);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 1</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:var(--gray-dark);margin-bottom:8px;">Arqueologia e Territórios</h3>
+        <p style="font-size:15px;color:var(--gray-dark);line-height:1.75;">Esta linha visa englobar as pesquisas e os projetos que discutam a cultura material identificada e/ou encontrada em sítios arqueológicos, a partir da sua capacidade de se inferir ou se compreender territórios, em especial quanto ao entendimento de fazeres culturais e diferentes sociabilidades.</p>
       </section>
       <section style="background:var(--blue-light);border:1px solid #85B7EB;border-radius:3px;padding:16px;">
-        <div style="font-size:11px;font-weight:700;color:var(--blue);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 2</div>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:#0C447C;margin-bottom:8px;">Arqueologia do Mediterrâneo Antigo</h3>
-        <p style="font-size:15px;color:#185FA5;line-height:1.75;">Esta linha de pesquisa sediará investigações dedicadas ao estudo histórico-arqueológico de culturas situadas no Mediterrâneo no decurso da Antiguidade, de forma particular entre as Idades do Bronze e do Ferro, e as suas conexões com outros sistemas regionais.</p>
+        <div style="font-size:11px;font-weight:700;color:var(--gray-dark);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 2</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:var(--gray-dark);margin-bottom:8px;">Arqueologia do Mediterrâneo Antigo</h3>
+        <p style="font-size:15px;color:var(--gray-dark);line-height:1.75;">Esta linha de pesquisa sediará investigações dedicadas ao estudo histórico-arqueológico de culturas situadas no Mediterrâneo no decurso da Antiguidade, de forma particular entre as Idades do Bronze e do Ferro, e as suas conexões com outros sistemas regionais.</p>
       </section>
       <section style="background:#F1ECF7;border:1px solid #B8A8D8;border-radius:3px;padding:16px;">
-        <div style="font-size:11px;font-weight:700;color:#6B4C9A;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 3</div>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:#4A3470;margin-bottom:8px;">Territórios e Patrimônios</h3>
-        <p style="font-size:15px;color:#6B4C9A;line-height:1.75;">Busca abrigar as abordagens ligadas tanto a constituição da cultura material como referência no campo do Patrimônio, como no caso do colecionismo ou musealização dos bens culturais, como também das investigações atinentes às ações de educação patrimonial, comunicação científica, conservação e preservação.</p>
+        <div style="font-size:11px;font-weight:700;color:var(--gray-dark);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 3</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:var(--gray-dark);margin-bottom:8px;">Territórios e Patrimônios</h3>
+        <p style="font-size:15px;color:var(--gray-dark);line-height:1.75;">Busca abrigar as abordagens ligadas tanto a constituição da cultura material como referência no campo do Patrimônio, como no caso do colecionismo ou musealização dos bens culturais, como também das investigações atinentes às ações de educação patrimonial, comunicação científica, conservação e preservação.</p>
       </section>
     </div>
 
@@ -1574,12 +1569,12 @@ const bios = {
       "Concentra sua pesquisa em Arqueologia Histórica, com ênfase em Epigrafia Latina, Arqueologia do Mediterrâneo Antigo Ocidental, Usos do Passado Greco-romano na cultura contemporânea e Didática da História Antiga.",
       "Coordenadora do Laboratório de Estudos do Mediterrâneo Antigo (LEMA/UFRN) e Vice-Coordenadora do E.Human@s: Laboratório de Humanidades Digitais e Ensino de História (UFRN). Integra grupos de pesquisa como Arqueoterp, História dos Sertões e ANTIQVA (UFRN), além de colaborar com os laboratórios ATRIVM (UFMS) e MITHRA (UFSC)."
     ],
-    "color": "background:var(--azul-palido);color:var(--azul);",
+    "color": "background:var(--azul-palido);color:var(--gray-dark);",
     "links": [
       {
         "text": "Lattes",
         "href": "http://lattes.cnpq.br/1337420835014603",
-        "style": "background:var(--azul-palido);color:var(--azul);border:1px solid var(--azul-borda);"
+        "style": "background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);"
       },
       {
         "text": "ORCID",
@@ -1634,7 +1629,7 @@ const bios = {
       "Atuou como bolsista no Laboratório de Arqueologia do Seridó (LAS-UFRN), coordenado pelo Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva.",
       "Tem interesse na área da Arqueologia, bem como nas temáticas de Cultura Material, Conservação e restauração de materialidades históricas, Brasil colonial e História da Arte."
     ],
-    "color": "background:var(--blue-light);color:var(--blue);",
+    "color": "background:var(--azul-palido);color:var(--gray-dark);",
     "links": [
       {
         "text": "Lattes",
@@ -1654,12 +1649,12 @@ const bios = {
       "Atuou como bolsista e atualmente é voluntário vinculado ao Laboratório de Arqueologia do Seridó (LAS-UFRN), sob orientação do Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva. Bolsista no Museu do Seridó (MDS-UFRN).",
       "Interesses: Arqueologia Histórica, Arqueologia Pré-Histórica, Gestão de bens arqueológicos e Georreferenciamento de sítios arqueológicos."
     ],
-    "color": "background:var(--azul-palido);color:var(--azul);",
+    "color": "background:var(--azul-palido);color:var(--gray-dark);",
     "links": [
       {
         "text": "Lattes",
         "href": "http://lattes.cnpq.br/0669679557911946",
-        "style": "background:var(--azul-palido);color:var(--azul);border:1px solid var(--azul-borda);"
+        "style": "background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);"
       }
     ],
     "projs": [
@@ -1679,7 +1674,7 @@ const bios = {
       {
         "text": "Lattes",
         "href": "http://lattes.cnpq.br/1765694610852325",
-        "style": "background:var(--azul-palido);color:var(--azul);border:1px solid var(--azul-borda);"
+        "style": "background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);"
       },
       {
         "text": "ORCID",

@@ -31,7 +31,7 @@
 .nc-slide.is-active .hero-content { animation: ncRise .5s ease both; }
 @keyframes ncRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
-.nc-kicker { margin: 0 0 10px; color: #A8DDF5; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.nc-kicker { margin: 0 0 10px; color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .nc-slide .hero-title { margin-bottom: 12px; font-size: clamp(27px, 3.4vw, 38px); }
 .nc-slide .hero-sub { max-width: 56ch; color: rgba(255,255,255,.94); font-size: clamp(15px, 1.4vw, 17px); line-height: 1.6; }
 .nc-date { display: block; margin-top: 10px; color: rgba(255,255,255,.88); font-size: 14px; }

@@ -11,7 +11,7 @@
 .news-breadcrumb a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; flex-shrink: 0; }
 .news-breadcrumb [aria-current] { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .news-article-header { display: block; margin-bottom: 28px; padding: 0; border: 0; }
-.news-article-kicker { color: var(--azul); font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 12px; }
+.news-article-kicker { color: var(--gray-dark); font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; margin-bottom: 12px; }
 .news-article-title { margin: 0; color: var(--gray-dark); font: 500 clamp(34px, 4vw, 48px)/1.08 var(--font-display); letter-spacing: -.02em; overflow-wrap: break-word; text-wrap: balance; }
 .news-article-summary { margin-top: 20px; color: var(--gray-mid); font: 400 19px/1.5 var(--font-body); }
 .news-meta { display: flex; flex-wrap: wrap; gap: 8px 0; margin-top: 24px; padding-block: 16px; border-block: 1px solid var(--gray-light); color: var(--gray-mid); font: 400 14px/1.5 var(--font-body); }
@@ -21,7 +21,7 @@
 .news-article-body { max-width: 68ch; margin: 0; color: var(--gray-dark); font: 400 19px/1.7 'Source Serif 4', Georgia, serif; text-align: left; hyphens: none; overflow-wrap: break-word; }
 .news-article-body p { margin: 0 0 1.1em; }
 .news-article-body strong { color: inherit; font-weight: 600; }
-.news-article-body :is(h2,h3), .news-section-title { margin: 32px 0 16px; color: var(--azul); font: 500 28px/1.2 var(--font-display); overflow-wrap: break-word; }
+.news-article-body :is(h2,h3), .news-section-title { margin: 32px 0 16px; color: var(--gray-dark); font: 500 28px/1.2 var(--font-display); overflow-wrap: break-word; }
 .news-article-body h3 { font-size: 24px; }
 .news-article-body :is(h2,h3)::after, .news-section-title::after { content: ''; display: block; width: 40px; height: 2px; margin-top: 12px; background: var(--azul); }
 .news-layout a { color: var(--azul); text-underline-offset: 4px; }
@@ -29,7 +29,7 @@
 .news-layout :is(a,button):focus-visible, .news-lightbox button:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; }
 .news-article-body :is(ul,ol) { list-style: none; margin: 0 0 1.1em; padding-left: 24px; }
 .news-article-body li { margin-bottom: 8px; }
-.news-article-body li::before { content: '—'; display: inline-block; width: 20px; margin-left: -20px; color: var(--azul); }
+.news-article-body li::before { content: '—'; display: inline-block; width: 20px; margin-left: -20px; color: var(--gray-mid); }
 .news-article-body blockquote { margin: 24px 0; padding: 8px 0 8px 20px; border-left: 4px solid var(--azul); font-style: italic; }
 .news-article-body figure { margin: 28px 0; }
 .news-article-body img { display: block; max-width: 100%; height: auto; margin-inline: auto; }
