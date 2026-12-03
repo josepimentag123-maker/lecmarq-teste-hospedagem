@@ -1,6 +1,6 @@
 /* Carrossel do Início (página inicial). Reaproveita os tokens do site e as classes .hero-*.
    Todos os slides ocupam a mesma célula da grade: a altura é a do maior slide, sem salto de layout. */
-.hero.news-carousel { position: relative; display: block; height: auto; min-height: 0; overflow: hidden; background: var(--terra); }
+.hero.news-carousel { position: relative; display: block; height: auto; min-height: 0; overflow: hidden; background: var(--azul); }
 .nc-track { display: grid; }
 .nc-slide {
   grid-area: 1 / 1; display: flex; align-items: flex-end; min-width: 0;
@@ -10,28 +10,28 @@
   touch-action: pan-y;
 }
 .nc-slide.is-active { visibility: visible; opacity: 1; transition-delay: 0s; }
-.nc-slide--terra { background: linear-gradient(125deg, #2A0E05 0%, var(--terra) 58%, #A04520 100%); }
+.nc-slide--azul { background: linear-gradient(125deg, #0A1F4D 0%, var(--azul) 58%, #0077B8 100%); }
 /* Slide com foto: a imagem cobre o fundo e o degradê mantém o contraste do texto. */
 .nc-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: var(--foco, 70% 82%); }
 .nc-slide--foto { position: relative; overflow: hidden; }
-.nc-slide--foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(42,14,5,.94) 0%, rgba(42,14,5,.84) 40%, rgba(42,14,5,.30) 70%, rgba(42,14,5,.10) 100%); }
+.nc-slide--foto::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,31,77,.94) 0%, rgba(10,31,77,.84) 40%, rgba(10,31,77,.30) 70%, rgba(10,31,77,.10) 100%); }
 .nc-slide--foto .hero-content { position: relative; z-index: 1; }
 /* Em telas largas, a foto ocupa o lado direito: numa faixa baixa, uma foto em pé ficaria muito cortada. */
 @media (min-width: 641px) { .nc-foto--lado { left: 45%; width: 55%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%); mask-image: linear-gradient(90deg, transparent, #000 30%); } }
 /* No celular a foto é translúcida como no computador: clara no alto, esmaecendo atrás do texto. */
 @media (max-width: 640px) {
   .nc-slide--foto .nc-foto { bottom: auto; height: clamp(220px, 69vw, 320px); object-position: var(--foco-cel, var(--foco, 70% 82%)); -webkit-mask-image: linear-gradient(180deg, #000 50%, transparent); mask-image: linear-gradient(180deg, #000 50%, transparent); }
-  .nc-slide--foto::after { background: linear-gradient(180deg, rgba(42,14,5,.06) 0, rgba(42,14,5,.18) 95px, rgba(42,14,5,.74) 160px, rgba(42,14,5,.80) 100%); }
+  .nc-slide--foto::after { background: linear-gradient(180deg, rgba(10,31,77,.06) 0, rgba(10,31,77,.18) 95px, rgba(10,31,77,.74) 160px, rgba(10,31,77,.80) 100%); }
   .nc-slide.nc-slide--foto .hero-content { padding-top: 150px; }
 }
 .nc-slide--teal  { background: linear-gradient(125deg, #0E2A22 0%, #1F5646 55%, #26604F 100%); }
-.nc-slide--dark  { background: linear-gradient(125deg, #1C1A18 0%, #3B1D12 58%, #6B2D1A 100%); }
+.nc-slide--dark  { background: linear-gradient(125deg, #1C1A18 0%, #0F2A63 58%, #164194 100%); }
 
 .nc-slide .hero-content { width: 100%; max-width: 640px; padding: 40px 24px 88px; }
 .nc-slide.is-active .hero-content { animation: ncRise .5s ease both; }
 @keyframes ncRise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
-.nc-kicker { margin: 0 0 10px; color: #F0C7AF; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.nc-kicker { margin: 0 0 10px; color: #A8DDF5; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .nc-slide .hero-title { margin-bottom: 12px; font-size: clamp(27px, 3.4vw, 38px); }
 .nc-slide .hero-sub { max-width: 56ch; color: rgba(255,255,255,.94); font-size: clamp(15px, 1.4vw, 17px); line-height: 1.6; }
 .nc-date { display: block; margin-top: 10px; color: rgba(255,255,255,.88); font-size: 14px; }

@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="description" content="Materiais de consulta do LECMARQ.">
-<meta name="theme-color" content="#6B2D1A">
+<meta name="theme-color" content="#164194">
 <meta name="color-scheme" content="light">
 <meta name="robots" content="index, follow">
 <meta property="og:locale" content="pt_BR">
@@ -20,11 +20,11 @@
 <link rel="stylesheet" href="assets/fonts/fontes.css">
 <style>
 :root {
-  --terra:        #6B2D1A;
-  --terra-mid:    #8B3A20;
-  --terra-light:  #C4703A;
-  --terra-pale:   #F5EDE6;
-  --terra-border: #D4956A;
+  --azul:        #164194;
+  --azul-medio:    #1F55B8;
+  --azul-destaque:  #0072B0;
+  --azul-palido:   #EAF1FA;
+  --azul-borda: #8DB4E2;
   --off-white:    #FAF6F2;
   --gray-dark:    #1C1A18;
   --gray-mid:     #5C5754;
@@ -52,8 +52,8 @@ body {
   padding-right: env(safe-area-inset-right);
 }
 
-::selection { background: var(--terra-border); color: var(--gray-dark); }
-html { scrollbar-color: var(--terra-border) var(--gray-bg); }
+::selection { background: var(--azul-borda); color: var(--gray-dark); }
+html { scrollbar-color: var(--azul-borda) var(--gray-bg); }
 
 .sr-only {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
@@ -61,14 +61,14 @@ html { scrollbar-color: var(--terra-border) var(--gray-bg); }
 }
 
 :where(a, button, input, select, textarea, [role="button"]):focus-visible {
-  outline: 3px solid #E2A16F;
+  outline: 3px solid #0095DB;
   outline-offset: 3px;
 }
 
 /* ── SKIP LINK ── */
 .skip-link {
   position: absolute; top: -40px; left: 0;
-  background: var(--terra); color: #fff;
+  background: var(--azul); color: #fff;
   padding: 8px 16px; z-index: 100;
   font-size: 12px; text-decoration: none;
   border-radius: 0 0 4px 0;
@@ -108,11 +108,11 @@ html { scrollbar-color: var(--terra-border) var(--gray-bg); }
   display: block;
 }
 .institution-lockup {
-  min-width: 0; padding-left: 14px; border-left: 1px solid var(--terra-border);
+  min-width: 0; padding-left: 14px; border-left: 1px solid var(--azul-borda);
   display: flex; align-items: center; gap: 12px; line-height: 1.15;
 }
 .institution-acronym {
-  flex-shrink: 0; color: var(--terra); font-family: var(--font-display);
+  flex-shrink: 0; color: var(--azul); font-family: var(--font-display);
   font-size: 27px; font-weight: 600; letter-spacing: -.02em;
 }
 .institution-details {
@@ -124,20 +124,20 @@ html { scrollbar-color: var(--terra-border) var(--gray-bg); }
   line-height: 1.1; white-space: nowrap;
 }
 .institution-unit {
-  color: var(--terra); font-size: 11px; font-weight: 600;
+  color: var(--azul); font-size: 11px; font-weight: 600;
   line-height: 1.1; letter-spacing: .035em; white-space: nowrap;
 }
 .header-right { display: flex; align-items: center; gap: 6px; }
 .header-icons { display: flex; gap: 4px; }
 .h-icon {
-  width: 30px; height: 30px; background: var(--terra);
+  width: 30px; height: 30px; background: var(--azul);
   border-radius: 3px; display: flex; align-items: center; justify-content: center;
   cursor: pointer; border: none; transition: background .15s;
 }
-.h-icon:hover { background: var(--terra-mid); }
+.h-icon:hover { background: var(--azul-medio); }
 .h-icon:disabled { opacity: .5; cursor: not-allowed; }
 .menu-toggle {
-  display: none; background: var(--terra); border: none;
+  display: none; background: var(--azul); border: none;
   border-radius: 3px; width: 32px; height: 32px;
   color: #fff; cursor: pointer;
   align-items: center; justify-content: center;
@@ -147,7 +147,7 @@ html { scrollbar-color: var(--terra-border) var(--gray-bg); }
    NAV
 ════════════════════════════════════════ */
 nav.nav {
-  background: var(--terra);
+  background: var(--azul);
   display: flex; align-items: stretch;
   overflow-x: auto; scrollbar-width: none;
   border-bottom: 1px solid rgba(0,0,0,.15);
@@ -165,7 +165,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 }
 .nav-link:hover { background: rgba(0,0,0,.18); color: #fff; }
 .nav-link.active { background: rgba(0,0,0,.22); color: #fff; border-bottom-color: #fff; }
-.nav-link:focus-visible { outline: 2px solid var(--terra-light); outline-offset: -2px; }
+.nav-link:focus-visible { outline: 2px solid var(--azul-destaque); outline-offset: -2px; }
 .nav-link[data-page="sobre"] { margin-left: auto; border-left: 1px solid rgba(255,255,255,.16); }
 .nav-link[data-page="contato"] { border-right: 0; }
 
@@ -174,7 +174,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 ════════════════════════════════════════ */
 .hero {
   position: relative; height: 240px;
-  background: linear-gradient(125deg, #2A0E05 0%, var(--terra) 58%, #A04520 100%);
+  background: linear-gradient(125deg, #0A1F4D 0%, var(--azul) 58%, #0077B8 100%);
   overflow: hidden;
   display: flex; align-items: flex-end;
 }
@@ -185,7 +185,7 @@ nav.nav::-webkit-scrollbar { display: none; }
   line-height: 1.12; margin-bottom: 10px;
   letter-spacing: -.02em; text-wrap: balance;
 }
-.hero-title em { color: #F0C7AF; font-style: italic; }
+.hero-title em { color: #A8DDF5; font-style: italic; }
 .hero-sub { color: rgba(255,255,255,.84); font-size: 11px; line-height: 1.65; }
 .hero-ctas { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
 .btn-hero {
@@ -194,7 +194,7 @@ nav.nav::-webkit-scrollbar { display: none; }
   cursor: pointer; border: none; font-family: var(--font-body);
   transition: background .15s;
 }
-.btn-hero.prim { background: #F0C7AF; color: #4B1F11; }
+.btn-hero.prim { background: #A8DDF5; color: #0A1F4D; }
 .btn-hero.prim:hover { background: #fff; }
 .btn-hero.sec { background: rgba(255,255,255,.12); color: rgba(255,255,255,.85); border: 1px solid rgba(255,255,255,.2); }
 .btn-hero.sec:hover { background: rgba(255,255,255,.22); color: #fff; }
@@ -211,7 +211,7 @@ nav.nav::-webkit-scrollbar { display: none; }
    PAGE HEADER INTERNO
 ════════════════════════════════════════ */
 .page-header {
-  background: var(--terra); padding: 20px 20px;
+  background: var(--azul); padding: 20px 20px;
   position: relative; overflow: hidden;
 }
 .page-header::after {
@@ -229,9 +229,9 @@ nav.nav::-webkit-scrollbar { display: none; }
    TIPOGRAFIA UTILITÁRIA
 ════════════════════════════════════════ */
 .sec-title {
-  font-size: 10px; font-weight: 700; color: var(--terra);
+  font-size: 10px; font-weight: 700; color: var(--azul);
   text-transform: uppercase; letter-spacing: .1em;
-  padding-bottom: 7px; border-bottom: 2px solid var(--terra);
+  padding-bottom: 7px; border-bottom: 2px solid var(--azul);
   margin-bottom: 14px; display: inline-block;
 }
 .full-pad { padding: 18px 20px; }
@@ -242,7 +242,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 ════════════════════════════════════════ */
 .sec-col { display: flex; flex-direction: column; height: 100%; gap: 16px; }
 .card-item { cursor: default; display: flex; flex-direction: column; flex: 1; min-height: 0; }
-.card-item:focus-visible { outline: 2px solid var(--terra-light); outline-offset: 3px; border-radius: 3px; }
+.card-item:focus-visible { outline: 2px solid var(--azul-destaque); outline-offset: 3px; border-radius: 3px; }
 .card-img {
   height: 96px; background: var(--gray-bg);
   border-radius: 3px; overflow: hidden;
@@ -251,24 +251,24 @@ nav.nav::-webkit-scrollbar { display: none; }
   position: relative; flex-shrink: 0;
 }
 .card-img .img-ph { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
-.card-label { font-size: 9px; font-weight: 700; color: var(--terra); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 4px; flex-shrink: 0; }
+.card-label { font-size: 9px; font-weight: 700; color: var(--azul); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 4px; flex-shrink: 0; }
 .card-title { font-family: var(--font-display); font-size: 15px; font-weight: 500; color: var(--gray-dark); line-height: 1.35; margin-bottom: 5px; flex-shrink: 0; }
 .card-desc { font-size: 12px; color: var(--gray-mid); line-height: 1.65; margin-bottom: 12px; flex-grow: 1; }
-.read-more { font-size: 10px; color: var(--terra); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; cursor: pointer; text-decoration: none; transition: color .15s; margin-top: auto; display: inline-block; flex-shrink: 0; }
+.read-more { font-size: 10px; color: var(--azul); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; cursor: pointer; text-decoration: none; transition: color .15s; margin-top: auto; display: inline-block; flex-shrink: 0; }
 .card-item > a.read-more, button.read-more { min-height: 44px; display: inline-flex; align-items: center; width: fit-content; }
-.read-more:hover { color: var(--terra-mid); }
-.read-more:focus-visible { outline: 2px solid var(--terra-light); outline-offset: 4px; border-radius: 2px; }
+.read-more:hover { color: var(--azul-medio); }
+.read-more:focus-visible { outline: 2px solid var(--azul-destaque); outline-offset: 4px; border-radius: 2px; }
 .read-more-muted { color: var(--gray-muted); cursor: default; opacity: 1; }
 .read-more-muted:hover { color: var(--gray-mid); }
 .empty-state {
   min-height: 196px; display: flex; flex-direction: column; align-items: flex-start;
   justify-content: center; gap: 8px; padding: 24px;
-  border: 1px dashed var(--terra-border); border-radius: 6px;
-  background: #F8F1EB;
-  background: color-mix(in srgb, var(--terra-pale) 62%, #fff);
+  border: 1px dashed var(--azul-borda); border-radius: 6px;
+  background: #F1F6FC;
+  background: color-mix(in srgb, var(--azul-palido) 62%, #fff);
   color: var(--gray-mid);
 }
-.empty-state > i { font-size: 28px; color: var(--terra); }
+.empty-state > i { font-size: 28px; color: var(--azul); }
 .empty-state h2, .empty-state h3 {
   font-family: var(--font-display); font-size: 21px; font-weight: 600;
   line-height: 1.2; color: var(--gray-dark); text-wrap: balance;
@@ -283,7 +283,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .eixos-inner { display: grid; grid-template-columns: auto 1fr 1fr; gap: 32px; align-items: center; }
 .eixos-label {
   font-size: 9px; font-weight: 700; text-transform: uppercase;
-  letter-spacing: .14em; color: var(--terra-light);
+  letter-spacing: .14em; color: #A8DDF5;
   writing-mode: vertical-rl; transform: rotate(180deg);
 }
 .eixo-box {
@@ -309,7 +309,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 }
 .sobre-block:last-child { margin-bottom: 0; }
 .sobre-head {
-  font-size: 10px; font-weight: 700; color: var(--terra);
+  font-size: 10px; font-weight: 700; color: var(--azul);
   text-transform: uppercase; letter-spacing: .08em;
   margin-bottom: 10px; padding-bottom: 7px;
   border-bottom: 1px solid var(--gray-light);
@@ -318,9 +318,9 @@ nav.nav::-webkit-scrollbar { display: none; }
 .sobre-text { font-size: 13px; color: var(--gray-mid); line-height: 1.8; }
 .inst-badge {
   display: inline-block; font-size: 11px; font-weight: 600;
-  background: var(--terra-pale); color: var(--terra);
+  background: var(--azul-palido); color: var(--azul);
   padding: 4px 11px; border-radius: 2px; margin: 3px;
-  border: 1px solid var(--terra-border);
+  border: 1px solid var(--azul-borda);
 }
 .sidebar-block {
   background: #fff; border: 1px solid var(--gray-light);
@@ -328,7 +328,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 }
 .sidebar-block:last-child { margin-bottom: 0; }
 .sidebar-block-title {
-  font-size: 10px; font-weight: 700; color: var(--terra);
+  font-size: 10px; font-weight: 700; color: var(--azul);
   text-transform: uppercase; letter-spacing: .08em;
   margin-bottom: 10px; padding-bottom: 7px;
   border-bottom: 1px solid var(--gray-light);
@@ -339,7 +339,7 @@ nav.nav::-webkit-scrollbar { display: none; }
   font-size: 12px; color: var(--gray-mid);
 }
 .sidebar-item:last-child { border-bottom: none; }
-.sidebar-item i { color: var(--terra-light); font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+.sidebar-item i { color: var(--azul-destaque); font-size: 14px; flex-shrink: 0; margin-top: 1px; }
 .parceiro-grid { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 6px; }
 .parceiro-item {
   font-size: 10px; font-weight: 600; background: var(--gray-bg);
@@ -352,14 +352,14 @@ nav.nav::-webkit-scrollbar { display: none; }
 ════════════════════════════════════════ */
 .coord-card {
   background: #fff; border: 1px solid var(--gray-light);
-  border-left: 4px solid var(--terra); border-radius: 0 3px 3px 0;
+  border-left: 4px solid var(--azul); border-radius: 0 3px 3px 0;
   padding: 16px 18px; display: flex; gap: 16px; align-items: center;
   margin-bottom: 24px; cursor: default;
   transition: border-left-color .15s, box-shadow .15s;
 }
 .coord-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 24px; }
 .coord-grid .coord-card { margin-bottom: 0; }
-.coord-card:hover { border-left-color: var(--terra-light); box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+.coord-card:hover { border-left-color: var(--azul-destaque); box-shadow: 0 2px 10px rgba(0,0,0,.06); }
 .coord-card .tag-links { justify-content: flex-start; }
 .coord-name { font-family: var(--font-display); font-size: 19px; font-weight: 500; color: var(--gray-dark); margin-bottom: 3px; }
 .coord-role { font-size: 12px; color: var(--gray-mid); margin-bottom: 9px; }
@@ -372,7 +372,7 @@ nav.nav::-webkit-scrollbar { display: none; }
   height: 100%;
 }
 .team-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.07); transform: translateY(-1px); }
-.team-card:focus-visible { outline: 2px solid var(--terra-light); outline-offset: 2px; }
+.team-card:focus-visible { outline: 2px solid var(--azul-destaque); outline-offset: 2px; }
 .avatar {
   width: 42px; height: 42px; border-radius: 50%;
   display: flex; align-items: center; justify-content: center;
@@ -381,7 +381,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 }
 .avatar-photo {
   object-fit: cover; background: var(--gray-bg);
-  border: 2px solid var(--terra-border);
+  border: 2px solid var(--azul-borda);
 }
 .photo-kayann { object-position: 38% 30%; }
 .photo-hozana { object-position: 56% 24%; }
@@ -393,7 +393,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .team-badge { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 3px 8px; border-radius: 2px; display: inline-block; margin-top: auto; }
 .tag-links { display: flex; justify-content: center; gap: 5px; margin-top: 8px; }
 .tag-link { font-family: var(--font-body); font-size: 9px; font-weight: 600; padding: 2px 7px; border-radius: 2px; background: var(--gray-bg); color: var(--gray-mid); border: 1px solid var(--gray-light); cursor: pointer; text-decoration: none; transition: background .15s; }
-.tag-link:hover { background: var(--terra-pale); color: var(--terra); }
+.tag-link:hover { background: var(--azul-palido); color: var(--azul); }
 
 /* ════════════════════════════════════════
    MODAL BIOGRAFIA
@@ -415,7 +415,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 }
 @keyframes modalIn { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: scale(1); } }
 .modal-header {
-  background: var(--terra); padding: 14px 18px;
+  background: var(--azul); padding: 14px 18px;
   display: flex; justify-content: space-between; align-items: center; gap: 16px;
   position: static;
 }
@@ -435,7 +435,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .modal-links { display: flex; gap: 6px; flex-wrap: wrap; }
 .modal-link { font-size: 10px; font-weight: 600; padding: 4px 10px; border-radius: 2px; text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
 .modal-divider { height: 1px; background: var(--gray-light); margin: 14px 0; }
-.modal-proj-title { font-size: 10px; font-weight: 700; color: var(--terra); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 8px; }
+.modal-proj-title { font-size: 10px; font-weight: 700; color: var(--azul); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 8px; }
 .modal-proj-item { font-size: 12px; color: var(--gray-mid); padding: 5px 0; border-bottom: 1px solid var(--gray-bg); line-height: 1.5; }
 .modal-proj-item:last-child { border-bottom: none; }
 
@@ -477,11 +477,11 @@ nav.nav::-webkit-scrollbar { display: none; }
   color: var(--gray-mid); cursor: pointer;
   transition: all .15s; font-family: var(--font-body);
 }
-.pub-chip:hover { border-color: var(--terra-border); color: var(--terra); }
-.pub-chip.on { background: var(--terra); border-color: var(--terra); color: #fff; }
+.pub-chip:hover { border-color: var(--azul-borda); color: var(--azul); }
+.pub-chip.on { background: var(--azul); border-color: var(--azul); color: #fff; }
 .pub-row {
   background: #fff; border: 1px solid var(--gray-light);
-  border-left: 4px solid var(--terra); border-radius: 0 3px 3px 0;
+  border-left: 4px solid var(--azul); border-radius: 0 3px 3px 0;
   padding: 14px 16px; margin-bottom: 9px;
   transition: box-shadow .15s;
 }
@@ -492,7 +492,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .pub-row.tcc  { border-left-color: #6B4C9A; }
 .pub-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 7px; }
 .pub-type-badge { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; padding: 3px 8px; border-radius: 2px; }
-.pt-art  { background: var(--terra-pale); color: var(--terra); border: 1px solid var(--terra-border); }
+.pt-art  { background: var(--azul-palido); color: var(--azul); border: 1px solid var(--azul-borda); }
 .pt-rel  { background: var(--teal-light); color: var(--teal); border: 1px solid #8BCAB7; }
 .pt-tese { background: var(--gray-bg); color: var(--gray-mid); border: 1px solid var(--gray-light); }
 .pt-cap  { background: var(--blue-light); color: var(--blue); border: 1px solid #85B7EB; }
@@ -500,16 +500,16 @@ nav.nav::-webkit-scrollbar { display: none; }
 .pub-year { font-size: 11px; color: var(--gray-muted); }
 .pub-title { font-family: var(--font-display); font-size: 16px; font-weight: 500; color: var(--gray-dark); line-height: 1.35; margin-bottom: 6px; }
 .pub-meta { font-size: 11px; color: var(--gray-muted); }
-.pub-meta .journal { color: var(--terra-mid); }
+.pub-meta .journal { color: var(--azul-medio); }
 .pub-meta .doi { color: var(--blue); cursor: pointer; text-decoration: none; }
 .pub-detail-btn { margin-top: 12px; padding: 8px 0; border: 0; background: transparent; font-family: var(--font-body); }
 
 .pub-sidebar-block { background: #fff; border: 1px solid var(--gray-light); border-radius: 3px; padding: 16px; margin-bottom: 12px; }
 .pub-sidebar-block:last-child { margin-bottom: 0; }
-.pub-sidebar-title { font-size: 10px; font-weight: 700; color: var(--terra); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); }
+.pub-sidebar-title { font-size: 10px; font-weight: 700; color: var(--azul); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); }
 .pub-stat { display: flex; justify-content: space-between; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--gray-bg); font-size: 12px; color: var(--gray-mid); }
 .pub-stat:last-child { border-bottom: none; }
-.pub-stat strong { font-family: var(--font-display); font-size: 20px; color: var(--terra); }
+.pub-stat strong { font-family: var(--font-display); font-size: 20px; color: var(--azul); }
 
 /* ════════════════════════════════════════
    CONTATO
@@ -520,7 +520,7 @@ nav.nav::-webkit-scrollbar { display: none; }
 .contact-meta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
 .contact-meta-grid.single { grid-template-columns: 1fr; }
 .contato-block { background: #fff; border: 1px solid var(--gray-light); border-radius: 3px; padding: 18px 20px; }
-.contato-block-title { font-size: 10px; font-weight: 700; color: var(--terra); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); display: flex; align-items: center; gap: 6px; }
+.contato-block-title { font-size: 10px; font-weight: 700; color: var(--azul); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; padding-bottom: 7px; border-bottom: 1px solid var(--gray-light); display: flex; align-items: center; gap: 6px; }
 .contato-text { font-size: 13px; color: var(--gray-mid); line-height: 1.8; }
 .contato-text a { color: var(--blue); text-decoration: none; }
 .contact-map {
@@ -531,15 +531,15 @@ nav.nav::-webkit-scrollbar { display: none; }
 .contact-map-link {
   min-height: 44px; display: flex; align-items: center; justify-content: center; gap: 7px;
   padding: 10px 14px; border-top: 1px solid var(--gray-light); background: #fff;
-  color: var(--terra); font-size: 12px; font-weight: 700; text-decoration: none;
+  color: var(--azul); font-size: 12px; font-weight: 700; text-decoration: none;
   text-transform: uppercase; letter-spacing: .05em;
 }
-.contact-map-link:hover { background: var(--terra-pale); color: var(--terra-mid); }
-.contact-map-link:focus-visible { outline: 2px solid var(--terra-light); outline-offset: -3px; }
+.contact-map-link:hover { background: var(--azul-palido); color: var(--azul-medio); }
+.contact-map-link:focus-visible { outline: 2px solid var(--azul-destaque); outline-offset: -3px; }
 .contact-panel {
-  background: var(--terra); color: #fff; border-radius: 3px;
+  background: var(--azul); color: #fff; border-radius: 3px;
   padding: 26px 24px; align-self: start;
-  box-shadow: 0 12px 30px rgba(77, 28, 13, .16);
+  box-shadow: 0 12px 30px rgba(10,31,77, .16);
 }
 .contact-panel h2 {
   font-family: var(--font-display); font-size: 28px; font-weight: 500;
@@ -551,20 +551,20 @@ nav.nav::-webkit-scrollbar { display: none; }
   display: flex; align-items: flex-start; gap: 10px; padding: 12px 0;
   border-bottom: 1px solid rgba(255,255,255,.18); font-size: 14px; line-height: 1.45;
 }
-.contact-topics i { margin-top: 2px; color: #F0C7AF; font-size: 17px; }
+.contact-topics i { margin-top: 2px; color: #A8DDF5; font-size: 17px; }
 .contact-primary-link {
   min-height: 48px; width: 100%; padding: 11px 16px;
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  background: var(--off-white); color: var(--terra); border: 1px solid rgba(255,255,255,.55);
+  background: var(--off-white); color: var(--azul); border: 1px solid rgba(255,255,255,.55);
   border-radius: 2px; font-size: 13px; font-weight: 700; text-decoration: none;
   transition: background .15s, color .15s;
 }
-.contact-primary-link:hover { background: #fff; color: var(--terra-mid); }
+.contact-primary-link:hover { background: #fff; color: var(--azul-medio); }
 .contact-note { margin-top: 14px; color: rgba(255,255,255,.76); font-size: 13px; line-height: 1.55; }
 
 /* O artigo de notícia utiliza assets/news.css. */
 .btn-terra {
-  background: var(--terra); color: #fff;
+  background: var(--azul); color: #fff;
   font-size: 10px; font-weight: 700;
   padding: 10px 18px; border-radius: 2px;
   cursor: pointer; text-transform: uppercase;
@@ -574,14 +574,14 @@ nav.nav::-webkit-scrollbar { display: none; }
   transition: background .15s; width: 100%; justify-content: center;
   margin-top: 4px;
 }
-.btn-terra:hover { background: var(--terra-mid); }
+.btn-terra:hover { background: var(--azul-medio); }
 .btn-terra:disabled { opacity: .6; cursor: not-allowed; }
 
 /* ════════════════════════════════════════
    FOOTER
 ════════════════════════════════════════ */
 footer.footer {
-  background: var(--terra); padding: 0;
+  background: var(--azul); padding: 0;
   margin-top: auto;
 }
 .footer-grid {
@@ -597,7 +597,7 @@ footer.footer {
 .footer-soc { display: flex; gap: 5px; }
 .footer-soc-btn { width: 28px; height: 28px; background: rgba(255,255,255,.12); border-radius: 2px; display: flex; align-items: center; justify-content: center; border: none; color: #fff; cursor: pointer; transition: background .15s; }
 .footer-soc-btn:hover { background: rgba(255,255,255,.22); }
-.footer-col-title { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #F0C7AF; margin-bottom: 12px; }
+.footer-col-title { font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: .12em; color: #A8DDF5; margin-bottom: 12px; }
 .footer-list { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
 .footer-link, .footer-meta { display: inline-flex; align-items: center; width: fit-content; min-height: 32px; padding: 4px 0; border: 0; background: transparent; font: inherit; font-size: 13px; line-height: 1.35; color: rgba(255,255,255,.84); margin: 0; text-decoration: none; text-align: left; }
 .footer-link { cursor: pointer; transition: color .15s; }
@@ -695,10 +695,10 @@ footer.footer {
 /* Modal publicação */
 .pub-meta-row { display:flex; gap:6px; flex-wrap:wrap; margin-bottom:10px; max-width:100%; }
 .pub-meta-tag { font-size:9px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; padding:3px 8px; border-radius:2px; background:var(--gray-bg); color:var(--gray-mid); border:1px solid var(--gray-light); white-space:nowrap; max-width:100%; overflow:hidden; text-overflow:ellipsis; }
-.pub-meta-tag.ano { background:var(--terra-pale); color:var(--terra); border-color:var(--terra-border); }
+.pub-meta-tag.ano { background:var(--azul-palido); color:var(--azul); border-color:var(--azul-borda); }
 .pub-meta-tag.tipo { background:var(--teal-light); color:var(--teal); border-color:#8BCAB7; }
 .pub-resumo { font-size:13px; color:var(--gray-mid); line-height:1.85; margin:14px 0; text-align:left; }
-.pub-resumo-label { font-size:10px; font-weight:700; color:var(--terra); text-transform:uppercase; letter-spacing:.08em; margin-bottom:6px; }
+.pub-resumo-label { font-size:10px; font-weight:700; color:var(--azul); text-transform:uppercase; letter-spacing:.08em; margin-bottom:6px; }
 .pub-citation { font-size:13px; color:var(--gray-mid); line-height:1.65; margin:0 0 14px; }
 .pub-link-row { margin-top:12px; }
 .pub-link-row a { font-size:11px; font-weight:600; color:var(--blue); text-decoration:none; display:inline-flex; align-items:center; gap:5px; }
@@ -802,10 +802,10 @@ body { font-size: 15px; }
   .h-icon { width: 44px; height: 44px; }
 }
 
-/* Telas móveis: Menu e Instagram com nome, num bloco terracota. */
+/* Telas móveis: Menu e Instagram com nome, num bloco azul. */
 @media (max-width: 860px) {
   .institution-details { display: none; } /* não cabe ao lado do bloco; o nome completo segue no rodapé */
-  .header-right { gap: 0; padding: 0 6px; background: var(--terra); border-radius: 3px; flex-shrink: 0; }
+  .header-right { gap: 0; padding: 0 6px; background: var(--azul); border-radius: 3px; flex-shrink: 0; }
   .h-icon, .menu-toggle { width: auto; height: 44px; min-width: 44px; padding: 0 10px; gap: 8px; background: transparent; color: #fff; font: 600 12px var(--font-body); letter-spacing: .08em; text-transform: uppercase; text-decoration: none; }
   .menu-toggle::after { content: "Menu"; }
   .h-icon::after { content: "Instagram"; }
@@ -818,7 +818,7 @@ body { font-size: 15px; }
   .logo-block picture { flex: 0 1 320px; min-width: 0; }
   .logo-img { width: 100%; height: auto; }
   .institution-lockup { display: none; }
-  .header-right { justify-content: space-between; border-radius: 0; border-bottom: 2px solid var(--terra-border); }
+  .header-right { justify-content: space-between; border-radius: 0; border-bottom: 2px solid var(--azul-borda); }
 }
 
 /* Fase 1 de publicação: links reais no menu, projetos no Início e materiais em preparação */
@@ -829,12 +829,12 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 #home .three-col .empty-state { min-height: 0; padding: 20px; }
 .home-projects { list-style: none; margin: 0 0 6px; padding: 0; }
 .home-projects .projeto-row { text-decoration: none; color: inherit; }
-.home-projects .projeto-row:focus-visible { outline: 2px solid var(--terra-light); outline-offset: 2px; }
+.home-projects .projeto-row:focus-visible { outline: 2px solid var(--azul-destaque); outline-offset: 2px; }
 .home-projects .proj-title, .home-projects .proj-meta { display: block; }
 .materiais-consulta { margin-top: 28px; }
 .materiais-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; margin-top: 14px; }
 .materiais-card { flex-direction: row; align-items: flex-start; gap: 16px; }
-.materiais-icon { width: 32px; height: 40px; color: var(--terra); flex-shrink: 0; }
+.materiais-icon { width: 32px; height: 40px; color: var(--azul); flex-shrink: 0; }
 .materiais-card .status-badge { justify-self: start; margin-top: 4px; }
 .sb-preparo { background: var(--gray-bg); color: var(--gray-mid); border: 1px solid var(--gray-light); }
 </style>
@@ -929,7 +929,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
   <!-- CARROSSEL DO INÍCIO: cada .nc-slide é uma novidade; recomenda-se no máximo 5 slides. -->
   <section class="hero news-carousel" id="newsCarousel" aria-roledescription="carrossel" aria-label="Novidades do laboratório">
     <div class="nc-track">
-      <div class="nc-slide nc-slide--terra nc-slide--foto is-active" role="group" aria-roledescription="slide">
+      <div class="nc-slide nc-slide--azul nc-slide--foto is-active" role="group" aria-roledescription="slide">
         <img class="nc-foto" src="assets/news/apresentacao-capa.webp" alt="">
         <div class="hero-content">
           <p class="nc-kicker">Institucional</p>
@@ -953,7 +953,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
           </div>
         </div>
       </div>
-      <div class="nc-slide nc-slide--terra nc-slide--foto" role="group" aria-roledescription="slide">
+      <div class="nc-slide nc-slide--azul nc-slide--foto" role="group" aria-roledescription="slide">
         <img class="nc-foto nc-foto--lado" src="assets/carrossel/producao.webp" alt="" style="--foco: 50% 58%; --foco-cel: 50% 62%;">
         <div class="hero-content">
           <p class="nc-kicker">Publicações</p>
@@ -997,7 +997,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
   <!-- 3 COLUNAS -->
   <div class="three-col">
     <section class="sec-col" aria-labelledby="tit-destaques"><h2 class="sec-title" id="tit-destaques">Destaques</h2>
-<div class="news-stack"><a class="card-item news-card" href="noticia-apresentacao-do-lecmarq.html" onclick="go('news-detalhe',navFor('home'));return false;"><div class="card-img" style="background:var(--terra-pale);border-color:var(--terra-border);"><img src="assets/news/apresentacao-capa.webp" alt="" loading="lazy"></div><div class="card-label">Institucional</div><h3 class="card-title">Apresentação do LECMARQ</h3><p class="card-desc">Conheça as atividades e a equipe do novo laboratório de arqueologia da UFRN.</p></a>
+<div class="news-stack"><a class="card-item news-card" href="noticia-apresentacao-do-lecmarq.html" onclick="go('news-detalhe',navFor('home'));return false;"><div class="card-img" style="background:var(--azul-palido);border-color:var(--azul-borda);"><img src="assets/news/apresentacao-capa.webp" alt="" loading="lazy"></div><div class="card-label">Institucional</div><h3 class="card-title">Apresentação do LECMARQ</h3><p class="card-desc">Conheça as atividades e a equipe do novo laboratório de arqueologia da UFRN.</p></a>
 <div class="empty-state news-slot"><i class="ti ti-news" aria-hidden="true"></i><h3>Próximas notícias</h3><p>Novas notícias do laboratório serão divulgadas neste espaço.</p></div>
 </div>
 <a class="read-more" href="noticias.html" onclick="return navClick(event,'noticias')">Ver todas as notícias →</a>
@@ -1130,7 +1130,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
     <h2 class="sec-title">Coordenação</h2>
     <div class="coord-grid">
     <div class="coord-card">
-      <div class="avatar" style="background-image:url('assets/researchers/airan.webp');background-size:cover;background-position:center top;width:52px;height:52px;flex-shrink:0;border:2px solid var(--terra-border);" aria-hidden="true"></div>
+      <div class="avatar" style="background-image:url('assets/researchers/airan.webp');background-size:cover;background-position:center top;width:52px;height:52px;flex-shrink:0;border:2px solid var(--azul-borda);" aria-hidden="true"></div>
       <div style="flex:1;">
         <h3 class="coord-name">Profa. Dra. Airan dos Santos Borges de Oliveira</h3>
         <p class="coord-role">Professora do DHC/CERES/UFRN e coordenadora do LECMARQ. Pesquisa epigrafia latina e arqueologia histórica.</p>
@@ -1144,7 +1144,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
       </div>
     </div>
     <div class="coord-card">
-      <div class="avatar" style="background-image:url('assets/researchers/abrahao.webp');background-size:cover;background-position:center;width:52px;height:52px;flex-shrink:0;border:2px solid var(--terra-border);" aria-hidden="true"></div>
+      <div class="avatar" style="background-image:url('assets/researchers/abrahao.webp');background-size:cover;background-position:center;width:52px;height:52px;flex-shrink:0;border:2px solid var(--azul-borda);" aria-hidden="true"></div>
       <div style="flex:1;">
         <h3 class="coord-name">Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva</h3>
         <p class="coord-role">Professor do DHC/CERES/UFRN e vice-coordenador do LECMARQ. Pesquisa arqueologia e patrimônio cultural.</p>
@@ -1181,7 +1181,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
         <img class="avatar avatar-photo photo-juscelino" src="assets/researchers/juscelino.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
         <h3 class="team-name">Juscelino Cardoso de Araújo Aguiar</h3>
         <p class="team-role">Mestrando em Arqueologia na UFPE e licenciado em História pela UFRN/CERES. Pesquisa arqueologia histórica.</p>
-        <span class="team-badge" style="background:var(--terra-pale);color:var(--terra);border:1px solid var(--terra-border);">Mestrando PPGARQ/UFPE (CAPES)</span>
+        <span class="team-badge" style="background:var(--azul-palido);color:var(--azul);border:1px solid var(--azul-borda);">Mestrando PPGARQ/UFPE (CAPES)</span>
       </article>
       <article class="team-card" data-member="carlos" role="button" tabindex="0" aria-label="Ver biografia de Prof. Dr. Carlos Eduardo da Costa Campos" onclick="openBio('carlos')" onkeydown="handleActivation(event,()=>openBio('carlos'))"><img class="avatar avatar-photo" src="assets/researchers/carlos.webp" alt="" width="42" height="42" loading="lazy" decoding="async" style="object-position:50% 35%;"><h3 class="team-name">Prof. Dr. Carlos Eduardo da Costa Campos</h3><p class="team-role">Professor adjunto de Arqueologia e História Antiga da UFMS e coordenador do ATRIVM/UFMS. Colaborador externo do LECMARQ.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">UFMS / ATRIVM</span></article>
       <article class="team-card" style="cursor:default;">
@@ -1232,10 +1232,10 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
         <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:#0C447C;margin-bottom:8px;">Arqueologia do Mediterrâneo Antigo</h3>
         <p style="font-size:15px;color:#185FA5;line-height:1.75;">Esta linha de pesquisa sediará investigações dedicadas ao estudo histórico-arqueológico de culturas situadas no Mediterrâneo no decurso da Antiguidade, de forma particular entre as Idades do Bronze e do Ferro, e as suas conexões com outros sistemas regionais.</p>
       </section>
-      <section style="background:var(--terra-pale);border:1px solid var(--terra-border);border-radius:3px;padding:16px;">
-        <div style="font-size:11px;font-weight:700;color:var(--terra-mid);text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 3</div>
-        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:var(--terra);margin-bottom:8px;">Territórios e Patrimônios</h3>
-        <p style="font-size:15px;color:var(--terra-mid);line-height:1.75;">Busca abrigar as abordagens ligadas tanto a constituição da cultura material como referência no campo do Patrimônio, como no caso do colecionismo ou musealização dos bens culturais, como também das investigações atinentes às ações de educação patrimonial, comunicação científica, conservação e preservação.</p>
+      <section style="background:#F1ECF7;border:1px solid #B8A8D8;border-radius:3px;padding:16px;">
+        <div style="font-size:11px;font-weight:700;color:#6B4C9A;text-transform:uppercase;letter-spacing:.1em;margin-bottom:6px;">Linha 3</div>
+        <h3 style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;color:#4A3470;margin-bottom:8px;">Territórios e Patrimônios</h3>
+        <p style="font-size:15px;color:#6B4C9A;line-height:1.75;">Busca abrigar as abordagens ligadas tanto a constituição da cultura material como referência no campo do Patrimônio, como no caso do colecionismo ou musealização dos bens culturais, como também das investigações atinentes às ações de educação patrimonial, comunicação científica, conservação e preservação.</p>
       </section>
     </div>
 
@@ -1574,12 +1574,12 @@ const bios = {
       "Concentra sua pesquisa em Arqueologia Histórica, com ênfase em Epigrafia Latina, Arqueologia do Mediterrâneo Antigo Ocidental, Usos do Passado Greco-romano na cultura contemporânea e Didática da História Antiga.",
       "Coordenadora do Laboratório de Estudos do Mediterrâneo Antigo (LEMA/UFRN) e Vice-Coordenadora do E.Human@s: Laboratório de Humanidades Digitais e Ensino de História (UFRN). Integra grupos de pesquisa como Arqueoterp, História dos Sertões e ANTIQVA (UFRN), além de colaborar com os laboratórios ATRIVM (UFMS) e MITHRA (UFSC)."
     ],
-    "color": "background:var(--terra-pale);color:var(--terra);",
+    "color": "background:var(--azul-palido);color:var(--azul);",
     "links": [
       {
         "text": "Lattes",
         "href": "http://lattes.cnpq.br/1337420835014603",
-        "style": "background:var(--terra-pale);color:var(--terra);border:1px solid var(--terra-border);"
+        "style": "background:var(--azul-palido);color:var(--azul);border:1px solid var(--azul-borda);"
       },
       {
         "text": "ORCID",
@@ -1594,7 +1594,7 @@ const bios = {
       {
         "text": "Academia.edu",
         "href": "https://ufrn.academia.edu/AiranBorges",
-        "style": "background:#fff;color:var(--terra);border:1px solid var(--gray-light);"
+        "style": "background:#fff;color:var(--azul);border:1px solid var(--gray-light);"
       }
     ],
     "projs": [
@@ -1654,12 +1654,12 @@ const bios = {
       "Atuou como bolsista e atualmente é voluntário vinculado ao Laboratório de Arqueologia do Seridó (LAS-UFRN), sob orientação do Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva. Bolsista no Museu do Seridó (MDS-UFRN).",
       "Interesses: Arqueologia Histórica, Arqueologia Pré-Histórica, Gestão de bens arqueológicos e Georreferenciamento de sítios arqueológicos."
     ],
-    "color": "background:var(--terra-pale);color:var(--terra);",
+    "color": "background:var(--azul-palido);color:var(--azul);",
     "links": [
       {
         "text": "Lattes",
         "href": "http://lattes.cnpq.br/0669679557911946",
-        "style": "background:var(--terra-pale);color:var(--terra);border:1px solid var(--terra-border);"
+        "style": "background:var(--azul-palido);color:var(--azul);border:1px solid var(--azul-borda);"
       }
     ],
     "projs": [
@@ -1674,12 +1674,12 @@ const bios = {
       "Doutor em Arqueologia pelo Museu de Arqueologia e Etnologia da USP (2013), com pós-doutorado na Universidade Federal do Maranhão (2020-2021).",
       "Desenvolve pesquisas nas áreas de Arqueologia Histórica, Arqueologia Pré-Histórica, Teoria e Método em Arqueologia, Patrimônio Cultural e Museologia."
     ],
-    "color": "background:var(--terra);color:#fff;",
+    "color": "background:var(--azul);color:#fff;",
     "links": [
       {
         "text": "Lattes",
         "href": "http://lattes.cnpq.br/1765694610852325",
-        "style": "background:var(--terra-pale);color:var(--terra);border:1px solid var(--terra-border);"
+        "style": "background:var(--azul-palido);color:var(--azul);border:1px solid var(--azul-borda);"
       },
       {
         "text": "ORCID",
@@ -1868,10 +1868,10 @@ function openBio(key) {
       av.textContent = b.name.split(' ').filter(w => w.length > 2).map(w => w[0]).slice(0, 2).join('').toUpperCase();
     }
   } else if (key === 'airan') {
-    av.style.cssText = "background-image:url('assets/researchers/airan.webp');background-size:cover;background-position:center top;background-color:var(--terra-pale);";
+    av.style.cssText = "background-image:url('assets/researchers/airan.webp');background-size:cover;background-position:center top;background-color:var(--azul-palido);";
     av.textContent = '';
   } else if (key === 'abrahao') {
-    av.style.cssText = "background-image:url('assets/researchers/abrahao.webp');background-size:cover;background-position:center;background-color:var(--terra-pale);";
+    av.style.cssText = "background-image:url('assets/researchers/abrahao.webp');background-size:cover;background-position:center;background-color:var(--azul-palido);";
     av.textContent = '';
   } else if (bioPhotos[key]) {
     const photo = bioPhotos[key];
