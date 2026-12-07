@@ -3,6 +3,8 @@
 <head>
 <meta name="robots" content="noindex, nofollow">
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-Ywswnsww3wmKCDVG+z9UFZWK2GlDCYTAwTHS26x3XRM=' 'sha256-ES/ga1tQ9TbVB0krMnPUA1zGoM010hd/LXBVGpRAuPc=' 'sha256-XVB22eqYPxACGw0+ET7YQc5tVQWshCwNYxkYcrSlqiw='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="description" content="Referências bibliográficas do LECMARQ, com busca e filtros.">
 <meta name="theme-color" content="#164194">
@@ -847,7 +849,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
   <div class="modal-box">
     <div class="modal-header">
       <h2 id="modalName" style="font-family:'Cormorant Garamond',serif;"></h2>
-      <button class="modal-close" onclick="closeModal()" aria-label="Fechar"><i class="ti ti-x" style="font-size:14px;"></i></button>
+      <button class="modal-close" data-acao="fechar-bio" aria-label="Fechar"><i class="ti ti-x" style="font-size:14px;"></i></button>
     </div>
     <div class="modal-body">
       <div class="modal-profile">
@@ -869,7 +871,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
   <div class="modal-box" style="max-width:640px;">
     <div class="modal-header" style="background:var(--gray-dark);">
       <h2 id="pubModalTitle" style="font-family:'Cormorant Garamond',serif;font-size:22px;"></h2>
-      <button class="modal-close" onclick="closePubModal()" aria-label="Fechar"><i class="ti ti-x" style="font-size:14px;"></i></button>
+      <button class="modal-close" data-acao="fechar-pub" aria-label="Fechar"><i class="ti ti-x" style="font-size:14px;"></i></button>
     </div>
     <div class="modal-body" id="pubModalBody">
       <!-- preenchido via JS -->
@@ -881,7 +883,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 <!-- ═══ HEADER ═══ -->
 <header class="header" role="banner">
-  <a class="logo-block" href="index.html" onclick="go('home',navFor('home'));return false;" aria-label="Ir para o início, página inicial do LECMARQ">
+  <a class="logo-block" href="index.html" data-acao="ir-link" data-alvo="home" aria-label="Ir para o início, página inicial do LECMARQ">
     <picture><source srcset="assets/logo-lecmarq.webp" type="image/webp"><img src="logo.png" alt="LECMARQ - Laboratório de Estudos em Cultura Material e Arqueologia" class="logo-img" width="1059" height="227" decoding="async"></picture>
     <div class="institution-lockup">
       <span class="institution-acronym">UFRN</span>
@@ -903,13 +905,13 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 <!-- ═══ NAV ═══ -->
 <nav class="nav" id="navMenu" role="navigation" aria-label="Navegação principal">
-  <a class="nav-link active" href="index.html" data-page="home" onclick="return navClick(event,'home')" aria-current="page">Início</a>
-  <a class="nav-link" href="equipe.html" data-page="equipe" onclick="return navClick(event,'equipe')">Equipe</a>
-  <a class="nav-link" href="pesquisa.html" data-page="pesquisa" onclick="return navClick(event,'pesquisa')">Pesquisa</a>
-  <a class="nav-link" href="colecoes.html" data-page="acervo" onclick="return navClick(event,'acervo')">Coleções</a>
-  <a class="nav-link" href="publicacoes.html" data-page="publicacoes" onclick="return navClick(event,'publicacoes')">Publicações</a>
-  <a class="nav-link" href="sobre.html" data-page="sobre" onclick="return navClick(event,'sobre')">Sobre</a>
-  <a class="nav-link" href="contato.html" data-page="contato" onclick="return navClick(event,'contato')">Contato</a>
+  <a class="nav-link active" href="index.html" data-page="home" data-acao="nav" data-alvo="home" aria-current="page">Início</a>
+  <a class="nav-link" href="equipe.html" data-page="equipe" data-acao="nav" data-alvo="equipe">Equipe</a>
+  <a class="nav-link" href="pesquisa.html" data-page="pesquisa" data-acao="nav" data-alvo="pesquisa">Pesquisa</a>
+  <a class="nav-link" href="colecoes.html" data-page="acervo" data-acao="nav" data-alvo="acervo">Coleções</a>
+  <a class="nav-link" href="publicacoes.html" data-page="publicacoes" data-acao="nav" data-alvo="publicacoes">Publicações</a>
+  <a class="nav-link" href="sobre.html" data-page="sobre" data-acao="nav" data-alvo="sobre">Sobre</a>
+  <a class="nav-link" href="contato.html" data-page="contato" data-acao="nav" data-alvo="contato">Contato</a>
 </nav>
 
 <main id="main" tabindex="-1">
@@ -992,20 +994,20 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
   <!-- 3 COLUNAS -->
   <div class="three-col">
     <section class="sec-col" aria-labelledby="tit-destaques"><h2 class="sec-title" id="tit-destaques">Destaques</h2>
-<div class="news-stack"><a class="card-item news-card" href="noticia-apresentacao-do-lecmarq.html" onclick="go('news-detalhe',navFor('home'));return false;"><div class="card-img" style="background:var(--azul-palido);border-color:var(--azul-borda);"><img src="assets/news/apresentacao-capa.webp" alt="" loading="lazy"></div><div class="card-label">Institucional</div><h3 class="card-title">Apresentação do LECMARQ</h3><p class="card-desc">Conheça as atividades e a equipe do novo laboratório de arqueologia da UFRN.</p></a>
+<div class="news-stack"><a class="card-item news-card" href="noticia-apresentacao-do-lecmarq.html" data-acao="ir-link" data-alvo="news-detalhe"><div class="card-img" style="background:var(--azul-palido);border-color:var(--azul-borda);"><img src="assets/news/apresentacao-capa.webp" alt="" loading="lazy"></div><div class="card-label">Institucional</div><h3 class="card-title">Apresentação do LECMARQ</h3><p class="card-desc">Conheça as atividades e a equipe do novo laboratório de arqueologia da UFRN.</p></a>
 <div class="empty-state news-slot"><i class="ti ti-news" aria-hidden="true"></i><h3>Próximas notícias</h3><p>Novas notícias do laboratório serão divulgadas neste espaço.</p></div>
 </div>
-<a class="read-more" href="noticias.html" onclick="return navClick(event,'noticias')">Ver todas as notícias →</a>
+<a class="read-more" href="noticias.html" data-acao="nav" data-alvo="noticias">Ver todas as notícias →</a>
 </section>
 
     <section class="sec-col" aria-labelledby="tit-pesq-home">
       <h2 class="sec-title" id="tit-pesq-home">Pesquisa</h2>
       <ul class="home-projects" role="list">
-        <li><a class="projeto-row ativo" href="pesquisa.html" onclick="return navClick(event,'pesquisa')"><span><span class="proj-title">Projeto Casa Forte do Cuó</span><span class="proj-meta">Coordenação: Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva</span></span><span class="status-badge sb-ativo">Ativo</span></a></li>
-        <li><a class="projeto-row med" href="pesquisa.html" onclick="return navClick(event,'pesquisa')"><span><span class="proj-title">Epigrafia latina - Lusitânia romana</span><span class="proj-meta">Coordenação: Profa. Dra. Airan dos Santos Borges de Oliveira</span></span><span class="status-badge sb-med">Ativo</span></a></li>
-        <li><a class="projeto-row ativo" href="pesquisa.html" onclick="return navClick(event,'pesquisa')"><span><span class="proj-title">Projeto Timbaúba dos Gorgônios</span><span class="proj-meta">Coordenação: Profa. Ma. Hozana Danize Lopes de Souza</span></span><span class="status-badge sb-ativo">Ativo</span></a></li>
+        <li><a class="projeto-row ativo" href="pesquisa.html" data-acao="nav" data-alvo="pesquisa"><span><span class="proj-title">Projeto Casa Forte do Cuó</span><span class="proj-meta">Coordenação: Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva</span></span><span class="status-badge sb-ativo">Ativo</span></a></li>
+        <li><a class="projeto-row med" href="pesquisa.html" data-acao="nav" data-alvo="pesquisa"><span><span class="proj-title">Epigrafia latina - Lusitânia romana</span><span class="proj-meta">Coordenação: Profa. Dra. Airan dos Santos Borges de Oliveira</span></span><span class="status-badge sb-med">Ativo</span></a></li>
+        <li><a class="projeto-row ativo" href="pesquisa.html" data-acao="nav" data-alvo="pesquisa"><span><span class="proj-title">Projeto Timbaúba dos Gorgônios</span><span class="proj-meta">Coordenação: Profa. Ma. Hozana Danize Lopes de Souza</span></span><span class="status-badge sb-ativo">Ativo</span></a></li>
       </ul>
-      <a class="read-more" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Ver pesquisa →</a>
+      <a class="read-more" href="pesquisa.html" data-acao="nav" data-alvo="pesquisa">Ver pesquisa →</a>
     </section>
 
     <section class="sec-col" aria-labelledby="tit-eventos">
@@ -1022,12 +1024,12 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
   <div class="eixos-strip" aria-label="Linhas de pesquisa">
     <div class="eixos-inner">
       <div class="eixos-label" aria-hidden="true">Linhas de pesquisa</div>
-      <button type="button" class="eixo-box sertao" onclick="go('pesquisa',navFor('pesquisa'))" aria-label="Ver linha de pesquisa Arqueologia do Seridó e Sertão Nordestino">
+      <button type="button" class="eixo-box sertao" data-acao="ir" data-alvo="pesquisa" aria-label="Ver linha de pesquisa Arqueologia do Seridó e Sertão Nordestino">
         <span class="eixo-tag">Eixo regional</span>
         <span class="eixo-title">Arqueologia do Seridó e Sertão Nordestino</span>
         <span class="eixo-desc">Arte rupestre, cerâmica, lítico e patrimônio arqueológico do semiárido. Pesquisa de campo em sítios do Seridó potiguar e paraibano.</span>
       </button>
-      <button type="button" class="eixo-box med" onclick="go('pesquisa',navFor('pesquisa'))" aria-label="Ver linha de pesquisa Materialidade Mediterrânica Euro-Afro-Asiática">
+      <button type="button" class="eixo-box med" data-acao="ir" data-alvo="pesquisa" aria-label="Ver linha de pesquisa Materialidade Mediterrânica Euro-Afro-Asiática">
         <span class="eixo-tag">Eixo internacional</span>
         <span class="eixo-title">Materialidade Mediterrânica Euro-Afro-Asiática</span>
         <span class="eixo-desc">Estudos histórico-arqueológicos das culturas do Mediterrâneo antigo, com atenção às Idades do Bronze e do Ferro e às conexões com outros sistemas regionais.</span>
@@ -1041,7 +1043,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
      NOTÍCIA: LEITURA INTEGRAL
 ════════════════════════════════════════ -->
 </template>
-<template data-secao><div id="news-detalhe" class="page" aria-labelledby="newsArticleTitle"><div class="page-header"><p class="page-header-title">Notícias</p></div><div class="news-article-wrap"><button class="news-back" type="button" onclick="go('home',navFor('home'))">Voltar para o início</button><article class="news-article"><header class="news-article-header"><div class="news-article-kicker">Institucional</div><h1 class="news-article-title" id="newsArticleTitle" tabindex="-1">Apresentação do LECMARQ</h1><p class="news-article-summary">Conheça as atividades e a equipe do novo laboratório de arqueologia da UFRN.</p><time class="news-article-date" datetime="2026-08-16">16 de agosto de 2026</time><figure class="news-article-cover"><img src="assets/news/apresentacao-capa.webp" alt="Aluno do curso de Arqueologia, de costas, com camiseta com a inscrição Arqueologia UFRN, diante de uma apresentação"><figcaption>Aluno do curso de Arqueologia acompanha uma apresentação.</figcaption></figure></header><div class="news-article-body"><p>É com satisfação que apresentamos o <strong>Laboratório de Estudos em Cultura Material e Arqueologia (LECMARQ)</strong>.</p>
+<template data-secao><div id="news-detalhe" class="page" aria-labelledby="newsArticleTitle"><div class="page-header"><p class="page-header-title">Notícias</p></div><div class="news-article-wrap"><button class="news-back" type="button" data-acao="ir" data-alvo="home">Voltar para o início</button><article class="news-article"><header class="news-article-header"><div class="news-article-kicker">Institucional</div><h1 class="news-article-title" id="newsArticleTitle" tabindex="-1">Apresentação do LECMARQ</h1><p class="news-article-summary">Conheça as atividades e a equipe do novo laboratório de arqueologia da UFRN.</p><time class="news-article-date" datetime="2026-08-16">16 de agosto de 2026</time><figure class="news-article-cover"><img src="assets/news/apresentacao-capa.webp" alt="Aluno do curso de Arqueologia, de costas, com camiseta com a inscrição Arqueologia UFRN, diante de uma apresentação"><figcaption>Aluno do curso de Arqueologia acompanha uma apresentação.</figcaption></figure></header><div class="news-article-body"><p>É com satisfação que apresentamos o <strong>Laboratório de Estudos em Cultura Material e Arqueologia (LECMARQ)</strong>.</p>
 <p>O laboratório encontra-se vinculado ao Bacharelado em Arqueologia da Universidade Federal do Rio Grande do Norte, no Campus CERES, e atua de forma integrada ao setor de pesquisa do Museu do Seridó.</p>
 <figure><img src="assets/news/apresentacao-mesa.webp" alt="As professoras Hozana e Airan sentadas à mesa, uma delas ao microfone, diante de uma tela de projeção" loading="lazy"><figcaption>Profa. Ma. Hozana Danize Lopes de Souza e Profa. Dra. Airan dos Santos Borges de Oliveira, coordenadora do LECMARQ, diante de uma apresentação.</figcaption></figure>
 <p>Nossa equipe é composta por docentes do Departamento de História, discentes de graduação dos cursos de Arqueologia e História, além de colaboradores. O trabalho coletivo contribui para o desenvolvimento científico regional.</p>
@@ -1106,7 +1108,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
       <div class="sidebar-block">
         <h2 class="sidebar-block-title">Acesso ao laboratório</h2>
         <p class="sobre-text" style="margin-bottom:12px;">Pesquisadores externos interessados em colaboração, acesso à coleção ou orientação acadêmica devem utilizar os canais públicos indicados na seção de contato para agendamento.</p>
-        <button class="btn-terra" onclick="go('contato',navFor('contato'))">Entre em contato</button>
+        <button class="btn-terra" data-acao="ir" data-alvo="contato">Entre em contato</button>
       </div>
     </div>
   </div>
@@ -1130,11 +1132,11 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
         <h3 class="coord-name">Profa. Dra. Airan dos Santos Borges de Oliveira</h3>
         <p class="coord-role">Professora do DHC/CERES/UFRN e coordenadora do LECMARQ. Pesquisa epigrafia latina e arqueologia histórica.</p>
         <div class="tag-links">
-          <a class="tag-link" href="http://lattes.cnpq.br/1337420835014603" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Lattes<span class="sr-only"> (abre em nova aba)</span></a>
-          <a class="tag-link" href="https://orcid.org/0000-0002-5090-9787" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" style="background:var(--blue-light);color:var(--blue);border-color:#85B7EB;">ORCID<span class="sr-only"> (abre em nova aba)</span></a>
-          <a class="tag-link" href="https://ufrn.academia.edu/AiranBorges" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Academia.edu<span class="sr-only"> (abre em nova aba)</span></a>
-          <a class="tag-link" href="https://sigaa.ufrn.br/sigaa/public/docente/portal.jsf?siape=2371256" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" style="background:var(--teal-light);color:var(--teal);border-color:#8BCAB7;">SIGAA<span class="sr-only"> (abre em nova aba)</span></a>
-          <button type="button" class="tag-link" onclick="openBio('airan')">Ver biografia</button>
+          <a class="tag-link" href="https://lattes.cnpq.br/1337420835014603" target="_blank" rel="noopener noreferrer" data-acao="parar">Lattes<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="tag-link" href="https://orcid.org/0000-0002-5090-9787" target="_blank" rel="noopener noreferrer" data-acao="parar" style="background:var(--blue-light);color:var(--blue);border-color:#85B7EB;">ORCID<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="tag-link" href="https://ufrn.academia.edu/AiranBorges" target="_blank" rel="noopener noreferrer" data-acao="parar">Academia.edu<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="tag-link" href="https://sigaa.ufrn.br/sigaa/public/docente/portal.jsf?siape=2371256" target="_blank" rel="noopener noreferrer" data-acao="parar" style="background:var(--teal-light);color:var(--teal);border-color:#8BCAB7;">SIGAA<span class="sr-only"> (abre em nova aba)</span></a>
+          <button type="button" class="tag-link" data-acao="bio" data-chave="airan">Ver biografia</button>
         </div>
       </div>
     </div>
@@ -1144,9 +1146,9 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
         <h3 class="coord-name">Prof. Dr. Abrahão Sanderson Nunes Fernandes da Silva</h3>
         <p class="coord-role">Professor do DHC/CERES/UFRN e vice-coordenador do LECMARQ. Pesquisa arqueologia e patrimônio cultural.</p>
         <div class="tag-links">
-          <a class="tag-link" href="http://lattes.cnpq.br/1765694610852325" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">Lattes<span class="sr-only"> (abre em nova aba)</span></a>
-          <a class="tag-link" href="https://orcid.org/0000-0001-6106-070X" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()" style="background:var(--blue-light);color:var(--blue);border-color:#85B7EB;">ORCID<span class="sr-only"> (abre em nova aba)</span></a>
-          <button type="button" class="tag-link" onclick="openBio('abrahao')">Ver biografia</button>
+          <a class="tag-link" href="https://lattes.cnpq.br/1765694610852325" target="_blank" rel="noopener noreferrer" data-acao="parar">Lattes<span class="sr-only"> (abre em nova aba)</span></a>
+          <a class="tag-link" href="https://orcid.org/0000-0001-6106-070X" target="_blank" rel="noopener noreferrer" data-acao="parar" style="background:var(--blue-light);color:var(--blue);border-color:#85B7EB;">ORCID<span class="sr-only"> (abre em nova aba)</span></a>
+          <button type="button" class="tag-link" data-acao="bio" data-chave="abrahao">Ver biografia</button>
         </div>
       </div>
     </div>
@@ -1154,31 +1156,31 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
     <h2 class="sec-title">Colaboradores</h2>
     <div class="team-grid">
-      <article data-member="kayann" class="team-card" onclick="openBio('kayann')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('kayann'))" role="button" aria-label="Ver biografia de Kayann Gomes Batista">
+      <article data-member="kayann" class="team-card" data-acao="bio" data-chave="kayann" data-ativar tabindex="0" role="button" aria-label="Ver biografia de Kayann Gomes Batista">
         <img class="avatar avatar-photo photo-kayann" src="assets/researchers/kayann.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
         <h3 class="team-name">Prof. Me. Kayann Gomes Batista</h3>
         <p class="team-role">Doutorando em Arqueologia na UFPE e professor substituto no DHC/CERES/UFRN. Pesquisa tecnologia lítica.</p>
         <span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Pesquisador colaborador — Doutorando PPGARQ/UFPE</span>
       </article>
-      <article data-member="hozana" class="team-card" onclick="openBio('hozana')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('hozana'))" role="button" aria-label="Ver biografia de Hozana Danize Lopes de Souza">
+      <article data-member="hozana" class="team-card" data-acao="bio" data-chave="hozana" data-ativar tabindex="0" role="button" aria-label="Ver biografia de Hozana Danize Lopes de Souza">
         <img class="avatar avatar-photo photo-hozana" src="assets/researchers/hozana.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
         <h3 class="team-name">Profa. Ma. Hozana Danize Lopes de Souza</h3>
         <p class="team-role">Doutoranda em Arqueologia no Museu Nacional/UFRJ e estagiária docente do LECMARQ em Teoria Arqueológica.</p>
         <span class="team-badge" style="background:var(--teal-light);color:var(--teal);border:1px solid #8BCAB7;">Doutoranda MN/UFRJ</span>
       </article>
-      <article data-member="mariaclara" class="team-card" onclick="openBio('mariaclara')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('mariaclara'))" role="button" aria-label="Ver biografia de Maria Clara Freitas Rodrigues">
+      <article data-member="mariaclara" class="team-card" data-acao="bio" data-chave="mariaclara" data-ativar tabindex="0" role="button" aria-label="Ver biografia de Maria Clara Freitas Rodrigues">
         <img class="avatar avatar-photo photo-maria-clara" src="assets/researchers/maria-clara.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
         <h3 class="team-name">Maria Clara Freitas Rodrigues</h3>
         <p class="team-role">Mestranda em Arqueologia na UFPE e licenciada em História pela UFRN/CERES. Pesquisa arqueologia histórica.</p>
         <span class="team-badge" style="background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);">Mestranda PPGARQ/UFPE</span>
       </article>
-      <article data-member="juscelino" class="team-card" onclick="openBio('juscelino')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('juscelino'))" role="button" aria-label="Ver biografia de Juscelino Cardoso de Araújo Aguiar">
+      <article data-member="juscelino" class="team-card" data-acao="bio" data-chave="juscelino" data-ativar tabindex="0" role="button" aria-label="Ver biografia de Juscelino Cardoso de Araújo Aguiar">
         <img class="avatar avatar-photo photo-juscelino" src="assets/researchers/juscelino.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
         <h3 class="team-name">Juscelino Cardoso de Araújo Aguiar</h3>
         <p class="team-role">Mestrando em Arqueologia na UFPE e licenciado em História pela UFRN/CERES. Pesquisa arqueologia histórica.</p>
         <span class="team-badge" style="background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);">Mestrando PPGARQ/UFPE (CAPES)</span>
       </article>
-      <article class="team-card" data-member="carlos" role="button" tabindex="0" aria-label="Ver biografia de Prof. Dr. Carlos Eduardo da Costa Campos" onclick="openBio('carlos')" onkeydown="handleActivation(event,()=>openBio('carlos'))"><img class="avatar avatar-photo" src="assets/researchers/carlos.webp" alt="" width="42" height="42" loading="lazy" decoding="async" style="object-position:50% 35%;"><h3 class="team-name">Prof. Dr. Carlos Eduardo da Costa Campos</h3><p class="team-role">Professor adjunto de Arqueologia e História Antiga da UFMS e coordenador do ATRIVM/UFMS. Colaborador externo do LECMARQ.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">UFMS / ATRIVM</span></article>
+      <article class="team-card" data-member="carlos" role="button" tabindex="0" aria-label="Ver biografia de Prof. Dr. Carlos Eduardo da Costa Campos" data-acao="bio" data-chave="carlos" data-ativar><img class="avatar avatar-photo" src="assets/researchers/carlos.webp" alt="" width="42" height="42" loading="lazy" decoding="async" style="object-position:50% 35%;"><h3 class="team-name">Prof. Dr. Carlos Eduardo da Costa Campos</h3><p class="team-role">Professor adjunto de Arqueologia e História Antiga da UFMS e coordenador do ATRIVM/UFMS. Colaborador externo do LECMARQ.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">UFMS / ATRIVM</span></article>
       <article class="team-card" style="cursor:default;">
         <div class="avatar" style="background:var(--gray-bg);color:var(--gray-mid);" aria-hidden="true"><i class="ti ti-user-question"></i></div>
         <h3 class="team-name">Colaboração em aberto</h3>
@@ -1189,16 +1191,16 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 
     <h2 class="sec-title">Alunos e bolsistas</h2>
     <div class="team-grid" style="margin-bottom: 0;">
-      <article data-member="jose" class="team-card" onclick="openBio('jose')" tabindex="0" onkeydown="handleActivation(event,()=>openBio('jose'))" role="button" aria-label="Ver biografia de José Fernandes Pimenta de Oliveira">
+      <article data-member="jose" class="team-card" data-acao="bio" data-chave="jose" data-ativar tabindex="0" role="button" aria-label="Ver biografia de José Fernandes Pimenta de Oliveira">
         <img class="avatar avatar-photo photo-jose" src="assets/researchers/jose.webp" alt="" width="42" height="42" loading="lazy" decoding="async">
         <h3 class="team-name">José Fernandes Pimenta de Oliveira</h3>
         <p class="team-role">Graduando em História na UFRN/CERES e bolsista de Apoio Técnico do LECMARQ no projeto de Epigrafia Latina.</p>
         <span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">História — CERES/UFRN</span>
       </article>
     
-<article class="team-card" data-member="alice-rodrigues-de-medeiros" role="button" tabindex="0" aria-label="Ver biografia de Alice Rodrigues de Medeiros" onclick="openBio('alice-rodrigues-de-medeiros')" onkeydown="handleActivation(event,()=>openBio('alice-rodrigues-de-medeiros'))"><img class="avatar avatar-photo" src="assets/researchers/alice.webp" alt="" width="42" height="42" loading="lazy" decoding="async" style="object-position:center;"><h3 class="team-name">Alice Rodrigues de Medeiros</h3><p class="team-role">Graduanda em Arqueologia na UFRN/CERES e pesquisadora no projeto de Epigrafia latina do LECMARQ. Pesquisa arqueologia urbana.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Arqueologia — CERES/UFRN</span></article>
+<article class="team-card" data-member="alice-rodrigues-de-medeiros" role="button" tabindex="0" aria-label="Ver biografia de Alice Rodrigues de Medeiros" data-acao="bio" data-chave="alice-rodrigues-de-medeiros" data-ativar><img class="avatar avatar-photo" src="assets/researchers/alice.webp" alt="" width="42" height="42" loading="lazy" decoding="async" style="object-position:center;"><h3 class="team-name">Alice Rodrigues de Medeiros</h3><p class="team-role">Graduanda em Arqueologia na UFRN/CERES e pesquisadora no projeto de Epigrafia latina do LECMARQ. Pesquisa arqueologia urbana.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Arqueologia — CERES/UFRN</span></article>
 
-<article class="team-card" data-member="theodor-volkov-alves-laroche" role="button" tabindex="0" aria-label="Ver biografia de Theodor Volkov Alves Laroche" onclick="openBio('theodor-volkov-alves-laroche')" onkeydown="handleActivation(event,()=>openBio('theodor-volkov-alves-laroche'))"><span class="avatar" aria-hidden="true">TV</span><h3 class="team-name">Theodor Volkov Alves Laroche</h3><p class="team-role">Aluno de Arqueologia e bolsista do Museu do Seridó. Voluntário do LECMARQ na análise de material do projeto Timbaúba dos Gorgônios.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Voluntário — LECMARQ</span></article>
+<article class="team-card" data-member="theodor-volkov-alves-laroche" role="button" tabindex="0" aria-label="Ver biografia de Theodor Volkov Alves Laroche" data-acao="bio" data-chave="theodor-volkov-alves-laroche" data-ativar><span class="avatar" aria-hidden="true">TV</span><h3 class="team-name">Theodor Volkov Alves Laroche</h3><p class="team-role">Aluno de Arqueologia e bolsista do Museu do Seridó. Voluntário do LECMARQ na análise de material do projeto Timbaúba dos Gorgônios.</p><span class="team-badge" style="background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);">Voluntário — LECMARQ</span></article>
 </div>
   </div>
 </div>
@@ -1292,11 +1294,11 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 </div>
 <button type="button" id="pub-limpar" class="pub-clear" hidden>Limpar busca e filtros</button>
 </div>
-<div class="pub-filters" role="group" aria-label="Filtrar publicações por categoria"><button type="button" class="pub-chip on" data-filter="todas" onclick="filterPub(this,'todas')" aria-pressed="true">Todas</button>
-<button type="button" class="pub-chip" data-filter="artigos" onclick="filterPub(this,'artigos')" aria-pressed="false">Artigos em Periódicos</button>
-<button type="button" class="pub-chip" data-filter="livros" onclick="filterPub(this,'livros')" aria-pressed="false">Livros e Coletâneas</button>
-<button type="button" class="pub-chip" data-filter="anais" onclick="filterPub(this,'anais')" aria-pressed="false">Trabalhos em Anais de Eventos</button>
-<button type="button" class="pub-chip" data-filter="academicos" onclick="filterPub(this,'academicos')" aria-pressed="false">Monografias, Dissertações e Teses</button></div>
+<div class="pub-filters" role="group" aria-label="Filtrar publicações por categoria"><button type="button" class="pub-chip on" data-filter="todas" data-acao="filtro" aria-pressed="true">Todas</button>
+<button type="button" class="pub-chip" data-filter="artigos" data-acao="filtro" aria-pressed="false">Artigos em Periódicos</button>
+<button type="button" class="pub-chip" data-filter="livros" data-acao="filtro" aria-pressed="false">Livros e Coletâneas</button>
+<button type="button" class="pub-chip" data-filter="anais" data-acao="filtro" aria-pressed="false">Trabalhos em Anais de Eventos</button>
+<button type="button" class="pub-chip" data-filter="academicos" data-acao="filtro" aria-pressed="false">Monografias, Dissertações e Teses</button></div>
 <p id="pub-count" role="status" aria-live="polite" aria-atomic="true"></p><div id="publication-list"></div>
 <div id="pub-no-results" class="empty-state compact" role="status" hidden><h2>Nenhum registro nesta categoria</h2><p>Novas referências serão incluídas após a conferência dos dados.</p></div></div>
 <aside aria-label="Informações do catálogo bibliográfico"><div class="pub-sidebar-block"><h2 class="pub-sidebar-title">Situação do catálogo</h2><p class="sobre-text" id="pub-catalog-summary"></p></div></aside></div></div>
@@ -1319,7 +1321,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
             title="Mapa com a localização do Museu do Seridó, em Caicó"
             src="https://www.google.com/maps?q=Museu%20do%20Serid%C3%B3%2C%20Caic%C3%B3%2C%20RN&amp;z=16&amp;output=embed"
             loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade">
+            referrerpolicy="strict-origin-when-cross-origin">
           </iframe>
           <a class="contact-map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Museu%20do%20Serid%C3%B3%2C%20Caic%C3%B3%2C%20RN" target="_blank" rel="noopener noreferrer">
             Abrir mapa ampliado <i class="ti ti-external-link" aria-hidden="true"></i><span class="sr-only"> (abre em nova aba)</span>
@@ -1361,7 +1363,7 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
 </div>
 </template>
 </main>
-<script>document.querySelectorAll("template[data-secao]").forEach(t=>t.replaceWith(t.content));window.LEC_PAGE="publicacoes";window.LEC_FILES={"home":"index.html","news-detalhe":"noticia-apresentacao-do-lecmarq.html","sobre":"sobre.html","equipe":"equipe.html","pesquisa":"pesquisa.html","acervo":"colecoes.html","publicacoes":"publicacoes.html","contato":"contato.html","noticias":"noticias.html","consulta":"consulta.html"};</script>
+<script type="application/json" id="lec-pagina">{"pagina":"publicacoes","arquivos":{"home":"index.html","news-detalhe":"noticia-apresentacao-do-lecmarq.html","sobre":"sobre.html","equipe":"equipe.html","pesquisa":"pesquisa.html","acervo":"colecoes.html","publicacoes":"publicacoes.html","contato":"contato.html","noticias":"noticias.html","consulta":"consulta.html"}}</script><script>document.querySelectorAll("template[data-secao]").forEach(t=>t.replaceWith(t.content));{const d=JSON.parse(document.getElementById("lec-pagina").textContent);window.LEC_PAGE=d.pagina;window.LEC_FILES=d.arquivos;}</script>
 
 <!-- ═══ FOOTER ═══ -->
 <footer class="footer" role="contentinfo">
@@ -1381,21 +1383,21 @@ a.footer-link:hover { text-decoration: underline; text-underline-offset: 3px; }
     <nav class="footer-section" aria-labelledby="footer-nav-title">
       <h2 class="footer-col-title" id="footer-nav-title">Navegação</h2>
       <div class="footer-list">
-        <a class="footer-link" href="index.html" onclick="return navClick(event,'home')">Início</a>
-        <a class="footer-link" href="equipe.html" onclick="return navClick(event,'equipe')">Equipe</a>
-        <a class="footer-link" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Pesquisa</a>
-        <a class="footer-link" href="colecoes.html" onclick="return navClick(event,'acervo')">Coleções</a>
-        <a class="footer-link" href="publicacoes.html" onclick="return navClick(event,'publicacoes')">Publicações</a>
-        <a class="footer-link" href="sobre.html" onclick="return navClick(event,'sobre')">Sobre o LECMARQ</a>
-        <a class="footer-link" href="contato.html" onclick="return navClick(event,'contato')">Contato</a>
+        <a class="footer-link" href="index.html" data-acao="nav" data-alvo="home">Início</a>
+        <a class="footer-link" href="equipe.html" data-acao="nav" data-alvo="equipe">Equipe</a>
+        <a class="footer-link" href="pesquisa.html" data-acao="nav" data-alvo="pesquisa">Pesquisa</a>
+        <a class="footer-link" href="colecoes.html" data-acao="nav" data-alvo="acervo">Coleções</a>
+        <a class="footer-link" href="publicacoes.html" data-acao="nav" data-alvo="publicacoes">Publicações</a>
+        <a class="footer-link" href="sobre.html" data-acao="nav" data-alvo="sobre">Sobre o LECMARQ</a>
+        <a class="footer-link" href="contato.html" data-acao="nav" data-alvo="contato">Contato</a>
       </div>
     </nav>
     <nav class="footer-section" aria-labelledby="footer-research-title">
       <h2 class="footer-col-title" id="footer-research-title">Pesquisa</h2>
       <div class="footer-list">
-        <a class="footer-link" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Arqueologia e Territórios</a>
-        <a class="footer-link" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Arqueologia do Mediterrâneo Antigo</a>
-        <a class="footer-link" href="pesquisa.html" onclick="return navClick(event,'pesquisa')">Territórios e Patrimônios</a>
+        <a class="footer-link" href="pesquisa.html" data-acao="nav" data-alvo="pesquisa">Arqueologia e Territórios</a>
+        <a class="footer-link" href="pesquisa.html" data-acao="nav" data-alvo="pesquisa">Arqueologia do Mediterrâneo Antigo</a>
+        <a class="footer-link" href="pesquisa.html" data-acao="nav" data-alvo="pesquisa">Territórios e Patrimônios</a>
       </div>
     </nav>
     <section class="footer-section" aria-labelledby="footer-contact-title">
@@ -1427,7 +1429,7 @@ function navFor(pageId) {
 const SITE_PAGES = new Set([...document.querySelectorAll('.page[id]')].map(page => page.id));
 
 function pageFromLocation() {
-  const requested = decodeURIComponent(window.location.hash.slice(1));
+  const requested = (raw => { try { return decodeURIComponent(raw); } catch { return raw; } })(window.location.hash.slice(1)); // hash malformado (%) não pode derrubar o script
   const here = window.LEC_PAGE || 'home';
   let id = SITE_PAGES.has(requested) ? requested : here;
   if (/^consulta\/[a-z-]+(?:\/fichas)?$/.test(requested)) id = 'consulta';
@@ -1491,13 +1493,32 @@ function navClick(event, id) {
   return false;
 }
 
-function handleActivation(event, action) {
-  if (event.target !== event.currentTarget) return;
+/* Eventos por delegação: a CSP não aceita onclick nem onkeydown em atributos. Cada elemento traz data-acao
+   (mais data-alvo, data-chave ou data-filter quando a ação precisa de argumento) e data-ativar quando o próprio
+   elemento focado também responde a Enter e Espaço. A escuta é na captura, para manter a ordem de antes: a ação
+   do elemento rodava antes dos ouvintes dos elementos acima dele. */
+const ACOES = {
+  nav: (event, el) => { if (navClick(event, el.dataset.alvo) === false) event.preventDefault(); },
+  'ir-link': (event, el) => { event.preventDefault(); go(el.dataset.alvo, navFor(el.dataset.alvo)); },
+  ir: (event, el) => go(el.dataset.alvo, navFor(el.dataset.alvo)),
+  parar: () => {}, // o link (Lattes, ORCID) abre sozinho; só impede a ação do cartão que o contém
+  bio: (event, el) => openBio(el.dataset.chave),
+  filtro: (event, el) => filterPub(el, el.dataset.filter),
+  'fechar-bio': () => closeModal(),
+  'fechar-pub': () => closePubModal()
+};
+document.addEventListener('click', event => {
+  const el = event.target instanceof Element ? event.target.closest('[data-acao]') : null;
+  if (el && Object.hasOwn(ACOES, el.dataset.acao)) ACOES[el.dataset.acao](event, el);
+}, true);
+document.addEventListener('keydown', event => {
+  const el = event.target;
+  if (!(el instanceof Element) || !el.hasAttribute('data-ativar') || !Object.hasOwn(ACOES, el.dataset.acao)) return;
   if (event.key === 'Enter' || event.key === ' ') {
     event.preventDefault();
-    action();
+    ACOES[el.dataset.acao](event, el);
   }
-}
+}, true);
 
 function openNewsPage(event) {
   if (event) event.preventDefault();
@@ -1573,7 +1594,7 @@ const bios = {
     "links": [
       {
         "text": "Lattes",
-        "href": "http://lattes.cnpq.br/1337420835014603",
+        "href": "https://lattes.cnpq.br/1337420835014603",
         "style": "background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);"
       },
       {
@@ -1607,7 +1628,7 @@ const bios = {
     "links": [
       {
         "text": "Lattes",
-        "href": "http://lattes.cnpq.br/8953422006294075",
+        "href": "https://lattes.cnpq.br/8953422006294075",
         "style": "background:var(--teal-light);color:var(--teal);border:1px solid #8BCAB7;"
       },
       {
@@ -1633,7 +1654,7 @@ const bios = {
     "links": [
       {
         "text": "Lattes",
-        "href": "http://lattes.cnpq.br/2017520746059154",
+        "href": "https://lattes.cnpq.br/2017520746059154",
         "style": "background:var(--blue-light);color:var(--blue);border:1px solid #85B7EB;"
       }
     ],
@@ -1653,7 +1674,7 @@ const bios = {
     "links": [
       {
         "text": "Lattes",
-        "href": "http://lattes.cnpq.br/0669679557911946",
+        "href": "https://lattes.cnpq.br/0669679557911946",
         "style": "background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);"
       }
     ],
@@ -1673,7 +1694,7 @@ const bios = {
     "links": [
       {
         "text": "Lattes",
-        "href": "http://lattes.cnpq.br/1765694610852325",
+        "href": "https://lattes.cnpq.br/1765694610852325",
         "style": "background:var(--azul-palido);color:var(--gray-dark);border:1px solid var(--azul-borda);"
       },
       {
@@ -1698,7 +1719,7 @@ const bios = {
     "links": [
       {
         "text": "Lattes",
-        "href": "http://lattes.cnpq.br/4959965369483367",
+        "href": "https://lattes.cnpq.br/4959965369483367",
         "style": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);"
       }
     ],
@@ -1718,7 +1739,7 @@ const bios = {
     "links": [
       {
         "text": "Lattes",
-        "href": "http://lattes.cnpq.br/8581498546898605",
+        "href": "https://lattes.cnpq.br/8581498546898605",
         "style": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);"
       },
       {
@@ -1764,7 +1785,7 @@ const bios = {
     "links": [
       {
         "text": "Lattes",
-        "href": "http://lattes.cnpq.br/7804720022724209",
+        "href": "https://lattes.cnpq.br/7804720022724209",
         "style": "background:var(--gray-bg);color:var(--gray-mid);border:1px solid var(--gray-light);"
       },
       {
@@ -1880,9 +1901,11 @@ function openBio(key) {
   bioBody.replaceChildren(...(Array.isArray(b.bio) ? b.bio : [b.bio]).filter(Boolean).map(text => { const p = document.createElement('p'); p.textContent = text; return p; }));
   const linksDiv = document.getElementById('modalLinks');
   linksDiv.innerHTML = '';
+  const webHref = value => { if (typeof value !== 'string' || !value.trim()) return null; try { const u = new URL(value, window.location.href); return ['http:', 'https:', 'mailto:'].includes(u.protocol) ? u.href : null; } catch { return null; } };
   b.links.forEach(l => {
+    const href = webHref(l.href); if (!href) return; // só http, https e mailto
     const a = document.createElement('a'); a.className='modal-link';
-    a.setAttribute('style', l.style+'text-decoration:none;'); a.textContent=l.text; a.href=l.href||'#'; a.target='_blank'; a.rel='noopener noreferrer'; a.setAttribute('aria-label', l.text+' (abre em nova aba)'); linksDiv.appendChild(a);
+    a.setAttribute('style', l.style+'text-decoration:none;'); a.textContent=l.text; a.href=href; a.target='_blank'; a.rel='noopener noreferrer'; a.setAttribute('aria-label', l.text+' (abre em nova aba)'); linksDiv.appendChild(a);
   });
   const projsDiv = document.getElementById('modalProjs');
   projsDiv.replaceChildren(...(b.projs || []).map(text => { const item = document.createElement('div'); item.className = 'modal-proj-item'; item.textContent = text; return item; }));

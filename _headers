@@ -1,0 +1,14 @@
+# Cabeçalhos de segurança do site do LECMARQ.
+# Formato do Netlify e do Cloudflare Pages. O GitHub Pages ignora este arquivo
+# (por isso as páginas também trazem a CSP e o referrer em <meta>).
+# "npm run publicar" copia este arquivo para _site/ junto com as páginas.
+# Documentação e motivos de cada linha: SEGURANCA.md.
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Ywswnsww3wmKCDVG+z9UFZWK2GlDCYTAwTHS26x3XRM=' 'sha256-XVB22eqYPxACGw0+ET7YQc5tVQWshCwNYxkYcrSlqiw=' 'sha256-ES/ga1tQ9TbVB0krMnPUA1zGoM010hd/LXBVGpRAuPc=' 'sha256-9cXb+rrkUTe08FYsdxEhEoy+486UPjY3R3nAkTIB1bo='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=86400
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), accelerometer=(), gyroscope=(), magnetometer=()
+  Cross-Origin-Opener-Policy: same-origin
